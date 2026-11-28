@@ -1,6 +1,72 @@
 {
-  "updated_at": "2026-11-28T08:30:29.393319+00:00",
+  "updated_at": "2026-11-28T20:37:14.627217+00:00",
   "stories": [
+    {
+      "id": "fenland-news-0a90d642e74674c89d6f16fd",
+      "headline": "Age UK Cambridgeshire and Peterborough announces new partnership",
+      "brief": "Age UK Cambridgeshire and Peterborough has confirmed a new partnership with the service provider Utility Warehouse. The collaboration aims to support the charity’s ongoing work across the region. Further details regarding the specific nature of the agreement or how it may affect local residents have not yet been released.",
+      "original_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcXNoTS1MY1VxZnJoaWZPMmJPWE9BZmc2WTFPRlNsS1ZlNDFqLS1mSThlR19ud21WaGtyRVJ3N05nd29jaGxhTllkS3VpNlNQc2J6a0d1dGVyNGI2Q055Y2NzbkoxdmN0a0RoN2JabzkyU3FIYXdERmtwb1YyV2lGYTF3ZzMtMGdxTHJvSTBsTVlJT0t2dVNXcUpPeS1NcGRQeWdwcHg4MWJWaG9BcmdvZEVsdUNLU05UVDU5VU0zYnFnZXQ0WWotcThtOENvRDJKdk84NUI3V0s5a05xSV9YR2ZEZExIZw?oc=5",
+      "source": "March Chatteris Whittlesey News",
+      "image_url": "",
+      "published": "2026-10-09T07:00:00+00:00",
+      "generated_at": "2026-11-28T20:37:06.866118+00:00",
+      "rss_date": "Sat, 28 Nov 2026 20:37:06 +0000"
+    },
+    {
+      "id": "fenland-news-1b1c40bfb4188ec0e6eccfc6",
+      "headline": "King’s Lynn man sentenced for shoplifting",
+      "brief": "A 39-year-old man from Gaywood has appeared before Lynn Magistrates’ Court after admitting to stealing meat from a local shop. James Riley, of Gaywood Hall Drive, took seven items worth £35 from the Spar store in King’s Lynn on October 8. The court heard that Riley concealed the goods in his trousers before leaving the premises. \n\nRiley, who has a history of previous theft convictions, was ordered to pay £35 in compensation to the shop. In addition to the repayment, he received a £40 fine, a £16 victim surcharge, and must pay £40 in court costs.",
+      "original_url": "https://www.lynnnews.co.uk/news/prolific-offender-stuffed-stolen-meat-down-trousers-9493316/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/B36XL53Q0A5QGL8BV97G.jpg",
+      "published": "2026-11-28T06:00:00+00:00",
+      "generated_at": "2026-11-28T20:37:05.758914+00:00",
+      "rss_date": "Sat, 28 Nov 2026 20:37:05 +0000"
+    },
+    {
+      "id": "fenland-news-2a2032c2a7e043d6f009134a",
+      "headline": "Cambridge United secure derby victory against Peterborough",
+      "brief": "Cambridge United have claimed a win in the latest derby match against Peterborough. The result was decided by a goal from Knight.",
+      "original_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LanJxb2JleGllNHAzdUxFckFqLWlybzYtdE5xbjdETU9wWktuZHpzcHM2Q3lzbnFWZlRzdEpWS1l6aURGN2s1c2taZVNKSUdOWFB2SEpmWmxlbTBZQXg4ekRiOUdqUQ?oc=5",
+      "source": "Peterborough Fenland Edge News",
+      "image_url": "",
+      "published": "2026-11-28T12:32:49+00:00",
+      "generated_at": "2026-11-28T20:36:57.849281+00:00",
+      "rss_date": "Sat, 28 Nov 2026 20:36:57 +0000"
+    },
+    {
+      "id": "fenland-news-ac10426f00615b2f27926dc8",
+      "headline": "New initiative aims to revitalise local market towns",
+      "brief": "A new plan has been launched to help bring market towns back to life. The initiative features the introduction of buskers to town centres as part of efforts to boost local areas. Further details regarding the scope of the project or specific locations involved have not yet been confirmed.",
+      "original_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeHFRS1c0UklKRklyUW1hdnFwcldYU2JiY2E5UXd3dU1zRW1GcFQtRHRMU2hnSFRPRXMzNk9oRUhRQkI1d2JXdDRBSVdibDN5NVdpWEx6SFlFTl9UMzNXWUlTOVk2SmU1UXNNMFJEcG5DYndiLTBHdjZMUDFqa2lSNzBlSzRBMlI3cWVTSFhKdURjM0pqWUViT2dLQkFJSzVSdFl6emVZRXE3TUVq?oc=5",
+      "source": "Spalding South Holland News",
+      "image_url": "",
+      "published": "2026-08-10T07:00:00+00:00",
+      "generated_at": "2026-11-28T20:36:52.899706+00:00",
+      "rss_date": "Sat, 28 Nov 2026 20:36:52 +0000"
+    },
+    {
+      "id": "fenland-news-3f237fe55d7dd069325860f5",
+      "headline": "Fraser Dawbarns to sponsor Customer Care award at 2027 Fenland Business Awards",
+      "brief": "Solicitors Fraser Dawbarns have been announced as the sponsors for the Customer Care category at the upcoming Fenland Citizen Business Awards. The firm, which operates offices in March and Wisbech, will support the accolade at the ceremony held on Friday, March 19, 2027, at the Wisbech St Mary Sports and Community Centre.\n\nOrganisers are now accepting nominations for all eight award categories until 5pm on Wednesday, January 6. Businesses, charities, and individuals are encouraged to enter to showcase their achievements. Further details regarding entry criteria and the full list of categories are available on the Fenland Business Awards website.",
+      "original_url": "https://www.fenlandcitizen.co.uk/news/solicitors-backing-customer-care-category-at-next-year-s-bus-9492235/",
+      "source": "Fenland Citizen",
+      "image_url": "https://www.fenlandcitizen.co.uk/_media/img/HIQK6G0MMC2POGK7Y6S1.jpg",
+      "published": "2026-11-22T06:00:00+00:00",
+      "generated_at": "2026-11-28T20:36:43.223319+00:00",
+      "rss_date": "Sat, 28 Nov 2026 20:36:43 +0000"
+    },
+    {
+      "id": "fenland-news-1aa84e7782e43dff0eb3cadf",
+      "headline": "King’s Lynn man fined for cannabis possession",
+      "brief": "A 21-year-old builder from Austin Street in King’s Lynn has been fined after admitting to the possession of cannabis. Mantvydas Martusevicius was arrested on February 5 after police discovered more than 30 grams of the Class B drug at his home during a welfare check.\n\nAppearing at Lynn Magistrates’ Court on Thursday, the defendant told the court he had been using the substance to help him sleep. His solicitor stated that Mr Martusevicius has since given up the drug in anticipation of the birth of his child. The court ordered him to pay a total of £505, which includes a £300 fine, a £120 victim surcharge, and £85 in court costs.",
+      "original_url": "https://www.lynnnews.co.uk/news/man-fined-after-telling-court-he-used-cannabis-to-help-him-s-9493242/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/5NDVZ2CGEGW7K43VV0AN.jpg",
+      "published": "2026-11-28T06:00:00+00:00",
+      "generated_at": "2026-11-28T20:36:39.053447+00:00",
+      "rss_date": "Sat, 28 Nov 2026 20:36:39 +0000"
+    },
     {
       "id": "fenland-news-9a7d24f98201b65b702b4318",
       "headline": "Construction begins on new £24 million Wisbech school",
@@ -1034,72 +1100,6 @@
       "published": "2026-11-20T06:40:58+00:00",
       "generated_at": "2026-11-20T07:48:36.616456+00:00",
       "rss_date": "Fri, 20 Nov 2026 07:48:36 +0000"
-    },
-    {
-      "id": "fenland-news-0c4f88cbc7418249a34a2da9",
-      "headline": "Planning proposals submitted for Ely conservation areas",
-      "brief": "New planning applications have been submitted that could impact listed buildings and conservation areas in and around Ely. Residents and interested parties are being advised that these proposals are currently under consideration. Details regarding the specific sites and the nature of the planned works are available through the local planning authority. Those living in the area are encouraged to review the documents to understand how these potential changes might affect the local landscape and historic properties.",
-      "original_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ2kzWFpGcndBakFQVXJOb2hYZE5nSVJWb1pkLWZNY0JqRXVlNWVxcjRZSnpRS2NMdEhFWmYtYkJkTEo2LVI5dUhXemhLeXBJNmtvdE52REpMaUEzVjBPbjVlYkw3RWJQOE9ZWnZpUzJkNnBXdDlERDlqWkRJRTZNSGxOMThqbmVtY3Z5cVVCODcwSmI1ekxPOE1B?oc=5",
-      "source": "Ely East Cambridgeshire News",
-      "image_url": "",
-      "published": "2026-11-20T04:00:00+00:00",
-      "generated_at": "2026-11-20T07:48:35.204302+00:00",
-      "rss_date": "Fri, 20 Nov 2026 07:48:35 +0000"
-    },
-    {
-      "id": "fenland-news-8ec66eeb326445958587d163",
-      "headline": "Earthworks trials planned for proposed Fens Reservoir",
-      "brief": "Water companies have announced plans to conduct earthworks trials as part of the ongoing development of the proposed Fens Reservoir. The project, which aims to secure future water supplies for the region, will see initial testing carried out to assess the ground conditions. Further details regarding the timeline and specific locations for these trials are expected to be released as the planning process continues. Residents are advised to monitor official updates for any potential impact on local areas.",
-      "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yUEM0Mk9lVzRWWTkxZlBoa0g1dUxNMHdHRnZBbzVyb2o0Vk0wUEVvZ1hwc0tWY1ByVHJ0SUMtR0hvakZJV0dHbGtBdU54WXBmT3RpQ0E3Q2Y3b2c?oc=5",
-      "source": "March Chatteris Whittlesey News",
-      "image_url": "",
-      "published": "2026-11-19T06:05:09+00:00",
-      "generated_at": "2026-11-20T07:48:34.147415+00:00",
-      "rss_date": "Fri, 20 Nov 2026 07:48:34 +0000"
-    },
-    {
-      "id": "fenland-news-ab738855141618eb122e0d83",
-      "headline": "Springwood High School celebrates best-ever Ofsted report",
-      "brief": "Springwood High School in King’s Lynn is celebrating its highest-ever rating following a two-day Ofsted inspection on October 20 and 21. Inspectors praised the school’s positive culture, stable leadership, and excellent pastoral support, describing the environment as feeling like a family. The report highlighted the school’s robust curriculum and a wide range of extra-curricular activities, noting that pupils feel safe and supported.\n\nWhile the school was commended for its vibrant community spirit, inspectors suggested that leaders should continue to refine strategies for pupils facing multiple barriers to learning. Executive head teacher Andrew Johnson expressed his pride in the staff and students, describing the outcome as a reflection of their daily dedication.",
-      "original_url": "https://www.lynnnews.co.uk/news/celebrations-as-school-receives-best-ever-ofsted-9491910/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/PNFHOQ2HOKEUQKVNXODC.jpg",
-      "published": "2026-11-20T06:00:00+00:00",
-      "generated_at": "2026-11-20T07:48:33.060365+00:00",
-      "rss_date": "Fri, 20 Nov 2026 07:48:33 +0000"
-    },
-    {
-      "id": "fenland-news-5e9c49a089dd3a2998dee439",
-      "headline": "Wisbech veteran honoured with National Service medal",
-      "brief": "A 93-year-old Wisbech veteran has been presented with a medal to honour his National Service following the Second World War. Gordon Phoenix, a former member of the medical corps, received the award during a surprise ceremony held at the town’s new veterans hub on Wednesday. \n\nThe medal was funded by local shop workers and community members who organised the presentation to recognise Mr Phoenix’s service. The event was hosted by the Wisbech branch of the Royal British Legion and attended by the veteran’s friends and family. Mr Phoenix is a well-known figure in the local community and an honorary member of the town’s football club.",
-      "original_url": "https://www.fenlandcitizen.co.uk/news/93-year-old-veteran-receives-medal-to-honour-his-national-se-9491949/",
-      "source": "Fenland Citizen",
-      "image_url": "https://www.fenlandcitizen.co.uk/_media/img/7INRULWCSLYWXOW80T04.jpg",
-      "published": "2026-11-19T14:54:42+00:00",
-      "generated_at": "2026-11-19T21:00:03.151788+00:00",
-      "rss_date": "Thu, 19 Nov 2026 21:00:03 +0000"
-    },
-    {
-      "id": "fenland-news-50e3db613f693309d907647a",
-      "headline": "Medical records accessed unlawfully at Queen Elizabeth Hospital",
-      "brief": "New figures reveal that staff at the Queen Elizabeth Hospital in King’s Lynn accessed medical records without authorisation on 107 occasions between 2021 and 2026. Hospital management stated that while most incidents involved employees viewing their own files, one case concerned a patient’s records. That specific matter was investigated and reported to the Information Commissioner’s Office. \n\nThe hospital’s director of people and culture, Zoe Baxter, emphasised that staff are regularly reminded that accessing records for personal reasons is unlawful. Across the country, over 3,000 similar incidents were recorded by NHS staff during the same five-year period. The East of England Ambulance Service Trust reported 182 cases of inappropriate access within that timeframe.",
-      "original_url": "https://www.lynnnews.co.uk/news/figures-show-thousands-of-medical-records-unlawfully-accesse-9492008/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/BU6QCGFK0K4O6LR34PEF.jpg",
-      "published": "2026-11-19T16:35:11+00:00",
-      "generated_at": "2026-11-19T21:00:00.294459+00:00",
-      "rss_date": "Thu, 19 Nov 2026 21:00:00 +0000"
-    },
-    {
-      "id": "fenland-news-be82a58682791b0c280258a3",
-      "headline": "Two men charged following jewellery store robbery",
-      "brief": "Two men have been charged in connection with a raid at a jewellery store. The charges follow an investigation into the incident. No further details regarding the location of the shop or the identities of those involved have been released at this time.",
-      "original_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51bzlHMC1LOWI3MTZrOGs4LTZWdnEwZG5SX293dlVwMkxDeXc1VWN5eUIwRUYwMTUyUjQtRm1FWUNCS0lENzd6b2Nic1ZSandHTHpISlN5amxPcU5WdVE?oc=5",
-      "source": "Peterborough Fenland Edge News",
-      "image_url": "",
-      "published": "2026-11-19T12:35:38+00:00",
-      "generated_at": "2026-11-19T20:59:57.968697+00:00",
-      "rss_date": "Thu, 19 Nov 2026 20:59:57 +0000"
     }
   ]
 }
