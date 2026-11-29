@@ -1,6 +1,72 @@
 {
-  "updated_at": "2026-11-29T08:05:37.006408+00:00",
+  "updated_at": "2026-11-29T20:59:07.329789+00:00",
   "stories": [
+    {
+      "id": "fenland-news-fc7a8c103c921b6f59a04e57",
+      "headline": "Reform UK candidate wins Long Sutton by-election",
+      "brief": "Reform UK has secured victory in the recent Long Sutton by-election. The result was confirmed following the vote in the South Holland area. No further details regarding the vote count or the successful candidate have been released at this time.",
+      "original_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWk5sRzJad3BHXy1JRThNcjJOZHY2RmR2dDRPUmYyM3RzS0dJZ3JDbjdpQ1JWbl9ROE41LTZPcVZsTVBBd0k1MExFeGxoQXc5dUJNUlh2a3I3WnByV19TVDF4RnJfR0VINU82bklLS0VmNGRZaTJ4M3FQbkR2cTNyeXJuTzY?oc=5",
+      "source": "Spalding South Holland News",
+      "image_url": "",
+      "published": "2026-07-31T07:00:00+00:00",
+      "generated_at": "2026-11-29T20:58:55.337031+00:00",
+      "rss_date": "Sun, 29 Nov 2026 20:58:55 +0000"
+    },
+    {
+      "id": "fenland-news-ec798f14c3282f8df1903a9f",
+      "headline": "Images released following Whittlesey fire",
+      "brief": "Photographic evidence has been published showing the aftermath of a fire in Whittlesey. The images, which have been shared by the BBC, provide a visual record of the incident in the Cambridgeshire town. No further details regarding the cause of the blaze or any potential casualties have been provided at this time.",
+      "original_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVTVqZV83ZDh0dTlVY0t5SnB4TVlwY3JhNnk1bElLZzRzZncxVE9ZTHNzajdOYjlwWm44YnNPT2ZuM05Hc3B2X1NmZThrTERLT09IaG5RYk03cFh4RUdpYzlBN1ZkU0xBdklQUzBFMFM2dXJWbGprNXZ0UjVFamdKQXA5ajU2YlByVEhKdWE5S00wbUczX3pv?oc=5",
+      "source": "March Chatteris Whittlesey News",
+      "image_url": "",
+      "published": "2021-09-17T17:28:42+00:00",
+      "generated_at": "2026-11-29T20:58:54.381559+00:00",
+      "rss_date": "Sun, 29 Nov 2026 20:58:54 +0000"
+    },
+    {
+      "id": "fenland-news-4799a93c95ec405ae4d688c5",
+      "headline": "Solar panels approved for King’s Lynn charity shop",
+      "brief": "The RSPCA charity shop on Norfolk Street in King’s Lynn has received planning permission to install 32 solar panels on its roof. The project aims to reduce electricity costs for the large premises. \n\nWest Norfolk Council approved the bid after confirming the panels will be placed on a modern rear extension rather than the original Grade II-listed structure. Officials noted that the installation will not be visible from Norfolk Street, ensuring the historic character of the building remains unaffected. Branch manager Carl Saunders stated that the project was made possible through a grant.",
+      "original_url": "https://www.lynnnews.co.uk/news/town-centre-charity-shop-to-install-32-solar-panels-to-help-9493210/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/TY678XFVILYBVE398UHR.jpg",
+      "published": "2026-11-27T10:09:53+00:00",
+      "generated_at": "2026-11-29T20:58:51.961423+00:00",
+      "rss_date": "Sun, 29 Nov 2026 20:58:51 +0000"
+    },
+    {
+      "id": "fenland-news-19cd9db5e93ea601a33e55a1",
+      "headline": "Team news ahead of Peterborough versus Cambridge United",
+      "brief": "Ahead of the upcoming football match between Peterborough and Cambridge United, team news has been released. Supporters of both clubs are now looking toward the fixture as the sides prepare to face each other.",
+      "original_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03OUVaSTJiVTdyNU0yZF9RbmZfeVdJSW9VVWFFWjV5N0IyOVJBU0s2cE5ZSjZXbzN2SmhPVTdBZ1NZNVVZX1NYTW1kbUl0bTU4bEJRWHR6UURGajNLT2RHdG42NnFpZEZUWUJmWGtR?oc=5",
+      "source": "Peterborough Fenland Edge News",
+      "image_url": "",
+      "published": "2026-11-28T11:18:23+00:00",
+      "generated_at": "2026-11-29T20:58:49.744010+00:00",
+      "rss_date": "Sun, 29 Nov 2026 20:58:49 +0000"
+    },
+    {
+      "id": "fenland-news-8a542e29f52acb50c1a7cf2a",
+      "headline": "Ofsted report identifies need for improvements at University Academy Long Sutton",
+      "brief": "Inspectors have published a new report regarding University Academy Long Sutton. The findings from the education watchdog indicate that the school requires urgent improvement. No further details regarding the specific areas of concern have been released at this time.",
+      "original_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYk95ZG0zdTAyRnItQnZmb0IzYjFGM0dRVnBpNmVKVjhrbHhrZlJGY0hiek1ndm5ZT2JKTlYzaDBZa2FiWjg5VXRuR0ZfTHJmcmVSSng0ZDNadHpacHhDREZRU2h2dUxqalZ4Y1ZBSGVHdXpHQTVUenR0T1JxaVhwS254U0wzb0wtVDlta3RFSWRGZjVSb08yTnZxSGxoUm51Z3UzT2k0TWtySms?oc=5",
+      "source": "Spalding South Holland News",
+      "image_url": "",
+      "published": "2026-06-15T07:00:00+00:00",
+      "generated_at": "2026-11-29T20:57:37.840008+00:00",
+      "rss_date": "Sun, 29 Nov 2026 20:57:37 +0000"
+    },
+    {
+      "id": "fenland-news-7afc77d64f2045b2cf2ab481",
+      "headline": "New domestic abuse training launched at Queen Elizabeth Hospital",
+      "brief": "Staff at the Queen Elizabeth Hospital in King’s Lynn are receiving enhanced training to better identify and respond to domestic abuse. The initiative, known as Project RAISE, coincides with a national 16-day campaign against gender-based violence. \n\nThe programme provides employees with practical resources and guidance on how to ask sensitive questions and offer support to patients. Advocates will be stationed in every department to assist teams in raising concerns. Chief nurse Dawn Collins stated that the project aims to create a culture where patients feel safe to disclose abuse, ensuring healthcare professionals have the necessary skills to provide help when it is needed most.",
+      "original_url": "https://www.lynnnews.co.uk/news/training-helps-staff-recognise-signs-of-domestic-abuse-9493237/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/JAAZX7ND3P0U7H1MQOYM.jpg",
+      "published": "2026-11-27T11:21:38+00:00",
+      "generated_at": "2026-11-29T20:57:35.280184+00:00",
+      "rss_date": "Sun, 29 Nov 2026 20:57:35 +0000"
+    },
     {
       "id": "fenland-news-217a317fd597acd6aa270d17",
       "headline": "King’s Lynn councillor highlights rise in retail worker abuse",
@@ -1034,72 +1100,6 @@
       "published": "2022-06-06T13:15:30+00:00",
       "generated_at": "2026-11-21T07:44:19.092848+00:00",
       "rss_date": "Sat, 21 Nov 2026 07:44:19 +0000"
-    },
-    {
-      "id": "fenland-news-3a8adc2efda6be1f2477fd8b",
-      "headline": "Wisbech prepares for annual Christmas light switch-on",
-      "brief": "Wisbech Town Council has announced details for this year’s Christmas light switch-on, taking place in the town on Sunday, November 29. The event runs from 3pm until 6pm, featuring live stage performances, a fun fair, and a snow park. Families can also visit miniature donkeys, while adults will have access to mulled wine. \n\nYoungsters are invited to the Market Place to meet Santa and post their Christmas wish lists. The official illumination of the town’s festive lights is scheduled for 5.45pm. Residents are encouraged to attend the afternoon of entertainment as the town marks the start of the festive season.",
-      "original_url": "https://www.fenlandcitizen.co.uk/news/town-to-be-filled-with-festive-fun-as-lights-get-switched-on-9492124/",
-      "source": "Fenland Citizen",
-      "image_url": "https://www.fenlandcitizen.co.uk/_media/img/IVS7LGPS4IRH3OAVHSNV.jpg",
-      "published": "2026-11-21T06:00:00+00:00",
-      "generated_at": "2026-11-21T07:44:17.846151+00:00",
-      "rss_date": "Sat, 21 Nov 2026 07:44:17 +0000"
-    },
-    {
-      "id": "fenland-news-9527873da9cc30b8a078c7a1",
-      "headline": "Wisbech teenager disqualified for drink-driving",
-      "brief": "A 19-year-old woman from Wisbech has been banned from the roads after being caught drink-driving in King’s Lynn. Juste Kantautaite, of Southwell Road, was stopped by police on Blackfriars Road at 4:20am on October 18. Officers conducted a breath test after finding her stationary vehicle, which revealed she had 61mcg of alcohol in 100ml of breath, exceeding the legal limit of 35mcg. \n\nAt Lynn Magistrates’ Court, the court heard that Kantautaite had been persuaded to drink while celebrating a friend’s birthday. She pleaded guilty to the offence and has been disqualified from driving for 17 months. In addition to the ban, she must pay a £400 fine, a £160 victim surcharge, and £85 in court costs.",
-      "original_url": "https://www.lynnnews.co.uk/news/drink-driver-19-persuaded-to-have-alcohol-on-night-out-9492187/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/PPBNEJ5H0FYSJTHFFL20.jpg",
-      "published": "2026-11-21T06:00:00+00:00",
-      "generated_at": "2026-11-21T07:44:15.542455+00:00",
-      "rss_date": "Sat, 21 Nov 2026 07:44:15 +0000"
-    },
-    {
-      "id": "fenland-news-f0559ee65b1d2326433df14b",
-      "headline": "Leicestershire bridge named Britain’s most struck",
-      "brief": "A bridge in Leicestershire has been identified as the most frequently struck structure in the country. According to reports from the Ely East Cambridgeshire News, the site has earned the title of Britain’s most bashed bridge. No further details regarding the specific location or the frequency of these incidents were provided in the report.",
-      "original_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTkZrSEdaanFnN19rX3FxRHlLeU5UZmkzcm1WMy1TQ1JHSGdsajl1eVJMQjBSMWp5VHFtZHRjX1ZOMmlHR3RvbEdJckJpSDdIRUY5YlpibXFkdmN4clh0ZG5iaGpZTHIybjlDbS1PU3hsQ2c0a1Q2T2VpRF81UnVVdkpWcmVOekowNXFNeFR3cnFnVXVkam04R0d2dkliTjlFUzdMQWtMc3h3bVBSLWc?oc=5",
-      "source": "Ely East Cambridgeshire News",
-      "image_url": "",
-      "published": "2026-11-17T22:30:35+00:00",
-      "generated_at": "2026-11-20T20:46:56.318784+00:00",
-      "rss_date": "Fri, 20 Nov 2026 20:46:56 +0000"
-    },
-    {
-      "id": "fenland-news-f01811530ca70b8bd04e7ea5",
-      "headline": "Met Office weather update for March",
-      "brief": "The Met Office has released the latest weather information for March in Cambridgeshire. Residents across the Fens are advised to check the official forecast for the most recent updates regarding local conditions.",
-      "original_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FTUlqd3I3cld3YjRUa09fUnBZOHFsT2lXdlNsbUZsQXltU0xtVUxBaHFQbkctanhLN0xsSGN1Y0QxbUxGQU5YZk5Rdm53R1FXa0VDaEIyaVhqaGx1X3RfbQ?oc=5",
-      "source": "March Chatteris Whittlesey News",
-      "image_url": "",
-      "published": "2024-11-27T13:04:45+00:00",
-      "generated_at": "2026-11-20T20:46:38.165186+00:00",
-      "rss_date": "Fri, 20 Nov 2026 20:46:38 +0000"
-    },
-    {
-      "id": "fenland-news-55c88698b22b9e6ef233f4d7",
-      "headline": "West Norfolk businesses explore new contract opportunities",
-      "brief": "Local firms have been learning about upcoming development projects at the annual Meet the Buyer event held at Lynn Town Hall. Hosted by West Norfolk Council, the free session connected businesses with organisations delivering major infrastructure schemes, including the new Queen Elizabeth Hospital and the West Winch access road.\n\nRepresentatives from project teams, such as Skanska and Costain, provided details on procurement and future work packages. Attendees also received advice from support groups like the Norfolk Chamber of Commerce and the College of West Anglia. Councillor Simon Ring stated the event aims to help local companies understand how they can get involved in the area's ongoing investment projects.",
-      "original_url": "https://www.lynnnews.co.uk/news/one-stop-shop-for-business-opportunities-9492207/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/NRI8HCLKTFLSJHJHVONO.jpg",
-      "published": "2026-11-20T11:31:58+00:00",
-      "generated_at": "2026-11-20T20:46:31.676403+00:00",
-      "rss_date": "Fri, 20 Nov 2026 20:46:31 +0000"
-    },
-    {
-      "id": "fenland-news-92ba2878c63a1617bafd870a",
-      "headline": "Investigation launched following fatal jewellery store robbery",
-      "brief": "Police are investigating a fatal robbery at a jewellery store. Reports indicate that a man has died following the violent incident. No further details regarding the location or the identity of those involved have been released at this stage. Authorities are expected to provide updates as their enquiries continue.",
-      "original_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0dXRTRXJvajRVM3VySVp4MVkzTXVYNFAtbFczczZjQXRrNkdGQlViX09YWDVORGFacm1QVk9DS2F2SnZqZUxmQXA0Z205MDhUM2s4ZmVHV24zMFN0X0E?oc=5",
-      "source": "Peterborough Fenland Edge News",
-      "image_url": "",
-      "published": "2026-11-20T15:49:42+00:00",
-      "generated_at": "2026-11-20T20:46:28.689592+00:00",
-      "rss_date": "Fri, 20 Nov 2026 20:46:28 +0000"
     }
   ]
 }
