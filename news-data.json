@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-11-29T20:59:07.329789+00:00",
+  "updated_at": "2026-11-30T09:09:59.922706+00:00",
   "stories": [
+    {
+      "id": "fenland-news-7753c75152e5b99e51fa950d",
+      "headline": "Warning issued at Queen Elizabeth Hospital following virus outbreak",
+      "brief": "The Queen Elizabeth Hospital in King’s Lynn is urging the public to avoid visiting the site if they have recently experienced flu-like symptoms, vomiting, or diarrhoea. The hospital has confirmed an outbreak of both flu and Covid, with multiple cases currently circulating within the facility. \n\nChief nurse Dawn Collins says cases are rising both in the community and on the wards. Visitors are being asked to wash their hands thoroughly when entering and leaving clinical areas. Those eligible for a flu vaccination are encouraged to get the jab to help protect themselves and others. Patients are also advised to rest and stay hydrated if they are feeling unwell.",
+      "original_url": "https://www.lynnnews.co.uk/news/qeh-issues-warning-following-flu-and-covid-outbreak-9492989/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/S6Q0IRA2WCN6Y44ZF1BM.jpg",
+      "published": "2026-11-26T09:32:24+00:00",
+      "generated_at": "2026-11-30T09:04:44.486786+00:00",
+      "rss_date": "Mon, 30 Nov 2026 09:04:44 +0000"
+    },
+    {
+      "id": "fenland-news-623f1515d983028834ca90a5",
+      "headline": "West Norfolk students compete in tech hackathon finale",
+      "brief": "Fifty students from five schools across King’s Lynn, Downham Market and West Walton have completed a two-day technology challenge at the Corn Exchange in King’s Lynn. The event, known as the Future Talent: Tech Hackathon, tasked teams with creating navigation solutions for the new Queen Elizabeth Hospital. \n\nSpring Tech from Springwood High School took the top prize for their micro-based navigation system. A special recognition award was also given to the Mac-aroni team from Marshland High School for their hospital equipment tracking device. The programme, funded by West Norfolk Council, aims to encourage local young people to pursue careers in technology by providing hands-on experience with coding, design, and project management.",
+      "original_url": "https://www.lynnnews.co.uk/news/tech-challenge-finale-students-put-skills-to-the-test-9493019/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/83IVHRO4F7QOE8KTUK0L.jpg",
+      "published": "2026-11-26T11:08:19+00:00",
+      "generated_at": "2026-11-30T09:04:40.068115+00:00",
+      "rss_date": "Mon, 30 Nov 2026 09:04:40 +0000"
+    },
+    {
+      "id": "fenland-news-a79c0f150e2cf7df49dd4e8d",
+      "headline": "Business updates and school merger concerns across West Norfolk",
+      "brief": "A busy week for West Norfolk businesses has seen the opening of an Esquires coffee shop on King’s Lynn High Street, while the Bushel and Strike pub in Heacham has reopened under new management. Additionally, the Pilates studio Luco Wellness has relocated to larger premises on the North Lynn Industrial Estate.\n\nIn education news, parents have met at Walpole Highway Village Hall to voice concerns regarding a proposed school merger. Meanwhile, Norfolk County Council plans could see nearly 500 fewer school places available across the borough by September 2028. Elsewhere, Springwood High School in King’s Lynn is celebrating a positive Ofsted report, and two men have appeared in court following an alleged break-in at Anmer Hall.",
+      "original_url": "https://www.lynnnews.co.uk/news/top-headlines-coffee-shop-opens-in-town-centre-parents-sc-9493256/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/PKMHRN6PGFBCW06XPLB2.jpg",
+      "published": "2026-11-30T06:00:00+00:00",
+      "generated_at": "2026-11-30T09:04:31.730050+00:00",
+      "rss_date": "Mon, 30 Nov 2026 09:04:31 +0000"
+    },
+    {
+      "id": "fenland-news-dd9bca83bf1539c1ade0ea8f",
+      "headline": "King’s Lynn woman jailed for shoplifting",
+      "brief": "A 37-year-old King’s Lynn woman has been sentenced to prison after stealing alcohol from a town centre shop. Rochelle Baxter, of Goodwins Road, appeared at Lynn Magistrates’ Court via video link on Thursday. The court heard that Baxter took £42.95 worth of alcohol from the B&M store on September 4. \n\nFollowing the incident, Baxter was remanded into custody at HMP Peterborough, where she is expected to remain until the end of January. Her solicitor noted that the defendant has a history of previous theft convictions. Magistrates determined that the time served in custody would serve as an adequate punishment for the offence.",
+      "original_url": "https://www.lynnnews.co.uk/news/prolific-thief-jailed-after-stealing-alcohol-from-b-m-9493331/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/05TI2IRDTKUZ2YMN01PH.jpg",
+      "published": "2026-11-30T06:00:00+00:00",
+      "generated_at": "2026-11-30T09:04:28.730431+00:00",
+      "rss_date": "Mon, 30 Nov 2026 09:04:28 +0000"
+    },
     {
       "id": "fenland-news-fc7a8c103c921b6f59a04e57",
       "headline": "Reform UK candidate wins Long Sutton by-election",
@@ -1056,50 +1100,6 @@
       "published": "2026-11-21T06:00:00+00:00",
       "generated_at": "2026-11-21T07:44:25.884339+00:00",
       "rss_date": "Sat, 21 Nov 2026 07:44:25 +0000"
-    },
-    {
-      "id": "fenland-news-450fbd5a2539f977cb3d074a",
-      "headline": "Thousands gather for Peterborough Christmas lights switch-on",
-      "brief": "Thousands of people have attended the annual Christmas lights switch-on event in Peterborough. The large crowds gathered in the city centre to mark the start of the festive season.",
-      "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vNm95dzhMcEhaNGRXNkZGd09JaDZUZ1Y5TjlzVnFvTUQwY2JsWFZldVlXaTBSSjNyNnVEYWZRc0I0ZnFRWERxYXlQeTljY3FFVXUyeHZWeFBZLVE?oc=5",
-      "source": "Peterborough Fenland Edge News",
-      "image_url": "",
-      "published": "2026-11-21T06:40:07+00:00",
-      "generated_at": "2026-11-21T07:44:23.652061+00:00",
-      "rss_date": "Sat, 21 Nov 2026 07:44:23 +0000"
-    },
-    {
-      "id": "fenland-news-85585810deae9720a9879558",
-      "headline": "East Anglian village named among the region's best",
-      "brief": "A village located one hour from Cambridge has been highlighted for its picturesque appearance. Reports describe the area as featuring colourful cottages and hosting what is being called the best pub in East Anglia. The location is being promoted for its aesthetic appeal to those living in the surrounding region.",
-      "original_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjAtOWEtRXFWWlRtZ3V3UEVzcTNMbjR3LWp0ZGRrTVZFTTFKelF5dTNOZHNPZlloR0FiNDYxTGYtblc5OElyaHV0aXg4SnNSNkpEWXRpdmVkc3ZXX2Y2M1lmWDBGRHFBeDliNjRXUnBva2hwZnhpektlZHVCWHdvRkxUNzBteWVwWW1KbjRB0gGTAUFVX3lxTE5mOUd5SGZhbUkwZ3kzdWtHTFR1OHAxQmNvSEE0MDNnU2FMR3BXR29zOWZIM19FeWdhbDItUElmLTlIQWhzejE0bVFwdkxaU2J4dE5HV3cwanVuTHJ6cjFobE1PdUJJS2p5dzRxTVpKMElHN21NT18wUDd0NDVyeFhMWlUxVkg1d0Jvc3ByUlNoU1duQQ?oc=5",
-      "source": "Ely East Cambridgeshire News",
-      "image_url": "",
-      "published": "2026-11-20T09:38:00+00:00",
-      "generated_at": "2026-11-21T07:44:21.961506+00:00",
-      "rss_date": "Sat, 21 Nov 2026 07:44:21 +0000"
-    },
-    {
-      "id": "fenland-news-f3f7e79c8f47d5acd75aa282",
-      "headline": "Students protest toilet policy at University Academy Long Sutton",
-      "brief": "Pupils at University Academy Long Sutton have staged a protest regarding changes to the school's toilet regulations. The demonstration follows the introduction of new rules concerning student access to facilities at the site. Further details regarding the specific nature of the policy changes or the school's response have not been released at this time.",
-      "original_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BR2JnZURmUTRjNlZfbUZkQ0owOXhXM2Qwal9QY0s2TTRfaDY0T21BR3R3WGx5cnpwTlRVTk5KTEdJSkdNeUZQTTQtNnk3TTVRRDBlQlpDLWlkQQ?oc=5",
-      "source": "Spalding South Holland News",
-      "image_url": "",
-      "published": "2026-05-05T07:00:00+00:00",
-      "generated_at": "2026-11-21T07:44:20.469483+00:00",
-      "rss_date": "Sat, 21 Nov 2026 07:44:20 +0000"
-    },
-    {
-      "id": "fenland-news-233d88a4b9cfb72d554cf25f",
-      "headline": "Cambridgeshire County Council issues battery disposal advice",
-      "brief": "Cambridgeshire County Council is reminding residents about the correct procedures for disposing of batteries. The local authority has issued guidance to help the public manage battery waste safely across the county. Residents are encouraged to check the council’s official website for specific instructions on how and where to recycle used batteries. Following these guidelines ensures that hazardous materials are handled correctly and helps prevent potential fire risks associated with improper disposal. Further details regarding local collection points and recycling services are available through the Cambridgeshire County Council online portal.",
-      "original_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVUlIR2JKRlFCejV0dmxoUV9qU09ldk92MGpjaTdJWkxwaFI0T0NZa1dtMEs3Zmh5enJiWkdDNVFVOFFtYTMteFRhUnZkQkQ4eXZ6aUo5aHBtU01ELTM4OVVUOGpDUXBKTS1FMVFCUnc2LTdsTWNpTTNaeFozWE1VdHRyZU9CVVE?oc=5",
-      "source": "March Chatteris Whittlesey News",
-      "image_url": "",
-      "published": "2022-06-06T13:15:30+00:00",
-      "generated_at": "2026-11-21T07:44:19.092848+00:00",
-      "rss_date": "Sat, 21 Nov 2026 07:44:19 +0000"
     }
   ]
 }
