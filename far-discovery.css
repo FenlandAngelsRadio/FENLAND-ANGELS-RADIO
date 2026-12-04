@@ -12,3 +12,5 @@
 .discovery-card:nth-child(3n) .discovery-cover{background:linear-gradient(140deg,#1c4140,#15171d)}
 .discovery-section{scroll-margin-top:120px}
 .discovery-page .discovery-filters input,.discovery-page .discovery-filters select{box-sizing:border-box}
+
+.discovery-card time.discovery-meta{display:block;margin-top:10px}.discovery-card .discovery-meta+a{margin-top:12px}
