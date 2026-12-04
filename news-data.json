@@ -1,6 +1,94 @@
 {
-  "updated_at": "2026-12-03T08:21:30.759864+00:00",
+  "updated_at": "2026-12-04T08:12:00.686249+00:00",
   "stories": [
+    {
+      "id": "fenland-news-fa3b0e130bb694fac29b3656",
+      "headline": "Police close investigation into Leverington fire",
+      "brief": "Police have concluded their investigation into a fire at Roman Court in Leverington. Emergency services were called to the site on the evening of October 21, where crews from across the region attended the blaze. While the building sustained severe damage, there were no reported injuries.\n\nAlthough the incident was initially treated as arson, officers have confirmed that no evidence of third-party involvement was found following a thorough inquiry. No arrests have been made. The site had been proposed for use as asylum seeker accommodation. Police are still encouraging anyone with information to come forward by calling 101 and quoting reference 35/81906/26.",
+      "original_url": "https://www.fenlandcitizen.co.uk/news/investigations-into-blaze-at-proposed-asylum-seeker-accommod-9494138/",
+      "source": "Fenland Citizen",
+      "image_url": "https://www.fenlandcitizen.co.uk/_media/img/6OIYPWEGFJKX1836GWIQ.jpg",
+      "published": "2026-12-03T15:42:45+00:00",
+      "generated_at": "2026-12-04T08:11:47.277082+00:00",
+      "rss_date": "Fri, 04 Dec 2026 08:11:47 +0000"
+    },
+    {
+      "id": "fenland-news-c8b20098e74447ed094e06f5",
+      "headline": "Nominations close for West Norfolk Mayor’s Business Awards",
+      "brief": "Nominations have closed for the 38th West Norfolk Mayor’s Business Awards, with judges now preparing the shortlist. The event, which features 12 categories, will be held at the Alive Corn Exchange in King’s Lynn on Friday, March 5. \n\nThe awards recognise local achievements across sectors including agriculture, retail, and tourism. Last year’s Leisure and Tourism award was presented to the Majestic Cinema in King’s Lynn. Organisers confirmed that the ceremony will also see the announcement of the Mayor’s Business of the Year, a title selected by judges from the pool of category winners. The event is sponsored by the West Norfolk Council, the Lynn News, and Your Local Paper.",
+      "original_url": "https://www.lynnnews.co.uk/news/who-will-follow-in-cinema-s-footsteps-to-be-crowned-leisure-9494137/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/OH7HG81F6IZZDK0UXX80.jpg",
+      "published": "2026-12-04T06:00:00+00:00",
+      "generated_at": "2026-12-04T08:11:45.042354+00:00",
+      "rss_date": "Fri, 04 Dec 2026 08:11:45 +0000"
+    },
+    {
+      "id": "fenland-news-b36fd739f2098d72750e3cd8",
+      "headline": "Speed cushions planned for Peterborough street",
+      "brief": "New speed cushions are set to be installed on a street in Peterborough. The measures are being introduced in an effort to tackle reckless driving in the area. The project follows reports of concerns regarding road safety.",
+      "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6aDgwX0VzVnpVb0dya0Z2NzFERW43NTJocGVhV2lnZFMyaUdlRUY2aWNNbWlVR1pkX3l6ZzE2S0VtX3NSNExaME9fRFlYSkZTb0VBNXByc0lUUkU?oc=5",
+      "source": "Peterborough Fenland Edge News",
+      "image_url": "",
+      "published": "2026-12-04T06:21:01+00:00",
+      "generated_at": "2026-12-04T08:11:40.679341+00:00",
+      "rss_date": "Fri, 04 Dec 2026 08:11:40 +0000"
+    },
+    {
+      "id": "fenland-news-acd47276757131652f6a58af",
+      "headline": "Cambridgeshire MP launches campaign for improved mobile coverage",
+      "brief": "A Cambridgeshire Member of Parliament has started a petition calling for better mobile phone signal across the region. The campaign aims to address connectivity issues currently affecting local residents. Further details regarding the petition and how constituents can participate are expected to be released as the initiative progresses.",
+      "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83cEEtU1NtV1R3N2syRXZMbHpRY0k0UGlFSnpEUXJtbDBOM2tyeFZiemozU2EyWWdGWnBkSTdJTDBPOWtMZGFMU2V3XzBMZnFyYkJXYlMtMVA2X00?oc=5",
+      "source": "Ely East Cambridgeshire News",
+      "image_url": "",
+      "published": "2026-12-04T05:47:47+00:00",
+      "generated_at": "2026-12-04T08:11:34.878885+00:00",
+      "rss_date": "Fri, 04 Dec 2026 08:11:34 +0000"
+    },
+    {
+      "id": "fenland-news-b5c255685bcd659c3049502b",
+      "headline": "Long Sutton waste site operator receives £1 million fine",
+      "brief": "An operator of an illegal waste site in Long Sutton has been ordered to pay one million pounds. The penalty follows legal action concerning the unauthorised management of waste at the location. No further details regarding the operator or the specific nature of the site have been released at this time.",
+      "original_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFd3dXSEhaMTFucUNpRllGWXV2R2trR3l3VEVJR1ZRMXpxWVJuZ3Q5WGxnX2dGeEdOM1ZqY3hVdGV4OUxoRzZESjFNXzFqemdNb1dIV2Z5WWJldw?oc=5",
+      "source": "Spalding South Holland News",
+      "image_url": "",
+      "published": "2025-11-20T08:00:00+00:00",
+      "generated_at": "2026-12-04T08:11:33.604790+00:00",
+      "rss_date": "Fri, 04 Dec 2026 08:11:33 +0000"
+    },
+    {
+      "id": "fenland-news-79496cd33fa495171d30c7f0",
+      "headline": "Police interview boy following alleged school assault",
+      "brief": "Police have interviewed a boy following reports of an assault at a school in Cambridgeshire. Officers are investigating the incident involving two pupils. No further details regarding the location of the school or the condition of those involved have been released at this time.",
+      "original_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN21YM0UydjBvd3BmUU9GZTZvdk9oRUJ1bUEtODk5d2E2MVdmYUM5bkxYMHVGWHd3SEJIWDlBX3FoZF96aEhsSXg4c3RES3Y2X2ZmRkVjQWZTd2FuRGFPWmNNZEtyNXlzbnVPWFVaUnZ2VjBEOEdIQndiSGZVRDF2dENZWUJVSDllN0cwbWxGLTNXREVRQ1dhYWtR?oc=5",
+      "source": "March Chatteris Whittlesey News",
+      "image_url": "",
+      "published": "2026-12-02T12:13:00+00:00",
+      "generated_at": "2026-12-04T08:11:32.595851+00:00",
+      "rss_date": "Fri, 04 Dec 2026 08:11:32 +0000"
+    },
+    {
+      "id": "fenland-news-e1c9990bc12de9db718b8e1b",
+      "headline": "Army bomb disposal team called to Wisbech school",
+      "brief": "Army bomb disposal experts were called to St Peter’s C of E Junior School in Wisbech this morning. Police attended the site at approximately 8:30am after a member of the public handed in a bullet found nearby. Upon inspection, the military team confirmed the item was a spent munition and subsequently removed it from the scene.\n\nPolice are reminding the public that if any suspected ammunition, firearms, or explosives are discovered, they should not be touched. Residents are advised to contact the police immediately if they come across such items.",
+      "original_url": "https://www.fenlandcitizen.co.uk/news/army-bomb-disposal-experts-called-to-school-after-bullet-dis-9494145/",
+      "source": "Fenland Citizen",
+      "image_url": "https://www.fenlandcitizen.co.uk/_media/img/VDM2MXZQRWCZ8H36GX2F.jpg",
+      "published": "2026-12-03T15:59:39+00:00",
+      "generated_at": "2026-12-04T08:11:30.586276+00:00",
+      "rss_date": "Fri, 04 Dec 2026 08:11:30 +0000"
+    },
+    {
+      "id": "fenland-news-4e52e420356a4632cd672be6",
+      "headline": "Deborah Heneghan to seek re-election in King’s Lynn",
+      "brief": "Labour councillor Deborah Heneghan has announced she will stand for re-election in the St Margaret’s with St Nicholas ward. Heneghan, who was first elected to the borough council in 2023, confirmed her intention to run again in the upcoming local elections scheduled for May 2027.\n\nReflecting on her current term, the councillor highlighted local projects including improvements to the Baxter’s Plain area, the opening of the new library, and the ongoing renovation of the Guildhall. She also noted her involvement in local initiatives such as supporting the West Lynn ferry service and various environmental improvements. Voters will decide the future composition of the council when they head to the polls in May 2027.",
+      "original_url": "https://www.lynnnews.co.uk/news/friday-politics-i-will-again-be-standing-as-labour-s-candi-9493933/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/2Y2Y8IKYDVRA5NQLW8CA.jpg",
+      "published": "2026-12-04T06:00:00+00:00",
+      "generated_at": "2026-12-04T08:11:22.529263+00:00",
+      "rss_date": "Fri, 04 Dec 2026 08:11:22 +0000"
+    },
     {
       "id": "fenland-news-0f116df1243ac3b3d8b6568c",
       "headline": "Calls for greater transparency over Wisbech Port finances",
@@ -1012,94 +1100,6 @@
       "published": "2026-11-23T13:12:09+00:00",
       "generated_at": "2026-11-24T10:28:11.025460+00:00",
       "rss_date": "Tue, 24 Nov 2026 10:28:11 +0000"
-    },
-    {
-      "id": "fenland-news-df42c044b52dd862a0f7486a",
-      "headline": "New coffee shop to open in King’s Lynn",
-      "brief": "A new branch of Esquires The Organic Coffee Co. is scheduled to open in King’s Lynn this Wednesday, November 25. The café is located on the High Street at the site of the former Burtons and Coneys menswear store. \n\nSignage has been visible at the premises for several weeks, and preparations are now nearing completion with furniture and lighting installed. The franchise, which already operates a site in Swaffham, specialises in organic and Fairtrade coffee. This opening follows the brand’s announcement in October that it would be expanding into the town.",
-      "original_url": "https://www.lynnnews.co.uk/news/new-town-centre-coffee-shop-set-to-open-on-wednesday-9492502/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/JNQ1CGRXVOQIJMQP6UBG.jpg",
-      "published": "2026-11-23T13:59:54+00:00",
-      "generated_at": "2026-11-24T10:27:54.979093+00:00",
-      "rss_date": "Tue, 24 Nov 2026 10:27:54 +0000"
-    },
-    {
-      "id": "fenland-news-e208a6ade853766b061e40b1",
-      "headline": "Murder investigation launched in Wisbech",
-      "brief": "Police remain at a property on Alexandra Road in Wisbech following the death of a 61-year-old woman. Officers were called to the scene at approximately 9:50pm on Saturday. A 62-year-old man was arrested at the location on suspicion of murder and is currently in police custody.\n\nDetective Inspector Andrew Moralee of the major crime unit has described the event as an isolated incident and confirmed that officers are not searching for anyone else. Residents with information are encouraged to contact the police online or by calling 101, quoting Operation Emeth. Investigations at the site are ongoing.",
-      "original_url": "https://www.fenlandcitizen.co.uk/news/police-remain-at-suspected-murder-scene-after-61-year-old-wo-9492417/",
-      "source": "Fenland Citizen",
-      "image_url": "https://www.fenlandcitizen.co.uk/_media/img/O70V0JNPIUTB7WWW04KF.jpg",
-      "published": "2026-11-23T09:48:59+00:00",
-      "generated_at": "2026-11-24T00:24:35.441514+00:00",
-      "rss_date": "Tue, 24 Nov 2026 00:24:35 +0000"
-    },
-    {
-      "id": "fenland-news-119f2f324db0db0da3644101",
-      "headline": "West Norfolk students showcase musical talents at Marshland High School",
-      "brief": "Marshland High School in West Walton has hosted an annual musical workshop for students across the West Norfolk Academies Trust. Fifty-two pupils, including 41 from primary schools and 11 from the host secondary school, spent the day developing their skills on brass, woodwind, string, and piano instruments.\n\nThe event saw a 20 per cent increase in participation compared to last year. Students worked in wind and string ensembles before performing for families in the school hall. Organisers say the initiative aims to build confidence and teamwork, providing young musicians with opportunities to apply skills learned during their weekly lessons. The workshop is part of a wider programme that rotates annually between the trust’s various high schools.",
-      "original_url": "https://www.lynnnews.co.uk/news/youngsters-hit-the-right-chord-and-showcase-talent-at-musica-9492551/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/KKC5EBROR6BXHLLZKDZS.jpg",
-      "published": "2026-11-23T16:37:37+00:00",
-      "generated_at": "2026-11-24T00:24:33.443312+00:00",
-      "rss_date": "Tue, 24 Nov 2026 00:24:33 +0000"
-    },
-    {
-      "id": "fenland-news-cdd33f18a06dc2bad94f6ffc",
-      "headline": "Solihull Moors FC confirms partnership renewal",
-      "brief": "Solihull Moors Football Club has announced that Midland Eye will continue as an official club partner. The agreement sees the renewal of the existing commercial relationship between the two organisations.",
-      "original_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTdkTmw1dFlLaF9TeEdvcEdfZm4ybDFLcTBjT3plMVl3NnNDaWh5OGJtTmc2TWp6QW5VY3JXVEYyNVNQT185cnZRbDZwdmhPdUNCcG1CbjVSS1phNjN1NTJhOXlwTWdYQlZ5N1J0RWpsX1EzUUxhRUZZVFJGcnlKZlFn?oc=5",
-      "source": "Peterborough Fenland Edge News",
-      "image_url": "",
-      "published": "2026-11-23T13:21:58+00:00",
-      "generated_at": "2026-11-24T00:24:31.178594+00:00",
-      "rss_date": "Tue, 24 Nov 2026 00:24:31 +0000"
-    },
-    {
-      "id": "fenland-news-9a7d24f98201b65b702b4318",
-      "headline": "Construction begins on new £24 million Wisbech school",
-      "brief": "Work has officially started on a new £24 million secondary school in Wisbech. Being built by Henry Brothers on the grounds of the Thomas Clarkson Academy, the facility will provide 600 places for students in years seven to eleven. The school will be managed by the Brooke Weston Trust and is designed to address the rising demand for secondary education in the area.\n\nThe development features sustainable design elements, including a bio-solar roof and photovoltaic panels to improve energy efficiency. The project was procured through the Department for Education construction framework and is expected to provide a modern learning environment for the growing local community.",
-      "original_url": "https://www.fenlandcitizen.co.uk/news/work-gets-underway-for-new-24m-secondary-school-to-help-mee-9492503/",
-      "source": "Fenland Citizen",
-      "image_url": "https://www.fenlandcitizen.co.uk/_media/img/VZL1QYY6OU2YBDDGL94Y.jpg",
-      "published": "2026-11-23T14:00:41+00:00",
-      "generated_at": "2026-11-24T00:24:24.862082+00:00",
-      "rss_date": "Tue, 24 Nov 2026 00:24:24 +0000"
-    },
-    {
-      "id": "fenland-news-b7be18d555521bafffd893e2",
-      "headline": "West Norfolk schools support Children in Need",
-      "brief": "Pupils and staff across the West Norfolk Academies Trust took part in fundraising activities for BBC Children in Need on Friday, November 13. Schools in Hunstanton, King’s Lynn, Clenchwarton, Heacham, and Walpole Cross Keys joined the national appeal by swapping uniforms for yellow, spots, and Pudsey Bear ears.\n\nParticipants engaged in various classroom activities, games, and assemblies to learn about the charity’s work supporting disadvantaged children. Schools involved included Smithdon High, Heacham Infant and Nursery, West Lynn Primary, Clenchwarton Primary, and Walpole Cross Keys Primary. Families were encouraged to contribute to the cause through digital donations, with staff highlighting the importance of teaching students about responsibility and supporting those in difficult situations.",
-      "original_url": "https://www.lynnnews.co.uk/news/schools-rally-together-for-wholesome-charity-fundraiser-9492569/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/1D6NUGNBOXCOUPJQQ6I8.jpg",
-      "published": "2026-11-23T17:20:36+00:00",
-      "generated_at": "2026-11-24T00:24:22.661759+00:00",
-      "rss_date": "Tue, 24 Nov 2026 00:24:22 +0000"
-    },
-    {
-      "id": "fenland-news-267079140b02818675aff2c1",
-      "headline": "Conservative majority secured in East Cambridgeshire",
-      "brief": "The Conservative Party has gained a majority on East Cambridgeshire District Council. This shift in control follows the defection of a former Liberal Democrat councillor to the Conservative group. The change in political balance was confirmed following the announcement of the councillor's move.",
-      "original_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KQzJiYWM4bEw5X3Q3LVF0WUM0VWlWc0ZhYTlITmFzOWd0QTIyVnVYSHYxMHkzaGxFWWs4OVljVFhWak1PLTFrRXdjc1dWOV9KTnBlUWN3SU9aMnhy?oc=5",
-      "source": "Ely East Cambridgeshire News",
-      "image_url": "",
-      "published": "2026-06-15T07:00:00+00:00",
-      "generated_at": "2026-11-23T08:18:16.269002+00:00",
-      "rss_date": "Mon, 23 Nov 2026 08:18:16 +0000"
-    },
-    {
-      "id": "fenland-news-d5aaf0b6476c8301b70a4afd",
-      "headline": "Busy month of community projects for Priory Rotary Club",
-      "brief": "The Priory Rotary Club has completed a series of community projects across the King’s Lynn area. Volunteers recently planted a new oak tree and created a wildflower bed at Wootton Park. The club also hosted its annual technology tournament for students from five local schools, and served a harvest lunch to 80 elderly residents in Dersingham. \n\nFinancial support has also been provided to several charities, including the Tapping House hospice and the Fairstead Community Shop. Looking ahead, the club is preparing for its annual Swimarathon, scheduled for February 6 at St James Pool in King’s Lynn. Those interested in joining the club or learning more about their upcoming events can visit the Priory Rotary website.",
-      "original_url": "https://www.lynnnews.co.uk/news/priory-rotarians-present-cheques-create-a-wildflower-bed-an-9491834/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/WXCN1WLJ4HG226P1GAS7.jpg",
-      "published": "2026-11-18T12:28:12+00:00",
-      "generated_at": "2026-11-23T08:18:15.128992+00:00",
-      "rss_date": "Mon, 23 Nov 2026 08:18:15 +0000"
     }
   ]
 }
