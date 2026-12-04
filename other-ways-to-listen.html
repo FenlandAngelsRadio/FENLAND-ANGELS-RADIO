@@ -10,16 +10,28 @@
 <script src="site-nav.js?v=6" defer></script>
   
 <style>
-.simple-hero{padding:70px 3.5vw 40px;min-height:310px;background:radial-gradient(circle at 15% 25%,rgba(215,25,32,.18),transparent 35%)}
-.simple-hero h1{font-size:clamp(46px,6vw,76px);margin:10px 0 16px;line-height:.95}
+.simple-hero{padding:64px 3.5vw 38px;background:radial-gradient(circle at 15% 25%,rgba(215,25,32,.18),transparent 45%)}
+.simple-hero h1{font-size:clamp(42px,6vw,76px);margin:10px 0 18px;line-height:1.05}
 .simple-hero h1 span{color:#ff3138}
-.simple-wrap{padding:0 3.5vw 70px}
-.simple-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.simple-card{padding:26px;border:1px solid #2d3037;border-radius:16px;background:#0d0f13}
-.simple-card h2,.simple-card h3{margin-top:0}
-.simple-card p{color:#cfd2d9;line-height:1.65}
-.simple-card a{color:#ff4b50;text-decoration:none;font-weight:800}
-@media(max-width:760px){.simple-hero,.simple-wrap{padding-left:18px;padding-right:18px}.simple-grid{grid-template-columns:1fr}}
+.simple-wrap{padding:0 3.5vw 70px;max-width:1500px;margin:auto}
+.simple-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.listen-card{min-width:0;position:relative;border:1px solid #593438;border-radius:18px;overflow:hidden;background:linear-gradient(145deg,#8e121c,#330c13 80%);box-shadow:0 12px 28px #0003}
+.listen-tile{display:flex;flex-direction:column;min-height:330px;box-sizing:border-box;padding:30px 28px 130px;color:#fff;text-decoration:none;height:100%;position:relative}
+.listen-tile h2{font-size:clamp(24px,2.4vw,34px);line-height:1.12;margin:0 0 16px;font-weight:850;letter-spacing:-.6px}
+.listen-tile p{font-size:16px;line-height:1.6;color:#f0dde0;margin:0 0 20px;max-width:32ch}
+.listen-action{font-size:15px;font-weight:800;color:#ffe3a0;margin-top:auto;max-width:calc(100% - 60px)}
+.platform-badge{position:absolute;right:24px;bottom:24px;width:90px;height:90px;background:#fff;color:#171820;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:900;font-size:17px;letter-spacing:-.5px;padding:8px;box-sizing:border-box;box-shadow:0 5px 24px #0003}
+.listen-card:has(a):hover{border-color:#e9bf55;background:linear-gradient(145deg,#b01824,#480c15 80%)}
+.listen-tile:focus-visible{outline:3px solid #ffe3a0;outline-offset:-5px}
+.listen-coming{background:linear-gradient(145deg,#302a1a,#171810);border-color:#776338}
+.listen-status{align-self:flex-start;background:#f7d37d;color:#241900;border-radius:50px;padding:6px 12px;font-weight:800;margin-bottom:16px;font-size:14px}
+.listen-note{color:#cfd2d9;line-height:1.65;margin:28px 0 0;font-size:15px}
+.listen-help{padding:24px;margin-top:28px;border:1px solid #34363b;border-radius:16px;background:#101216}
+.listen-help h2{font-size:24px;margin:0 0 12px}
+.listen-help p{color:#d7d9df;line-height:1.7;margin:8px 0}
+@media(max-width:1000px){.simple-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.simple-hero,.simple-wrap{padding-left:18px;padding-right:18px}.simple-grid{grid-template-columns:1fr;gap:16px}.listen-tile{min-height:300px;padding:26px 24px 122px}.simple-hero{padding-top:38px}.listen-tile h2{font-size:30px}}
+@media(prefers-reduced-motion:no-preference){.listen-card{transition:border-color .2s,background .2s}}
 </style>
 
 </head>
@@ -29,15 +41,82 @@
 <section class="simple-hero">
   <p class="eyebrow">ON AIR</p>
   <h1>Other Ways to <span>Listen</span></h1>
-  <p class="lead">Listen to Fenland Angels Radio wherever you are.</p>
+  <p class="lead">At home, on the move or on your smart speaker. Find your favourite way to hear The Sound of the Fens.</p>
 </section>
 <section class="simple-wrap">
-  <div class="simple-grid">
-    <article class="simple-card"><h2>FAR App</h2><p>Install the Fenland Angels Radio web app on a supported phone, tablet or computer.</p><a href="app/">Open the FAR App →</a></article>
-<article class="simple-card"><h2>Website</h2><p>Listen directly from fenlandangelsradio.co.uk using the live player.</p><a href="index.html">Listen on the website →</a></article>
-<article class="simple-card"><h2>In the Car</h2><p>Open FAR on your phone and connect to your car audio using Bluetooth or your normal phone audio connection.</p></article>
-<article class="simple-card"><h2>Smart Speakers</h2><p>Smart-speaker listening options will be added here when available.</p></article>
+  <div class="simple-grid" aria-label="Ways to listen">
+<article class="listen-card" data-platform="iphone &amp; ipad">
+<a class="listen-tile" href="app/">
+<h2>iPhone &amp; iPad</h2>
+<p>Install the FAR web app from Safari: Share → Add to Home Screen.</p>
+<span class="listen-action">Open the FAR app <span aria-hidden="true">↗</span></span>
+<span class="platform-badge" aria-hidden="true">iOS</span>
+</a></article>
+<article class="listen-card" data-platform="android">
+<a class="listen-tile" href="app/">
+<h2>Android</h2>
+<p>Install the FAR web app from your browser’s menu, or listen straight away.</p>
+<span class="listen-action">Open the FAR app <span aria-hidden="true">↗</span></span>
+<span class="platform-badge" aria-hidden="true">Android</span>
+</a></article>
+<article class="listen-card listen-coming" data-platform="dab">
+<div class="listen-tile">
+<h2>DAB</h2><span class="listen-status">Coming soon</span>
+<p>Coming soon. Keep listening online while we prepare our next chapter.</p>
+
+<span class="platform-badge" aria-hidden="true">DAB+</span>
+</div></article>
+<article class="listen-card" data-platform="listen live">
+<a class="listen-tile" href="index.html">
+<h2>Listen Live</h2>
+<p>Your local station, straight from our website. Tap play and join us.</p>
+<span class="listen-action">Listen live <span aria-hidden="true">↗</span></span>
+<span class="platform-badge" aria-hidden="true">FAR</span>
+</a></article>
+<article class="listen-card" data-platform="amazon alexa">
+<a class="listen-tile" href="https://www.amazon.co.uk/s?k=Fenland+Angels+Radio&amp;i=alexa-skills" target="_blank" rel="noopener noreferrer">
+<h2>Amazon Alexa</h2>
+<p>Search for the Fenland Angels Radio skill in the Alexa app and enable it.</p>
+<span class="listen-action">Find our Alexa skill <span aria-hidden="true">↗</span></span>
+<span class="platform-badge" aria-hidden="true">alexa</span>
+</a></article>
+<article class="listen-card" data-platform="radio uk">
+<a class="listen-tile" href="https://www.radio-uk.co.uk/fenland-angels-sounds" target="_blank" rel="noopener noreferrer">
+<h2>Radio UK</h2>
+<p>Open Fenland Angels Radio on Radio UK and save us to your favourites.</p>
+<span class="listen-action">Listen on Radio UK <span aria-hidden="true">↗</span></span>
+<span class="platform-badge" aria-hidden="true">Radio UK</span>
+</a></article>
+<article class="listen-card" data-platform="mytuner radio">
+<a class="listen-tile" href="https://mytuner-radio.com/radio/fenland-angels-sounds-521616/" target="_blank" rel="noopener noreferrer">
+<h2>myTuner Radio</h2>
+<p>Listen online or find Fenland Angels Radio in the myTuner app.</p>
+<span class="listen-action">Listen on myTuner <span aria-hidden="true">↗</span></span>
+<span class="platform-badge" aria-hidden="true">myTuner</span>
+</a></article>
+<article class="listen-card" data-platform="tunein radio">
+<a class="listen-tile" href="https://tunein.com/radio/Fenland-Angels-Radio-s361120/" target="_blank" rel="noopener noreferrer">
+<h2>TuneIn Radio</h2>
+<p>Find Fenland Angels Radio on TuneIn, online and in the app.</p>
+<span class="listen-action">Listen on TuneIn <span aria-hidden="true">↗</span></span>
+<span class="platform-badge" aria-hidden="true">TUNEIN</span>
+</a></article>
+<article class="listen-card" data-platform="sonos">
+<a class="listen-tile" href="https://support.sonos.com/en-gb/article/use-tunein-to-add-internet-radio-station-urls-to-sonos" target="_blank" rel="noopener noreferrer">
+<h2>Sonos</h2>
+<p>Search for Fenland Angels Radio through TuneIn in the Sonos app. Need help? Follow the Sonos guide.</p>
+<span class="listen-action">Sonos listening guide <span aria-hidden="true">↗</span></span>
+<span class="platform-badge" aria-hidden="true">SONOS</span>
+</a></article>
+<article class="listen-card" data-platform="in the car">
+<a class="listen-tile" href="app/">
+<h2>In the Car</h2>
+<p>Listen through the FAR web app using your phone’s Bluetooth connection. Set it up before you drive.</p>
+<span class="listen-action">Open the FAR app <span aria-hidden="true">↗</span></span>
+<span class="platform-badge" aria-hidden="true">CAR</span>
+</a></article>
   </div>
+<div class="listen-help"><h2>Take FAR with you</h2><p>The FAR app is a web app: open it on your phone, then add it to your Home Screen. No app-store download is needed.</p><p>For Alexa, enable the Fenland Angels Radio skill, then say “Alexa, open Fenland Angels Radio”. Platform availability can vary by device and country.</p></div>
 </section>
 </main>
 <footer>
@@ -84,5 +163,30 @@
   </div>
 
 </footer>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="events-config.js"></script><script>(async()=>{try{const db=supabase.createClient(FAR_EVENTS_CONFIG.SUPABASE_URL,FAR_EVENTS_CONFIG.SUPABASE_ANON_KEY),{data}=await db.from('far_listen_platforms').select('*').eq('enabled',true).order('sort_order').order('id'),g=document.querySelector('.simple-grid'),e=v=>String(v||'').replace(/[&<>"]/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[x]));if(data&&data.length)g.innerHTML=data.map(p=>'<article class="simple-card"><h2>'+(p.icon?e(p.icon)+' ':'')+e(p.title)+'</h2><p>'+e(p.description)+'</p>'+(p.button_url?'<a href="'+e(p.button_url)+'">'+e(p.button_text||'Open')+' →</a>':'')+'</article>').join('')}catch(e){console.error(e)}})();</script></body>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="events-config.js"></script><script>
+(async()=>{
+  try{
+    const db=supabase.createClient(FAR_EVENTS_CONFIG.SUPABASE_URL,FAR_EVENTS_CONFIG.SUPABASE_ANON_KEY);
+    const {data,error}=await db.from('far_listen_platforms').select('*').eq('enabled',true).order('sort_order').order('id');
+    if(error||!data)return;
+    const grid=document.querySelector('.simple-grid');
+    const existing=new Set([...grid.querySelectorAll('h2')].map(h=>h.textContent.trim().toLowerCase()));
+    // Retain the built-in listening guide; display additional administrator-managed platforms.
+    ['far app','website','smart speakers'].forEach(title=>existing.add(title));
+    for(const p of data){
+      const title=String(p.title||'').trim();
+      if(!title||existing.has(title.toLowerCase()))continue;
+      let url;try{url=new URL(p.button_url,location.href);if(!['https:','http:'].includes(url.protocol))continue}catch{continue}
+      const article=document.createElement('article');article.className='listen-card';
+      const link=document.createElement('a');link.className='listen-tile';link.href=url.href;
+      if(url.origin!==location.origin){link.target='_blank';link.rel='noopener noreferrer'}
+      const heading=document.createElement('h2');heading.textContent=title;
+      const description=document.createElement('p');description.textContent=p.description||'';
+      const action=document.createElement('span');action.className='listen-action';action.textContent=(p.button_text||'Listen now')+' ↗';
+      const badge=document.createElement('span');badge.className='platform-badge';badge.setAttribute('aria-hidden','true');badge.textContent=p.icon||title.split(' ').slice(0,2).join(' ');
+      link.append(heading,description,action,badge);article.append(link);grid.append(article);existing.add(title.toLowerCase());
+    }
+  }catch(error){console.error('Additional listening options could not load.',error)}
+})();
+</script></body>
 </html>
