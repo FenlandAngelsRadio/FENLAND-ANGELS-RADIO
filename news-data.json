@@ -1,6 +1,94 @@
 {
-  "updated_at": "2026-12-05T08:30:20.508710+00:00",
+  "updated_at": "2026-12-05T20:56:40.096102+00:00",
   "stories": [
+    {
+      "id": "fenland-news-be310bf5d49797c104ed0196",
+      "headline": "Live facial recognition technology to be used in Wisbech",
+      "brief": "Police are set to deploy live facial recognition technology in Wisbech for the first time this week. The system will be in operation at Market Square tomorrow, Tuesday December 1, and Wednesday December 2. The technology compares live camera feeds against a watchlist of wanted individuals, high-risk offenders, and those with outstanding warrants.\n\nOfficers will be present throughout the deployment to answer questions from the public regarding how the system works and the safeguards in place. Any images that do not trigger a match are deleted automatically, while potential matches are reviewed by an officer. This follows previous deployments of the technology in Peterborough and Cambridge.",
+      "original_url": "https://www.fenlandcitizen.co.uk/news/police-to-use-advanced-technology-to-track-down-wanted-offen-9493427/",
+      "source": "Fenland Citizen",
+      "image_url": "https://www.fenlandcitizen.co.uk/_media/img/72VEYGR53UHQ03RSGYH0.jpg",
+      "published": "2026-11-30T10:28:25+00:00",
+      "generated_at": "2026-12-05T20:56:32.286829+00:00",
+      "rss_date": "Sat, 05 Dec 2026 20:56:32 +0000"
+    },
+    {
+      "id": "fenland-news-b07f68aa3ad32c70533f5bfb",
+      "headline": "West Norfolk Council approves 20-year King’s Lynn regeneration plan",
+      "brief": "West Norfolk Council has voted to approve a new masterplan and parking strategy for King’s Lynn. The ambitious project, which aims to reshape the town centre over the next two decades, received support from the majority of councillors during a meeting last night. \n\nThe strategy includes proposals for the Tuesday Market Place, though officials have confirmed that the town’s historic Mart and markets will be protected. While the plans faced some criticism regarding potential changes to parking access, supporters argued the vision is necessary to adapt to modern consumer habits. The council noted that the strategy remains flexible, allowing for adjustments as the long-term regeneration project progresses.",
+      "original_url": "https://www.lynnnews.co.uk/news/council-pushes-forward-with-ambitious-regeneration-plans-f-9494299/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/4486343C7L587HJDM1PD.jpg",
+      "published": "2026-12-04T14:39:56+00:00",
+      "generated_at": "2026-12-05T20:56:29.277326+00:00",
+      "rss_date": "Sat, 05 Dec 2026 20:56:29 +0000"
+    },
+    {
+      "id": "fenland-news-a8643831ca06d7192989db43",
+      "headline": "Peterborough United draw with Oxford United",
+      "brief": "Peterborough United have finished their latest League One fixture with a draw. The match against Oxford United ended with a final score of one-one. Highlights of the game are currently available via Sky Sports.",
+      "original_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUnlXY2I3dlhHQURrdmlhQ0dwV3RjZVhUZXhUWF81YWw3WmczNXQ2dzF1Wjk4bkRTTkk2b3B1UUdDSlJYNEVhdTFXNEppbUMyQ0FyWHYwcUk1V2VTMTJwYjF1ZDhvRTRZTG9PYVhUazRiZmJPR1BZQy05MTZyVmppdmdPOXBLcGswcG9CWGU0VUE1RDQ4by1JQi1QSQ?oc=5",
+      "source": "Peterborough Fenland Edge News",
+      "image_url": "",
+      "published": "2026-12-05T17:17:18+00:00",
+      "generated_at": "2026-12-05T20:56:26.954122+00:00",
+      "rss_date": "Sat, 05 Dec 2026 20:56:26 +0000"
+    },
+    {
+      "id": "fenland-news-a410bbf0b03e3fcf4083a999",
+      "headline": "Chatteris businesses concerned over ten-week road closure",
+      "brief": "Traders in Chatteris are expressing concern regarding a planned ten-week road closure in the town. Local business owners fear the disruption could lead to a significant loss of trade while the work is carried out. Details regarding the specific location of the closure or the start date have not been confirmed, but the project is expected to impact the local economy for more than two months.",
+      "original_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLXJnclVyYmtTT2dZVmZiUnNsNFY1UFMwLVlQSUpGSmNHenZxZ1dEN3Vidk1xU0ljaktIR1RULUZRa05YQnFza3ZPVTJFdUw3a0J2cERKSEczdC1mb081enRkVWhkUlBsTTBuRjRTNG4weXNwd3I0Rk55VVhKMzhCbEhRSDdIWF9qeUVBN2ExUVJ2YlhjRnVmRWFoUnpFdw?oc=5",
+      "source": "Ely East Cambridgeshire News",
+      "image_url": "",
+      "published": "2026-12-04T15:51:00+00:00",
+      "generated_at": "2026-12-05T20:56:24.465379+00:00",
+      "rss_date": "Sat, 05 Dec 2026 20:56:24 +0000"
+    },
+    {
+      "id": "fenland-news-670e3ab81b17b6bc7b390da4",
+      "headline": "Sutton extend lead at the top of the table",
+      "brief": "Sutton have moved 35 points clear at the top of the standings following a decisive win in their latest derby match. The result strengthens their position as they continue their campaign.",
+      "original_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZlpDc2xVZFhvWFVIVTNpNnJRcWlIREI4c2hHY0JPZkx3MVZsbWdVaHpsZER6NWpHWHlEeTVna21yWkx1OXE0cFkzQ1RrX2N5SnZZaUlkMXZWN2hwcDJPMjk4MUs3WnpQNy1URzl5NXJQM0QyT3pxR0VwMkxYS1pNS2I5Wng4VWx3T3VXU25qWklZVV9TdXUzeHZjMWhHNlNla3NwT3R1NkZzMmhDaE4yUWFxSjc?oc=5",
+      "source": "Spalding South Holland News",
+      "image_url": "",
+      "published": "2026-07-05T07:00:00+00:00",
+      "generated_at": "2026-12-05T20:56:23.561818+00:00",
+      "rss_date": "Sat, 05 Dec 2026 20:56:23 +0000"
+    },
+    {
+      "id": "fenland-news-294c2f8b633483635c541efa",
+      "headline": "Whittlesey teenager secures three silver medals at world championships",
+      "brief": "A teenager from Whittlesey has returned home with three silver medals following a successful performance at a recent world championship event. The local competitor earned the podium finishes after a series of closely contested battles during the tournament.",
+      "original_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONEhhZmQ4QjNLaFQ0N3BvbUo0dHJJbU1Hd2hlUnN1NjA2OVo5dldPU2R2QUdhWmstMG1KMlJXdGNGdVdsaEhOTWJvRmhKb2ZIVWFLSjM1czRoSGJaeDNxRjRNZTNfLVo2NzJDdUowQU90SzRSRmxweGV1SVlMWklzdEQtaWRfT2tPdVAxalZDYkFod2xXMzJEQ2prTUtqeGpBOG9BRmloa2Z4eExZRzVvakx3QkVQMVROQzl2cFB4SlVka2s1bEE?oc=5",
+      "source": "March Chatteris Whittlesey News",
+      "image_url": "",
+      "published": "2026-12-02T08:48:09+00:00",
+      "generated_at": "2026-12-05T20:56:22.070101+00:00",
+      "rss_date": "Sat, 05 Dec 2026 20:56:22 +0000"
+    },
+    {
+      "id": "fenland-news-3d7a696b27f67f5bd0c4ec03",
+      "headline": "Nearly £1.5 million in council tax discrepancies identified in Fenland",
+      "brief": "Fenland District Council has identified almost £1.5 million in incorrectly claimed council tax discounts and unpaid business rates between April 2025 and October 2026. Investigations by the Anglia Revenues Partnership and the Cambridgeshire Fraud Hub uncovered issues including undeclared changes in household circumstances, unregistered business properties, and incorrect claims for single-person discounts.\n\nCouncil officials are now working to recover the funds, warning that those found to be underpaying face backdated bills, fines, or potential criminal prosecution. Residents and business owners are being urged to ensure their details remain up to date. Anyone facing genuine financial hardship is encouraged to contact the council to discuss what support they may be legally entitled to receive.",
+      "original_url": "https://www.fenlandcitizen.co.uk/news/fenland-council-tax-payers-misclaiming-hundreds-of-thousands-9493454/",
+      "source": "Fenland Citizen",
+      "image_url": "https://www.fenlandcitizen.co.uk/_media/img/72VFIMYZN75WGAMXCGTU.jpg",
+      "published": "2026-11-30T11:46:08+00:00",
+      "generated_at": "2026-12-05T20:56:21.307091+00:00",
+      "rss_date": "Sat, 05 Dec 2026 20:56:21 +0000"
+    },
+    {
+      "id": "fenland-news-c292e118bbf1e2ea204ee037",
+      "headline": "King’s Lynn man issued with two-year town centre ban",
+      "brief": "A prolific offender from King’s Lynn has been issued with a Criminal Behaviour Order following a hearing at Lynn Magistrates' Court. Levi Coburn, of Anthony Nolan Road, is now prohibited from entering the town centre between 9am and 6pm. The two-year order also restricts him from carrying open containers of alcohol in public spaces outside of those hours. \n\nWest Norfolk Police requested the order to help address anti-social behaviour in the town centre and at the bus station. Officers stated that such measures are used as a final step after multiple warnings and are intended to support long-term behavioural change for the individual while protecting the wider public.",
+      "original_url": "https://www.lynnnews.co.uk/news/prolific-offender-banned-from-town-centre-under-two-year-ord-9494334/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/Z1GYFA8ZMKZHYZZVYSG6.jpg",
+      "published": "2026-12-04T16:15:23+00:00",
+      "generated_at": "2026-12-05T20:56:19.635632+00:00",
+      "rss_date": "Sat, 05 Dec 2026 20:56:19 +0000"
+    },
     {
       "id": "fenland-news-8e51dd9b67e7d98e3b76f6eb",
       "headline": "Wisbech Mayor reflects on busy month of community events",
@@ -1012,94 +1100,6 @@
       "published": "2026-11-25T16:33:25+00:00",
       "generated_at": "2026-11-26T08:55:59.873113+00:00",
       "rss_date": "Thu, 26 Nov 2026 08:55:59 +0000"
-    },
-    {
-      "id": "fenland-news-fad48d4a47c9ec878e7bd6fe",
-      "headline": "Conservative candidate selected for Ely and East Cambridgeshire",
-      "brief": "A district councillor has been chosen as the Conservative Party candidate for the Ely and East Cambridgeshire constituency. The selection was reported by the Ely East Cambridgeshire News.",
-      "original_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV0xYclczRmxmQVBhTEozUUdYalhQWWlsd01FWDdZNXEwYTRhb1ZCbXpqMTRyS3F3N2ZwWVE3S1VkZGJKNVJIUmVseEU5OS1rbm5Jc0JuMEJLaEsyZi1YMDNNY2FtSVZxLXJMeURnTGt3MVA5YnN2M05DSnR0UURSOTkxb2pkUHBGUnJqaS1qZ0NLcl9fNkpRYXpmUHR5R0JyVGRWSWl3eGt4SDZKdDBnaVc4MA?oc=5",
-      "source": "Ely East Cambridgeshire News",
-      "image_url": "",
-      "published": "2026-11-26T04:58:00+00:00",
-      "generated_at": "2026-11-26T08:55:58.994078+00:00",
-      "rss_date": "Thu, 26 Nov 2026 08:55:58 +0000"
-    },
-    {
-      "id": "fenland-news-d41b8f9ca42f5a0c880e16d0",
-      "headline": "Fenland Christmas gift appeal returns for ninth year",
-      "brief": "The Fenland Neighbourhood Policing Team has launched its annual Christmas gift appeal to support local children in need. Now in its ninth year, the campaign is seeking donations of new items including toys, books, puzzles, sports equipment, and beauty sets for children aged from birth to over 11. \n\nDonations can be dropped off at the Tesco store in March or at Awdry House on Ramnoth Road in Wisbech until December 16. Please ensure gifts are new and placed in a sealed bag, but left unwrapped. Online deliveries can also be sent to Sally Fairbrass at Awdry House. All contributions will be distributed to local families by social workers after the appeal closes.",
-      "original_url": "https://www.fenlandcitizen.co.uk/news/christmas-gift-appeal-makes-a-return-for-a-ninth-year-9492914/",
-      "source": "Fenland Citizen",
-      "image_url": "https://www.fenlandcitizen.co.uk/_media/img/DKUGOIJ43EZWXGFFB1C3.jpg",
-      "published": "2026-11-25T15:04:09+00:00",
-      "generated_at": "2026-11-26T08:55:51.341353+00:00",
-      "rss_date": "Thu, 26 Nov 2026 08:55:51 +0000"
-    },
-    {
-      "id": "fenland-news-1dbbd57d79094f0a20acecd7",
-      "headline": "Looking back at West Norfolk community fundraising efforts",
-      "brief": "The Lynn News has revisited a series of charitable initiatives from November 2013 and 2014. Across West Norfolk, residents and organisations supported a variety of causes, including food banks, the Royal British Legion’s Poppy Appeal, and the West Norfolk Riding for the Disabled. \n\nStudents from the College of West Anglia raised funds for the Benjamin Foundation, while other projects saw improvements to local school facilities and donations to medical charities. From caravan park events in Snettisham to black-tie balls in King’s Lynn, these past efforts highlight the community spirit shown by local groups, schools, and businesses during those two years.",
-      "original_url": "https://www.lynnnews.co.uk/news/looking-back-at-good-causes-from-2013-and-2014-including-c-9492301/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/UYYVSVHUWSL020TY14BS.jpg",
-      "published": "2026-11-26T06:00:00+00:00",
-      "generated_at": "2026-11-26T08:55:48.075301+00:00",
-      "rss_date": "Thu, 26 Nov 2026 08:55:48 +0000"
-    },
-    {
-      "id": "fenland-news-f9ebad9e9c9cd45803710532",
-      "headline": "Local editors warn government over online news plans",
-      "brief": "Editors from across the UK, including the editor of the Fenland Citizen, have written to Culture Secretary Lisa Nandy to express concerns over proposed government plans for online news. The group argues that the suggested prominence regime is unworkable and could threaten the future of local journalism by distorting the news marketplace. \n\nThe letter highlights fears that the policy could lead to fewer local news sources for communities. Instead, the editors are calling for alternative support, such as ensuring fair payment from digital platforms and increasing government advertising spend in local titles. The signatories believe these changes are necessary to protect the sustainability of the local news ecosystem.",
-      "original_url": "https://www.fenlandcitizen.co.uk/news/local-editors-across-uk-warn-culture-secretary-over-unworka-9492933/",
-      "source": "Fenland Citizen",
-      "image_url": "https://www.fenlandcitizen.co.uk/_media/img/BAB6154QL7UHJOH0ND00.jpg",
-      "published": "2026-11-25T15:50:41+00:00",
-      "generated_at": "2026-11-25T21:59:57.213110+00:00",
-      "rss_date": "Wed, 25 Nov 2026 21:59:57 +0000"
-    },
-    {
-      "id": "fenland-news-cd15c3c12a67c9b3f227709d",
-      "headline": "Teenager sentenced following high-speed police pursuit on A47",
-      "brief": "An 18-year-old man has been handed a suspended prison sentence after a dangerous police pursuit across Norfolk. Ellis Rabey-Prosser, of Mildenhall, reached speeds of 100mph and drove the wrong way around a roundabout in Swaffham during the incident on October 6. The pursuit concluded when he crashed into a lamppost at the Hardwick roundabout in King’s Lynn.\n\nRabey-Prosser pleaded guilty to multiple charges, including dangerous driving and driving while disqualified. At Norwich Magistrates’ Court, he received a 12-month prison sentence, suspended for two years. He has also been disqualified from driving for a further two years and must pay £227 in costs. Police confirmed the driver had altered his vehicle's number plate before the pursuit began.",
-      "original_url": "https://www.lynnnews.co.uk/news/dangerous-driver-who-reached-speeds-of-100mph-during-police-9492918/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/ONWMPCLRAHJZZX1Z1QRL.jpg",
-      "published": "2026-11-25T15:22:55+00:00",
-      "generated_at": "2026-11-25T21:59:55.660372+00:00",
-      "rss_date": "Wed, 25 Nov 2026 21:59:55 +0000"
-    },
-    {
-      "id": "fenland-news-6096f691a4bc5f2e07d8b5a8",
-      "headline": "House of Commons report highlights regional eye screening gaps",
-      "brief": "A new report from the House of Commons Library has identified regional disparities in eye screening services for children. The findings suggest that access to these health checks varies significantly depending on where families live. While the data highlights these differences across the country, it does not specify how individual areas within the Fens are affected. The full report is now available for public review through the House of Commons Library website.",
-      "original_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FVnN5UEFOQ21kR1pJUGw4ZnpqaTFaaGYzSTlyS18xNmhDR0pYb3ZIX2RnVFlwRjBGUU9VWjNIdy1SMmdnX2l1eU1abmxzbjdVWVdnaUUyekUtNElPSVZ5Vm9VM3gxOTFpcEljdjhGZEFCMVA0?oc=5",
-      "source": "Peterborough Fenland Edge News",
-      "image_url": "",
-      "published": "2026-11-25T15:17:29+00:00",
-      "generated_at": "2026-11-25T21:59:54.113692+00:00",
-      "rss_date": "Wed, 25 Nov 2026 21:59:54 +0000"
-    },
-    {
-      "id": "fenland-news-ac0a5a24b1b3ae0c4f04b76b",
-      "headline": "RAF memorial sign vandalised in Spalding",
-      "brief": "A memorial sign dedicated to the RAF in Spalding has been targeted by vandals. The site was defaced with Nazi swastikas. Local authorities are currently dealing with the incident.",
-      "original_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Kazc5V09qeXB5ZVJJX2owWGRsRFdhVURENXJaRFVaLXlvUUJjMjR2OVpKQk9JUkxNdUJDbUFreHpkT0ZocFFCdGg0SlZFYkExWmtlU3Byakl5QQ?oc=5",
-      "source": "Spalding South Holland News",
-      "image_url": "",
-      "published": "2026-03-23T07:00:00+00:00",
-      "generated_at": "2026-11-25T21:59:52.250962+00:00",
-      "rss_date": "Wed, 25 Nov 2026 21:59:52 +0000"
-    },
-    {
-      "id": "fenland-news-3caf6ba795f56c043b042a3e",
-      "headline": "Liberal Democrats gain control of county council",
-      "brief": "The Liberal Democrats have secured control of the county council. The party reached this position following recent political developments. No further details regarding the specific council or the margin of the result have been provided at this time.",
-      "original_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DMXN1Z3hWRi1ZLUwyc2wxaWtDVG5zVlg2Z3pWZm1zYXNhVjgydDluY2NRSmJoa0E5eWFWSS02anlKMjYtZzBjWTJMSDFkWmM3YXRfN3FBYlRWczg3?oc=5",
-      "source": "March Chatteris Whittlesey News",
-      "image_url": "",
-      "published": "2025-05-02T07:00:00+00:00",
-      "generated_at": "2026-11-25T21:59:51.429549+00:00",
-      "rss_date": "Wed, 25 Nov 2026 21:59:51 +0000"
     }
   ]
 }
