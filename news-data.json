@@ -1,6 +1,72 @@
 {
-  "updated_at": "2026-12-06T20:59:01.208058+00:00",
+  "updated_at": "2026-12-07T09:01:29.672340+00:00",
   "stories": [
+    {
+      "id": "fenland-news-35f0bb1c2f5336dafef1f442",
+      "headline": "Long Sutton Library to reopen this May",
+      "brief": "Lincolnshire County Council has announced that Long Sutton Library is scheduled to reopen its doors to the public in May. The local authority confirmed the upcoming return of services for the area, though a specific date for the reopening has not yet been provided. Residents are advised to look out for further updates from the council regarding the exact schedule for when the facility will be back in operation.",
+      "original_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb3lGUVRWcEh1RWRYZW9PS01RZE01SmxsdTBPVFppWVNVaGdITkt6UUpaeFZSZHJIMlpOaHFXVjYwVUljbWJSbVdBZ1dKNi1IQlJHLXZrcktuT2J0bmtvT2t1dnpkMGJHandhRFBfQVlwZDRxTTMwaWZScW9xVjVRT080cDdjdndjelVpdnp2djE0NWVH?oc=5",
+      "source": "Spalding South Holland News",
+      "image_url": "",
+      "published": "2022-04-19T07:00:00+00:00",
+      "generated_at": "2026-12-07T09:01:18.159727+00:00",
+      "rss_date": "Mon, 07 Dec 2026 09:01:18 +0000"
+    },
+    {
+      "id": "fenland-news-2916d2a98a85aa6c2afc10ac",
+      "headline": "Saxon Pit operator plans appeal following expansion refusal",
+      "brief": "The operator of Saxon Pit has announced intentions to appeal against a decision to refuse expansion plans for the site. The move follows a recent rejection of the proposal, which would have allowed for the development of the facility. Further details regarding the timeline for the appeal process have not yet been confirmed. Residents and those living near the site are advised to monitor local planning updates for any future developments regarding the application.",
+      "original_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcG1QRU5OMXV6WTctdWpTQnlfUFdoSXZTTDZGVGNTZXV5VUpLR2JBTDBEQlVFYnQyUzZTLUVqdUFSRTZ0OXZ1aUU4YjdrcnVVcUlmb1BucWJEdzI5WU1OUHNiVEE0Rk4zbVRkcTJxZi12UjNNVm8yMEo3T3hVV3o3dzB6Zl92RmZPZXhwMXM2XzNWUG5HdWJYZTR1c1hfM0k?oc=5",
+      "source": "March Chatteris Whittlesey News",
+      "image_url": "",
+      "published": "2026-08-27T07:00:00+00:00",
+      "generated_at": "2026-12-07T09:01:16.816689+00:00",
+      "rss_date": "Mon, 07 Dec 2026 09:01:16 +0000"
+    },
+    {
+      "id": "fenland-news-44f1853d9d7efc9db6945a2b",
+      "headline": "Swaffham man sentenced after breaching King’s Lynn dispersal order",
+      "brief": "A 36-year-old man from Swaffham has been sentenced after failing to comply with a dispersal notice in King’s Lynn. Jamie Sidroy of Harvest Drive was issued the order to leave the town centre in the early hours of Saturday, October 31, following reports of antisocial behaviour near Norfolk Street. Police later found him waiting for a taxi in the same area.\n\nAppearing at Lynn Magistrates’ Court on Thursday, Mr Sidroy admitted to the offence. He was handed a three-month conditional discharge and must pay £111 in total costs and surcharges. His defence stated he had returned to the street solely to secure transport home.",
+      "original_url": "https://www.lynnnews.co.uk/news/man-arrested-after-breaching-town-centre-dispersal-order-whi-9494221/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/DDOQEAPVQVI2O6F4VIUH.jpg",
+      "published": "2026-12-07T06:00:00+00:00",
+      "generated_at": "2026-12-07T09:01:15.591459+00:00",
+      "rss_date": "Mon, 07 Dec 2026 09:01:15 +0000"
+    },
+    {
+      "id": "fenland-news-99f08d78b5d3cae4d944a25e",
+      "headline": "New swimming pool plans approved for Peterborough",
+      "brief": "Plans for a new swimming pool in Peterborough have been officially approved. Members of the local swimming club have expressed their delight following the decision. The development is set to provide new facilities for the city, though further details regarding the construction timeline or specific location have not yet been released.",
+      "original_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iQ204MkJNbXpBNnFKRkJXZXBTbWxyN1psa0cxUUVTX0QyYS15cVY3bFNuRGpUS1VlMGdfZlJYZl9LaVVrcmREelJWQlk4cGxDSXRoWlF3bG5nTUMzeXc?oc=5",
+      "source": "Peterborough Fenland Edge News",
+      "image_url": "",
+      "published": "2026-12-07T06:32:38+00:00",
+      "generated_at": "2026-12-07T09:01:11.050892+00:00",
+      "rss_date": "Mon, 07 Dec 2026 09:01:11 +0000"
+    },
+    {
+      "id": "fenland-news-5ba73d99b4abc8cd9767a027",
+      "headline": "Nearly 90 dogs seized from Spalding property",
+      "brief": "Authorities have seized nearly 90 dogs from a property in Spalding. The animals were removed from the site over the weekend. No further details regarding the circumstances of the seizure or the condition of the animals have been released at this time.",
+      "original_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUpnRVRCMndsSG1xWXZkdnJYSVc5b2N4cXlydjlVRHB4d0pFMzRUQVNCaHI3NG5YVzBZdkhXbmpJUGVacnd0Ukdlbkw5UzhsSUltaE94TFV0TDVBamRuTmVPRmJUakg1VGtfczlEY1J4REp3NkJhc29NZHBuM25pTTgyaHJ6bENxYVMwbU9WOV9wRWJxX19aaVVSRGhyQlo1UEE?oc=5",
+      "source": "Spalding South Holland News",
+      "image_url": "",
+      "published": "2026-06-29T07:00:00+00:00",
+      "generated_at": "2026-12-07T09:00:24.183152+00:00",
+      "rss_date": "Mon, 07 Dec 2026 09:00:24 +0000"
+    },
+    {
+      "id": "fenland-news-e5603fe7e12bb38c31123bc3",
+      "headline": "King’s Lynn takeaway ordered to remove unauthorised signage",
+      "brief": "A kebab shop in King’s Lynn has been told to remove new signage after failing to secure planning permission. West Norfolk Council issued the order to Gaywood Peri Peri on Lynn Road, which occupies the site of a former off-licence.\n\nPlanning officers described the charcoal grey frontage and accompanying graphics as overly prominent and visually cluttered. In their report, officials stated the design does not respond sensitively to the local area and negatively impacts the street scene. While the business argued the changes improved the building’s appearance, the council has ruled that the signs must be taken down.",
+      "original_url": "https://www.lynnnews.co.uk/news/kebab-shop-must-take-away-visually-cluttering-signage-inst-9494343/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/VPJ0128PUX3GK3LYE35E.jpg",
+      "published": "2026-12-07T06:00:00+00:00",
+      "generated_at": "2026-12-07T09:00:21.837340+00:00",
+      "rss_date": "Mon, 07 Dec 2026 09:00:21 +0000"
+    },
     {
       "id": "fenland-news-ce79c0e55783e613a9fa2e05",
       "headline": "Obituary notice for Norman Parnell",
@@ -1034,72 +1100,6 @@
       "published": "2026-11-26T18:00:00+00:00",
       "generated_at": "2026-11-28T08:29:20.515370+00:00",
       "rss_date": "Sat, 28 Nov 2026 08:29:20 +0000"
-    },
-    {
-      "id": "fenland-news-12ff5920699efc9777b64fd5",
-      "headline": "Wisbech pub named cheapest Wetherspoons in Cambridgeshire",
-      "brief": "New data has identified The Wheatsheaf Inn on Church Terrace in Wisbech as the most affordable Wetherspoons pub in Cambridgeshire for a pint. Researchers analysed prices across the county’s nine branches, finding that the average cost of 18 common draught beers at The Wheatsheaf is £3.33. This compares to an average of £3.87 at The Regal in Cambridge, which was ranked as the most expensive in the county. \n\nWhile prices vary, the study noted that all nine Cambridgeshire locations still offer some options starting at £1.99. Customers are encouraged to check the Wetherspoon app to compare prices before visiting, as costs can differ significantly between local branches.",
-      "original_url": "https://www.fenlandcitizen.co.uk/news/the-cheapest-wetherspoons-in-cambridgeshire-for-a-pint-9493208/",
-      "source": "Fenland Citizen",
-      "image_url": "https://www.fenlandcitizen.co.uk/_media/img/XQO08ZF3IJFS3MURGI7H.jpg",
-      "published": "2026-11-27T10:09:08+00:00",
-      "generated_at": "2026-11-28T08:29:19.183920+00:00",
-      "rss_date": "Sat, 28 Nov 2026 08:29:19 +0000"
-    },
-    {
-      "id": "fenland-news-1a72f72652372ace4be8179c",
-      "headline": "King’s Lynn chef sentenced for driving while disqualified",
-      "brief": "A King’s Lynn chef has been handed a suspended prison sentence after being caught driving while disqualified for the third time this year. Fifty-three-year-old Kwok Wai Ho, who works in Thornham, pleaded guilty at Lynn Magistrates’ Court to two counts of driving while disqualified and two counts of driving without insurance. The court heard he drove to work on September 18 and 30. \n\nMr Ho received an eight-week prison sentence, suspended for 12 months, and his driving ban was extended until April 2028. He was also ordered to pay £239 in costs and surcharges. Magistrates warned that any further breaches of the court order would likely result in immediate custody.",
-      "original_url": "https://www.lynnnews.co.uk/news/chef-caught-driving-while-disqualified-for-third-time-9493222/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/KAWGKEFZN0ZHC2N248BI.jpg",
-      "published": "2026-11-28T06:00:00+00:00",
-      "generated_at": "2026-11-28T08:29:17.478081+00:00",
-      "rss_date": "Sat, 28 Nov 2026 08:29:17 +0000"
-    },
-    {
-      "id": "fenland-news-1403a2531677c3de2cdf3bcc",
-      "headline": "Nominations open for 2027 Fenland Citizen Business Awards",
-      "brief": "Nominations are now being accepted for the 2027 Fenland Citizen Business Awards, which celebrate local innovation and success. Organisers are particularly looking for entries in the Best New Start-Up category, open to companies launched since November 23, 2023. \n\nThe awards feature eight categories in total, including Business Leader of the Year and Employer of the Year. The ceremony will take place on Friday, March 19, 2027, at the Wisbech St Mary Sports and Community Centre. Those interested in entering any of the categories have until 5pm on Wednesday, January 6, to submit their nominations. Further details and entry criteria are available on the Fenland Business Awards website.",
-      "original_url": "https://www.fenlandcitizen.co.uk/news/we-re-looking-to-crown-fenland-s-best-new-start-up-at-citize-9493257/",
-      "source": "Fenland Citizen",
-      "image_url": "https://www.fenlandcitizen.co.uk/_media/img/4FCPUK0KN5NW3PX6GI8A.jpg",
-      "published": "2026-11-27T12:11:06+00:00",
-      "generated_at": "2026-11-27T21:40:50.160079+00:00",
-      "rss_date": "Fri, 27 Nov 2026 21:40:50 +0000"
-    },
-    {
-      "id": "fenland-news-48bbbb1e50f301ce6edc12d0",
-      "headline": "Indecent exposure charges dropped against King’s Lynn man",
-      "brief": "Legal proceedings against a 73-year-old man from King’s Lynn have been dismissed. Colin King, of St Faiths Drive, had been accused of indecent exposure following an incident at The Walks park. \n\nThe case was scheduled for a plea hearing at Lynn Magistrates’ Court this Thursday. However, the Crown Prosecution Service withdrew the charges before the appearance took place. Prosecutor Jackie Hanlon confirmed the decision was made due to Mr King’s age and his lack of any previous criminal convictions.",
-      "original_url": "https://www.lynnnews.co.uk/news/charges-dropped-against-73-year-old-accused-of-indecent-expo-9493249/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/OJFNGTIL6VGXPEE6ZKGG.jpg",
-      "published": "2026-11-27T14:49:44+00:00",
-      "generated_at": "2026-11-27T21:40:45.009258+00:00",
-      "rss_date": "Fri, 27 Nov 2026 21:40:45 +0000"
-    },
-    {
-      "id": "fenland-news-6fe38b2566b5d5602e5e8f77",
-      "headline": "Third arrest made following fatal jewellery store robbery",
-      "brief": "Police have confirmed that a third man has been arrested in connection with a fatal robbery at a jewellery store. The investigation into the incident remains ongoing. Authorities have not released further details regarding the identity of the individual or the specific location of the store at this time.",
-      "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14Q3U1ZzBtRXQ1UDZZX1kxWWJkY2xWcmI0NU5oWTVTcEVKX29XTzdzeGpYR0ZKbW1HdHJNbWE3dXBfMEdVTlV4WFVMTGwyQXZXM0hyVTRJeXNGMXc?oc=5",
-      "source": "Peterborough Fenland Edge News",
-      "image_url": "",
-      "published": "2026-11-27T16:00:13+00:00",
-      "generated_at": "2026-11-27T21:40:43.630124+00:00",
-      "rss_date": "Fri, 27 Nov 2026 21:40:43 +0000"
-    },
-    {
-      "id": "fenland-news-5f94228761fe7802e10678e0",
-      "headline": "Weekly home help leads to friendship in Cambridgeshire",
-      "brief": "A Cambridgeshire woman has formed a lasting friendship through a weekly home help service. According to reports from the Ely East Cambridgeshire News, the regular support visits have developed into a personal bond between the two individuals involved. No further details regarding the identities of those involved or the specific location of the visits have been released at this time.",
-      "original_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM2d5anJHektjU1ZxWmZEUnU3Q2hINU9ib2xIcS1qcXZZNjVkZ3ppQ1RqdlExM3FkWDNXN05YcEZSYXY0cW42bXBiSlFxbWZpZFEwZTJ4bE1XSlNVXzY5VUZWbHN0d2lxMGNPSzNEWkxDWkRKaUFmb3k4ZWNMdDc4d01rcGFYV3AyNE5HcmFhNnFtRFhxN0VV?oc=5",
-      "source": "Ely East Cambridgeshire News",
-      "image_url": "",
-      "published": "2026-11-27T08:58:50+00:00",
-      "generated_at": "2026-11-27T21:40:31.640974+00:00",
-      "rss_date": "Fri, 27 Nov 2026 21:40:31 +0000"
     }
   ]
 }
