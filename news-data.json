@@ -1,6 +1,94 @@
 {
-  "updated_at": "2026-12-09T12:03:03.267848+00:00",
+  "updated_at": "2026-12-10T03:44:36.083932+00:00",
   "stories": [
+    {
+      "id": "fenland-news-ca38083f21cece230447b068",
+      "headline": "Serious injury following four-vehicle crash in the Fens",
+      "brief": "A serious road traffic collision involving four vehicles has resulted in one person sustaining significant injuries. The incident led to the closure of a road in the Fenland area. Emergency services attended the scene to manage the aftermath of the crash. No further details regarding the exact location or the condition of those involved have been released at this time. Motorists are advised to check for any lingering travel disruption in the region before setting off on their journeys.",
+      "original_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRDhKZFl5ZG5zT0haR1M3NnlLLXFRc1Q3OXRJT1BfcUIwbnRRbjFTUWJKVnVaTU5WVnJUUVNvMHNIR1I0RG5YbkFzNENTcldtQ095aU1Pc2dNb2lXZGUtYzJlVy1wRDFhNzVVVUhkdlVPanZjV0ZvdmxucDdORThOdENqdkpJZHdjSzl6cEM0TVFGb3M?oc=5",
+      "source": "March Chatteris Whittlesey News",
+      "image_url": "",
+      "published": "2026-12-09T11:38:00+00:00",
+      "generated_at": "2026-12-10T03:44:26.599019+00:00",
+      "rss_date": "Thu, 10 Dec 2026 03:44:26 +0000"
+    },
+    {
+      "id": "fenland-news-e832be93b7d792798e2cf2cb",
+      "headline": "New taxi office approved for King’s Lynn kebab shop",
+      "brief": "Plans have been approved to open a new taxi office inside The Kebab Master on Norfolk Street in King’s Lynn. West Norfolk Council granted permission for the change, which will see part of the existing takeaway premises converted for use by the local firm Trusted Travel. \n\nBusiness owner Tanya Mewes confirmed the news, stating that the kebab shop will continue to operate as normal alongside the new office. While the company has expressed excitement about the expansion, an official opening date for the new facility has not yet been announced.",
+      "original_url": "https://www.lynnnews.co.uk/news/businesswoman-absolutely-delighted-as-plans-for-new-taxi-o-9494859/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/BOR38ZC759NGYHMO0X1D.jpg",
+      "published": "2026-12-09T13:18:52+00:00",
+      "generated_at": "2026-12-10T03:44:25.458056+00:00",
+      "rss_date": "Thu, 10 Dec 2026 03:44:25 +0000"
+    },
+    {
+      "id": "fenland-news-b45e96c6813303fe6184a6fd",
+      "headline": "Peterborough United progress in Jersey Mike's Trophy",
+      "brief": "Peterborough United have advanced in the Jersey Mike's Trophy following a victory over Plymouth. The match ended in a three-all draw after regular time, forcing the tie to be decided by a penalty shootout. Peterborough ultimately secured their place in the next stage of the competition by winning the shootout four-two.",
+      "original_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHRMMWJiVHo1emJ4TzlzMjZ4S3Jmd3ZTYUJDY29IbEMtSVVVcHV4Y2xrdGZGVzNQSnJmTjhnSElXZXFrZ0MzTDR2ZE1aSk1yUWVHTGtjSDJSVHlVcDZVMjB1NkFKMTc0c1ZheDdwYml5UjAyY214by1NNkExcll3a2NSLWNXQ3QzSS04clZRQ0p3YW5VV2ZxLWtObGRBV1V6T183NTJWOVhDYmNEZk1iRTFfV0U?oc=5",
+      "source": "Peterborough Fenland Edge News",
+      "image_url": "",
+      "published": "2026-12-09T22:27:04+00:00",
+      "generated_at": "2026-12-10T03:44:22.758400+00:00",
+      "rss_date": "Thu, 10 Dec 2026 03:44:22 +0000"
+    },
+    {
+      "id": "fenland-news-ac9b52733ca761e5f6850059",
+      "headline": "Unusual purple light spotted over East Cambridgeshire",
+      "brief": "Residents across East Cambridgeshire have reported seeing an unusual purple glow in the night sky. Images of the phenomenon have been circulating following reports from the local area. There is currently no further information available regarding the cause of the light.",
+      "original_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVjd3WFNfNERNS2F5YWFGWDcydE54VWEtdWM4dHRjeU8wYkUxSzhNTmdSaVVLeV9ISENRQ0hXcVFIZ29maVZjZTZUSE9YSlh3STNoUkRJY3haOWZYMnlrYlB3SDNOSVU0dUJ6ZnR1aDM4Y1F3bFZpeHVjZUxhYmQzdW1oUjl3NjkzUlpvNVhSWlJuV2RhOXc?oc=5",
+      "source": "Ely East Cambridgeshire News",
+      "image_url": "",
+      "published": "2026-12-09T10:11:00+00:00",
+      "generated_at": "2026-12-10T03:44:22.060100+00:00",
+      "rss_date": "Thu, 10 Dec 2026 03:44:22 +0000"
+    },
+    {
+      "id": "fenland-news-5423608ef1161ce6b49a78f7",
+      "headline": "Fire safety warning following e-scooter battery blaze",
+      "brief": "Fire crews are issuing a safety warning after a house fire was caused by an e-scooter battery. Investigators determined that the blaze was sparked by the use of an incompatible charger with the device. \n\nResidents are being reminded to ensure they only use charging equipment that is specifically designed for their battery type. Using mismatched chargers can lead to overheating and pose a significant fire risk in the home. No further details regarding the location or injuries have been released at this time.",
+      "original_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWkt0d0oxTkVNSDY1MVNiY0JSbHUtdWdvZEdRa0Q0TFowM1h6SkNTU3dmcWNucWVPZzJqV25zbkNHOHVrTG53MHlTRkxUMV9pUW1lTUNYeUllWlBzVV9YQmlqSWVwYTZXS0xnWVFSY1RPOWZwUFozYmZnS0dmeGU4R21LNWQ4X0NPbWlORXBxRElCYS1ORjY4d2FDdDR1OGxlWU9qWERBS3ZLVWFta1FIMG4wVQ?oc=5",
+      "source": "Spalding South Holland News",
+      "image_url": "",
+      "published": "2026-03-06T08:00:00+00:00",
+      "generated_at": "2026-12-10T03:44:21.387997+00:00",
+      "rss_date": "Thu, 10 Dec 2026 03:44:21 +0000"
+    },
+    {
+      "id": "fenland-news-33e474c1cf474c899cdc872a",
+      "headline": "Cambridgeshire school rail trip sparks new art exhibition",
+      "brief": "A school excursion by train across Cambridgeshire has provided the inspiration for a new art exhibition. Pupils travelled through the county by rail, with their experiences during the journey serving as the creative foundation for the display. Further details regarding the specific schools involved or the location of the exhibition have not been released.",
+      "original_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPczJiRUFqVkRYcmJfUFRXaEs4R2JGY0FWSjV4VmR2Rkc0bmo4SDBRTEM0UlVBOGRoU01rRU91NHNjT1pkLTRUN1JmMG5zQmU0NTRSZHoySGt2bmQtMXMwVHlUNFBvZGJNTC0xR0NsRGY4azRKeUFkUUxsUU9Wbkl5V1ExZjhLeF9UUkROWU5xeUNEekJQckRQRWtORWZpVXM0YWpyYXFRdS1QYW9lYnk4cmdR?oc=5",
+      "source": "March Chatteris Whittlesey News",
+      "image_url": "",
+      "published": "2026-12-09T11:51:00+00:00",
+      "generated_at": "2026-12-10T03:44:14.854706+00:00",
+      "rss_date": "Thu, 10 Dec 2026 03:44:14 +0000"
+    },
+    {
+      "id": "fenland-news-8d37ec7b140af3a7a2e2ce1a",
+      "headline": "Wisbech memorial service brings community together for Christmas",
+      "brief": "More than 100 people gathered at St Augustine’s Church in Wisbech this past Sunday for a special Christmas memorial service. Organised by W Bailey & Son Funeral Directors, the event provided an opportunity for families to honour and celebrate the lives of loved ones during the festive season. \n\nThe service featured carols performed by Your Choir, alongside readings from Verne Lee and James Leet. Reverend Paul Kite led the proceedings, which aimed to offer comfort and reflection to those attending. Organisers expressed their gratitude to the community for their support and participation in the event, noting that the gathering served as a meaningful reminder of the strength found in coming together to share memories.",
+      "original_url": "https://www.fenlandcitizen.co.uk/news/funeral-directors-christmas-memorial-service-brought-warmt-9494882/",
+      "source": "Fenland Citizen",
+      "image_url": "https://www.fenlandcitizen.co.uk/_media/img/XZJ522S5353C4L4UXP12.jpg",
+      "published": "2026-12-09T14:58:35+00:00",
+      "generated_at": "2026-12-10T03:44:09.655689+00:00",
+      "rss_date": "Thu, 10 Dec 2026 03:44:09 +0000"
+    },
+    {
+      "id": "fenland-news-51a42e282aca40060bec9e93",
+      "headline": "Student art exhibition opens at King’s Lynn gallery",
+      "brief": "A new exhibition titled ‘Untold Stories’ is currently on display at the Chequers House Gallery in King’s Lynn. The showcase features work from GCSE and A-Level students attending schools within the West Norfolk Academies Trust, including those in Hunstanton, West Walton, and Terrington St Clement. \n\nOrganised by staff at Springwood High School, the event highlights the personal experiences and identities of young artists through various mediums, ranging from portraits to expressive paintings. This is the sixth year the trust has held the exhibition. It opened on Friday, December 4, and will remain open to the public until Thursday, December 17. Organisers hope the display encourages visitors to connect with the unique stories shared by the students.",
+      "original_url": "https://www.lynnnews.co.uk/news/untold-stories-exhibition-reflects-personal-experiences-9494910/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/5NGTWHL4TXQ4WW0OSO3M.jpg",
+      "published": "2026-12-09T16:04:52+00:00",
+      "generated_at": "2026-12-10T03:43:57.511632+00:00",
+      "rss_date": "Thu, 10 Dec 2026 03:43:57 +0000"
+    },
     {
       "id": "fenland-news-ce0455daf301180f4ed2b575",
       "headline": "New pedestrian crossing planned for March school",
@@ -1012,94 +1100,6 @@
       "published": "2026-11-27T06:00:00+00:00",
       "generated_at": "2026-11-29T08:00:09.844237+00:00",
       "rss_date": "Sun, 29 Nov 2026 08:00:09 +0000"
-    },
-    {
-      "id": "fenland-news-e99576cbf72c2b5ba138c019",
-      "headline": "King’s Lynn Pilates studio expands to new premises",
-      "brief": "A King’s Lynn Pilates business has moved to a larger site on Bergen Way in North Lynn. Luco Wellness, owned by Megan Smith, relocated from North Wootton following a rapid increase in demand. The new facility features an expanded reformer Pilates studio, a dedicated area for hot mat Pilates, and a recovery room offering saunas and ice baths. \n\nThe premises, which also includes an on-site cafe, officially opened on Saturday, November 14. The business currently serves over 600 members with a schedule running from 7am until 8pm daily. Classes are designed for all ages, ranging from teen sessions to slow flow options for older participants. Further information on class availability can be found on the business’s social media pages.",
-      "original_url": "https://www.lynnnews.co.uk/news/amazing-response-as-pilates-business-expands-to-new-luxury-9493121/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/RW6HUHMF4T27Y87O4DR2.jpg",
-      "published": "2026-11-27T06:00:00+00:00",
-      "generated_at": "2026-11-29T08:00:08.399197+00:00",
-      "rss_date": "Sun, 29 Nov 2026 08:00:08 +0000"
-    },
-    {
-      "id": "fenland-news-7afc77d64f2045b2cf2ab481",
-      "headline": "New domestic abuse training launched at Queen Elizabeth Hospital",
-      "brief": "Staff at the Queen Elizabeth Hospital in King’s Lynn are receiving enhanced training to help them identify and respond to domestic abuse. The initiative, known as Project RAISE, coincides with a national 16-day campaign against gender-based violence. \n\nThe programme provides employees with practical resources and guidance on how to ask sensitive questions and offer support to patients. Advocates will be stationed in every department to assist teams in raising concerns. Chief nurse Dawn Collins stated that the project aims to build staff confidence and ensure patients have a safe environment to disclose abuse. The hospital’s safeguarding team developed the scheme to help healthcare professionals better support those in need.",
-      "original_url": "https://www.lynnnews.co.uk/news/training-helps-staff-recognise-signs-of-domestic-abuse-9493237/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/JAAZX7ND3P0U7H1MQOYM.jpg",
-      "published": "2026-11-27T11:21:38+00:00",
-      "generated_at": "2026-11-29T07:59:21.510836+00:00",
-      "rss_date": "Sun, 29 Nov 2026 07:59:21 +0000"
-    },
-    {
-      "id": "fenland-news-ff9bb80b939f23bc0a5c11c4",
-      "headline": "Final call for King’s Lynn and West Norfolk Business Award nominations",
-      "brief": "Today is the final day to submit nominations for the 2027 King’s Lynn and West Norfolk Mayor’s Business Awards. Organisers are accepting entries across 11 categories until 5pm this evening. The awards, now in their 38th year, celebrate local business achievements and will culminate in a ceremony at the Alive Corn Exchange on Friday, March 5.\n\nAmong the categories is the Independent Retailer of the Year award, which recognises excellence in customer service and innovation. Businesses are permitted to enter up to two categories. A panel of judges will also select the overall Mayor’s Business of the Year from the category winners. Further details on how to nominate are available through the Lynn News and Your Local Paper.",
-      "original_url": "https://www.lynnnews.co.uk/news/last-chance-to-nominate-firms-and-individuals-for-next-year-9493243/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/JXSDKCKIRNG5N2QSRI59.jpg",
-      "published": "2026-11-27T11:31:17+00:00",
-      "generated_at": "2026-11-29T07:59:20.273847+00:00",
-      "rss_date": "Sun, 29 Nov 2026 07:59:20 +0000"
-    },
-    {
-      "id": "fenland-news-33b946cddb50842b142f4f03",
-      "headline": "King’s Lynn teenager sentenced for assault following dog dispute",
-      "brief": "An 18-year-old man from King’s Lynn has been sentenced after assaulting a woman on a mobility scooter. Jason Flynn, of Greenland Avenue, admitted to a charge of assault by beating at Lynn Magistrates’ Court on Thursday. The court heard that an argument broke out between Flynn and the woman near the Seabank Fish and Chips shop in North Lynn regarding the ownership of a Shih Tzu. \n\nFollowing the dispute, Flynn pursued the woman and struck her in the back of the head. An ambulance was called to the scene to assist the victim, who is in her 40s. Flynn was handed a 12-month conditional discharge and ordered to pay £200 in compensation.",
-      "original_url": "https://www.lynnnews.co.uk/news/teenager-punched-woman-on-mobility-scooter-in-row-over-shih-9493239/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/28B5Y8U7EWE3DHFBSMEW.jpg",
-      "published": "2026-11-29T06:00:00+00:00",
-      "generated_at": "2026-11-29T07:59:18.818304+00:00",
-      "rss_date": "Sun, 29 Nov 2026 07:59:18 +0000"
-    },
-    {
-      "id": "fenland-news-c9fe124d7953a1da4c0620b5",
-      "headline": "King’s Lynn man sentenced for racially aggravated abuse",
-      "brief": "A 27-year-old man from King’s Lynn has been sentenced after directing racist and sexist abuse at two police officers. Hayden Carter, of Pleasant Court, was arrested on September 23 following reports of an altercation at his home. \n\nAppearing at Lynn Magistrates' Court on Thursday, Carter admitted to using racially aggravated language and offensive terms regarding the officers' sex. The court heard that the defendant had been drinking prior to the incident. Carter was handed a 12-month conditional discharge and ordered to pay £100 in compensation to each of the two officers involved.",
-      "original_url": "https://www.lynnnews.co.uk/news/racist-who-abused-police-officers-showed-no-remorse-9493326/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/RD0HZZ88BUGNCNW8LZ6B.jpg",
-      "published": "2026-11-29T06:00:00+00:00",
-      "generated_at": "2026-11-29T07:59:17.447865+00:00",
-      "rss_date": "Sun, 29 Nov 2026 07:59:17 +0000"
-    },
-    {
-      "id": "fenland-news-0a90d642e74674c89d6f16fd",
-      "headline": "Age UK Cambridgeshire and Peterborough announces new partnership",
-      "brief": "Age UK Cambridgeshire and Peterborough has confirmed a new partnership with the service provider Utility Warehouse. The collaboration aims to support the charity’s ongoing work across the region. Further details regarding the specific nature of the agreement or how it may affect local residents have not yet been released.",
-      "original_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcXNoTS1MY1VxZnJoaWZPMmJPWE9BZmc2WTFPRlNsS1ZlNDFqLS1mSThlR19ud21WaGtyRVJ3N05nd29jaGxhTllkS3VpNlNQc2J6a0d1dGVyNGI2Q055Y2NzbkoxdmN0a0RoN2JabzkyU3FIYXdERmtwb1YyV2lGYTF3ZzMtMGdxTHJvSTBsTVlJT0t2dVNXcUpPeS1NcGRQeWdwcHg4MWJWaG9BcmdvZEVsdUNLU05UVDU5VU0zYnFnZXQ0WWotcThtOENvRDJKdk84NUI3V0s5a05xSV9YR2ZEZExIZw?oc=5",
-      "source": "March Chatteris Whittlesey News",
-      "image_url": "",
-      "published": "2026-10-09T07:00:00+00:00",
-      "generated_at": "2026-11-28T20:37:06.866118+00:00",
-      "rss_date": "Sat, 28 Nov 2026 20:37:06 +0000"
-    },
-    {
-      "id": "fenland-news-1b1c40bfb4188ec0e6eccfc6",
-      "headline": "King’s Lynn man sentenced for shoplifting",
-      "brief": "A 39-year-old man from Gaywood has appeared before Lynn Magistrates’ Court after admitting to stealing meat from a local shop. James Riley, of Gaywood Hall Drive, took seven items worth £35 from the Spar store in King’s Lynn on October 8. The court heard that Riley concealed the goods in his trousers before leaving the premises. \n\nRiley, who has a history of previous theft convictions, was ordered to pay £35 in compensation to the shop. In addition to the repayment, he received a £40 fine, a £16 victim surcharge, and must pay £40 in court costs.",
-      "original_url": "https://www.lynnnews.co.uk/news/prolific-offender-stuffed-stolen-meat-down-trousers-9493316/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/B36XL53Q0A5QGL8BV97G.jpg",
-      "published": "2026-11-28T06:00:00+00:00",
-      "generated_at": "2026-11-28T20:37:05.758914+00:00",
-      "rss_date": "Sat, 28 Nov 2026 20:37:05 +0000"
-    },
-    {
-      "id": "fenland-news-2a2032c2a7e043d6f009134a",
-      "headline": "Cambridge United secure derby victory against Peterborough",
-      "brief": "Cambridge United have claimed a win in the latest derby match against Peterborough. The result was decided by a goal from Knight.",
-      "original_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LanJxb2JleGllNHAzdUxFckFqLWlybzYtdE5xbjdETU9wWktuZHpzcHM2Q3lzbnFWZlRzdEpWS1l6aURGN2s1c2taZVNKSUdOWFB2SEpmWmxlbTBZQXg4ekRiOUdqUQ?oc=5",
-      "source": "Peterborough Fenland Edge News",
-      "image_url": "",
-      "published": "2026-11-28T12:32:49+00:00",
-      "generated_at": "2026-11-28T20:36:57.849281+00:00",
-      "rss_date": "Sat, 28 Nov 2026 20:36:57 +0000"
     }
   ]
 }
