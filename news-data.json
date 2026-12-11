@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-10T23:36:55.094651+00:00",
+  "updated_at": "2026-12-11T15:53:27.618971+00:00",
   "stories": [
+    {
+      "id": "fenland-news-fdd67c23396a43f3e9ea8849",
+      "headline": "Government intervenes in local planning decision",
+      "brief": "The government has overruled a local council regarding its current planning strategy. According to reports from the BBC, national authorities have stepped in to override the council's decision on the local plan. Further details regarding the specific impact on the Fenland area or the council involved have not been provided at this stage. Residents are advised to monitor official council communications for any updates on how this change might affect local development policies moving forward.",
+      "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95Z2x2VlBCYldGdmp3b2N4Vy1nVFg0UlRTNWEtYzJYeDVNbktadkluM0tmYWFzU3NRS3VydG0zNnZzSkpxc0N6djZDcjZNZHZ6U2x3TldHOGRaNXc?oc=5",
+      "source": "Peterborough Fenland Edge News",
+      "image_url": "",
+      "published": "2026-12-11T13:15:03+00:00",
+      "generated_at": "2026-12-11T15:53:05.664365+00:00",
+      "rss_date": "Fri, 11 Dec 2026 15:53:05 +0000"
+    },
     {
       "id": "fenland-news-1dcd58703506b43e055ae884",
       "headline": "Specsavers highlights community eye care in Parliament",
@@ -1089,17 +1100,6 @@
       "published": "2026-11-30T06:00:00+00:00",
       "generated_at": "2026-11-30T09:04:31.730050+00:00",
       "rss_date": "Mon, 30 Nov 2026 09:04:31 +0000"
-    },
-    {
-      "id": "fenland-news-dd9bca83bf1539c1ade0ea8f",
-      "headline": "King’s Lynn woman jailed for shoplifting",
-      "brief": "A 37-year-old King’s Lynn woman has been sentenced to prison after stealing alcohol from a town centre shop. Rochelle Baxter, of Goodwins Road, appeared at Lynn Magistrates’ Court via video link on Thursday. The court heard that Baxter took £42.95 worth of alcohol from the B&M store on September 4. \n\nFollowing the incident, Baxter was remanded into custody at HMP Peterborough, where she is expected to remain until the end of January. Her solicitor noted that the defendant has a history of previous theft convictions. Magistrates determined that the time served in custody would serve as an adequate punishment for the offence.",
-      "original_url": "https://www.lynnnews.co.uk/news/prolific-thief-jailed-after-stealing-alcohol-from-b-m-9493331/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/05TI2IRDTKUZ2YMN01PH.jpg",
-      "published": "2026-11-30T06:00:00+00:00",
-      "generated_at": "2026-11-30T09:04:28.730431+00:00",
-      "rss_date": "Mon, 30 Nov 2026 09:04:28 +0000"
     }
   ]
 }
