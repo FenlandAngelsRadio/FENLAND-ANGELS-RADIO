@@ -1,6 +1,9 @@
 name: Update Fenland Angels Newsroom
 
 on:
+  push:
+    paths:
+      - '.github/workflows/news.yml'
   workflow_dispatch:
 
   schedule:
@@ -17,6 +20,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
