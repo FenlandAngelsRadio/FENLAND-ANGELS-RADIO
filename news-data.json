@@ -1,6 +1,61 @@
 {
-  "updated_at": "2026-12-12T21:52:29.604490+00:00",
+  "updated_at": "2026-12-13T04:56:06.739718+00:00",
   "stories": [
+    {
+      "id": "fenland-news-070a2e3c24af31ba03df4852",
+      "headline": "Police close shop in Whittlesey",
+      "brief": "Cambridgeshire Constabulary has confirmed the closure of a shop in Whittlesey. Officers have taken action to shut the premises, though no further details regarding the nature of the incident or the specific location of the business have been released at this time. Residents are advised that the site remains closed following the police intervention.",
+      "original_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa0UwR3c4Y2N5dnVUUlE1SUw5TzNUS0N4OUZYakU3bkM0MHFwNWZ1Y2NGbERNX09JaTBRTFpPb1Z0ZlZ2NmI3aDREcGkteGd6MjJHcUZGbGw4TUhXMUc4RkNIQkRwUjFiQ0p3RVRXbVlndG9lTF9Jb1lXRzZZNGg0dU5NaEl2eEQtNHI0cnlFSGtzVzQzbmh5LVFGZm0?oc=5",
+      "source": "March Chatteris Whittlesey News",
+      "image_url": "",
+      "published": "2026-09-07T07:00:00+00:00",
+      "generated_at": "2026-12-13T04:55:56.616693+00:00",
+      "rss_date": "Sun, 13 Dec 2026 04:55:56 +0000"
+    },
+    {
+      "id": "fenland-news-4c1fbdc9e507bd450b59439c",
+      "headline": "Extra bus services announced for Norfolk over festive period",
+      "brief": "Norfolk County Council is introducing additional bus services throughout December and early January following an £87,138 grant from the Department for Transport. The funding, part of the government’s Winter Bus Offer, will support extra travel options across the county, including routes in King’s Lynn and coastal areas.\n\nNew Year’s Day services will run on the Coastliner, the Coasthopper, and the number 42 route in King’s Lynn. Passengers are reminded that concessionary pass holders and children under five travel for free. Residents are encouraged to check updated timetables before travelling by visiting the travelnorfolk.co.uk website.",
+      "original_url": "https://www.lynnnews.co.uk/news/extra-bus-services-for-the-festive-season-9495157/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/IG5WVKE3ACWM4DC7Z7VU.jpg",
+      "published": "2026-12-11T09:27:03+00:00",
+      "generated_at": "2026-12-13T04:55:55.421793+00:00",
+      "rss_date": "Sun, 13 Dec 2026 04:55:55 +0000"
+    },
+    {
+      "id": "fenland-news-b4066ccf569db8c740c5fe10",
+      "headline": "Peterborough United and Barnsley draw in goalless stalemate",
+      "brief": "Peterborough United have played out a goalless draw against Barnsley. Neither side was able to find the back of the net during the match, resulting in a final score of zero-zero.",
+      "original_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMR1dzREYzR0M5THVEbzJONS1ObzFyeFBCTFVQRFRUMkVGbjJKNTJsQnFFX09yWWItLThMMlRrNWVzYk92bFE5TWRLTFdSeUx2R2Z3dFM1RTFtSnpRb2tWdEFKekFmdw?oc=5",
+      "source": "Peterborough Fenland Edge News",
+      "image_url": "",
+      "published": "2026-12-12T17:37:04+00:00",
+      "generated_at": "2026-12-13T04:55:53.573889+00:00",
+      "rss_date": "Sun, 13 Dec 2026 04:55:53 +0000"
+    },
+    {
+      "id": "fenland-news-f064d068b59fdd099de32a52",
+      "headline": "New housing development proposed for Cambridgeshire cul-de-sac",
+      "brief": "Plans have been submitted for a new residential development in Cambridgeshire. The proposal includes the construction of new homes alongside a dedicated play area. The site for the potential project is located off an existing cul-de-sac. Further details regarding the scale of the development or the specific location have not yet been confirmed.",
+      "original_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR0F3YU9qZnZ1dGw5Zkt5bWdrcnlITGVGU0x2LW16RXlZdzl1T04zR1dRTmJfRm1Fd3RRUDZtQ05uaE5DTGlsdFZucy02YnMwMmozNC05M2kxdXNhRnBDM291R0FIZUlfamk0eHdndmwzeFV2WmZicHpmWXRkTUdNdUxDMTRrbks5NVNN0gGQAUFVX3lxTE56QWwwY0Myb0lpOHltM3FDVGhWaVRXMGtfcmRJcHhqdllhWDZRNkdiMTVtU1lrNTFab004emRzNlJZV0puMzAwWjAycVk3aEkxMDduOEM1NkM1YnpodndaTjh4dTZUSkNpcVZTcjVlWnVIcWpKYmxmWElyUVNydFhOMm1CQWN6MHpGSVFwZmxXTg?oc=5",
+      "source": "March Chatteris Whittlesey News",
+      "image_url": "",
+      "published": "2026-12-11T18:00:00+00:00",
+      "generated_at": "2026-12-13T04:55:50.848138+00:00",
+      "rss_date": "Sun, 13 Dec 2026 04:55:50 +0000"
+    },
+    {
+      "id": "fenland-news-1156100fff2641b10b211a8a",
+      "headline": "New pub and restaurant opens in North Wootton",
+      "brief": "A new venue, The Fat Badger, has opened its doors in North Wootton today. Located on Ling Common Road at the site of the former House on the Green pub, the premises have undergone an extensive renovation. \n\nThroughout December, the business is operating on a walk-in basis only, offering limited breakfast, takeaway, and restaurant menus. A full menu is expected to launch in the New Year. The venue features a variety of spaces, including a snug and an upstairs area for sporting events, and welcomes dogs. Owners Neil Williamson and Mark Wilson intend for the site to serve as a social space for the community. Further details are available on The Fat Badger’s Facebook page.",
+      "original_url": "https://www.lynnnews.co.uk/news/new-village-pub-and-restaurant-opens-today-9495161/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/H5M92G0WUE6FNIKSCD15.jpg",
+      "published": "2026-12-11T09:43:09+00:00",
+      "generated_at": "2026-12-13T04:55:49.782259+00:00",
+      "rss_date": "Sun, 13 Dec 2026 04:55:49 +0000"
+    },
     {
       "id": "fenland-news-5d7d16fae0ca2bf5e0dbdd95",
       "headline": "Lincolnshire village identified as one of the country's most deprived areas",
@@ -1045,61 +1100,6 @@
       "published": "2026-12-02T11:58:59+00:00",
       "generated_at": "2026-12-03T08:20:05.571558+00:00",
       "rss_date": "Thu, 03 Dec 2026 08:20:05 +0000"
-    },
-    {
-      "id": "fenland-news-ac972e22a5d256700365b64c",
-      "headline": "King’s Lynn regeneration plans to be decided this week",
-      "brief": "West Norfolk Council is set to decide on the next steps for an ambitious 20-year masterplan to regenerate King’s Lynn. Full Council will meet this Thursday to vote on whether to endorse the proposals as a guide for future development. \n\nThe plan identifies 24 locations for potential improvement, aiming to boost economic growth, create jobs, and provide 730 new homes. Eleven \"opportunity sites\" are currently in the spotlight, including the former Debenhams building and the riverfront. While the council hopes to create a greener, more accessible town, officials stress that these are not final proposals and no financial commitments have been made. The project is intended to be delivered in phases to ensure long-term transformation.",
-      "original_url": "https://www.lynnnews.co.uk/news/debenhams-the-old-post-office-and-more-what-sites-feature-9493923/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/SKT3WJDWH9TJ9OAQEYWL.jpg",
-      "published": "2026-12-03T06:00:00+00:00",
-      "generated_at": "2026-12-03T08:19:53.169598+00:00",
-      "rss_date": "Thu, 03 Dec 2026 08:19:53 +0000"
-    },
-    {
-      "id": "fenland-news-b69b926790a6372a6a9d997a",
-      "headline": "Wisbech man to appear in court charged with murder",
-      "brief": "A 62-year-old man is due to appear in court today following the death of a woman in Wisbech. Police were called to a property on Alexandra Road at approximately 9:50pm on Saturday, November 21, where the body of a 61-year-old woman was discovered. \n\nSergej Galinok, of Alexandra Road, was arrested at the scene on suspicion of murder. Detectives from the Major Crime Unit are treating the death as an isolated incident. Anyone with information regarding the case is asked to contact police via the 101 service or the force's website, quoting Operation Emeth.",
-      "original_url": "https://www.fenlandcitizen.co.uk/news/62-year-old-man-believed-to-have-murdered-woman-by-stabbing-9493632/",
-      "source": "Fenland Citizen",
-      "image_url": "https://www.fenlandcitizen.co.uk/_media/img/G1YCGMETVAW6DXBD6J6U.jpg",
-      "published": "2026-12-01T11:25:45+00:00",
-      "generated_at": "2026-12-02T03:39:48.567235+00:00",
-      "rss_date": "Wed, 02 Dec 2026 03:39:48 +0000"
-    },
-    {
-      "id": "fenland-news-a24aa9d3b4b152472aae4e39",
-      "headline": "Author seeks public help for Norfolk Fire and Rescue history book",
-      "brief": "An author is appealing for help from the public as he compiles a new book on the history of the Norfolk Fire and Rescue Service. Chris Wisken is looking for photographs and personal memories to include in his upcoming chronicle. Mr Wisken has been researching the service for over three decades and plans to feature the history of individual town stations across the county, including Lynn, Swaffham, Fakenham, and Norwich. \n\nAnyone who can assist with his research is invited to get in touch. You can contact the author by emailing wiskenchris88@gmail.com.",
-      "original_url": "https://www.lynnnews.co.uk/news/author-s-appeal-ahead-of-latest-chronicle-of-county-s-fire-s-9493697/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/A35J9YKQDOVJJ60TYGDF.jpg",
-      "published": "2026-12-01T15:20:53+00:00",
-      "generated_at": "2026-12-02T03:39:40.050833+00:00",
-      "rss_date": "Wed, 02 Dec 2026 03:39:40 +0000"
-    },
-    {
-      "id": "fenland-news-9bbaef23a8f7973bc0b767b6",
-      "headline": "Peterborough defeated by Leyton Orient",
-      "brief": "Peterborough United have been beaten in their latest League One fixture. The team suffered a 2-1 defeat away to Leyton Orient. Highlights of the match are currently available via Sky Sports.",
-      "original_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa1BBelh2cGRaSWNpZGVLM2N4XzFCVW9RTTMzRzFpRVNYRmVjLXVWU0lKZGhKN2k2UVU0Q2JrYW9KZzJFd0E3NjRIXzhLY0dvSUR0UEpnUzhrelZBU0ZMZFp3RmxQMDZvbHFJN3NNbkdRbkVvZDhIY3dONEJkNVp5N3ZzRzFJQ3ZycjVkcGZGLWh5WVo4ZlpJLUUzUnpZRDlRWHByXw?oc=5",
-      "source": "Peterborough Fenland Edge News",
-      "image_url": "",
-      "published": "2026-12-01T21:16:55+00:00",
-      "generated_at": "2026-12-02T03:39:06.884425+00:00",
-      "rss_date": "Wed, 02 Dec 2026 03:39:06 +0000"
-    },
-    {
-      "id": "fenland-news-81c23d53ec50c6d5bb4f1199",
-      "headline": "Calls for better mobile phone coverage in rural Cambridgeshire",
-      "brief": "There are urgent calls for improvements to mobile phone signal across rural parts of Cambridgeshire. Reports suggest that residents and businesses are seeking better connectivity, describing the service as essential for the region. No specific timeline for potential upgrades has been announced.",
-      "original_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTkhUNDJWMUdxVVhYTjBoTmRGRUY5eUlPRTN1ckYzUnZ3R054OTVuNDZsVEo5bnRPYjliTjBReDgzVGNfRlR4UVdfQk5OWFc0RlFKY3dsLUJMeGNXbXZMSjJqRWhVZmVtSVRxa3ZnbnUzY3A3NXFJSEJqMEFiMmpIS0F1bEp3d1I0MTVmaFc2R2hKajZhNnNwZtIBngFBVV95cUxOM3FNTVdkZ3hLdF9EWGliZTJ3LU5fZ1BEVndjTzdwWDdadkV5MGQ3a3hPOFpoTlBHcjBmVldfR3F6aUpmelN0UWJiRnVQU3N1MDN5Qm5PckJWd0FCS3o2Rk9MeUZmdGNwYUlLbkFTTnpPdjlrUExZY3BRUXNjbGhobXJIeEd0eFQxVXpnVDRXQzBVRXNnNFlqbk1hcDZUZw?oc=5",
-      "source": "Ely East Cambridgeshire News",
-      "image_url": "",
-      "published": "2026-11-29T12:14:00+00:00",
-      "generated_at": "2026-12-02T03:39:06.011293+00:00",
-      "rss_date": "Wed, 02 Dec 2026 03:39:06 +0000"
     }
   ]
 }
