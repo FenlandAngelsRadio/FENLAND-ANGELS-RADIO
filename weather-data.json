@@ -1,52 +1,52 @@
 {
-  "updated": "2026-12-12T21:42:55.462582+00:00",
-  "updated_display": "Saturday 12 December 2026 at 21:42",
-  "date": "2026-12-12",
+  "updated": "2026-12-13T20:14:34.829632+00:00",
+  "updated_display": "Sunday 13 December 2026 at 20:14",
+  "date": "2026-12-13",
   "regions": [
     {
       "zone": "Northern Fens",
       "name": "Spalding & South Holland",
-      "condition": "Light rain",
+      "condition": "Light drizzle",
       "high_c": 10,
-      "low_c": -2,
-      "rain_chance": 87,
-      "wind_kmh": 17
+      "low_c": 6,
+      "rain_chance": 98,
+      "wind_kmh": 22
     },
     {
       "zone": "Eastern Fens",
       "name": "King's Lynn & West Norfolk",
-      "condition": "Rain",
+      "condition": "Heavy drizzle",
       "high_c": 10,
-      "low_c": -2,
-      "rain_chance": 89,
-      "wind_kmh": 19
+      "low_c": 6,
+      "rain_chance": 100,
+      "wind_kmh": 21
     },
     {
       "zone": "Central Fens",
       "name": "Wisbech, March & central Fenland",
-      "condition": "Rain",
+      "condition": "Heavy drizzle",
       "high_c": 10,
-      "low_c": -2,
-      "rain_chance": 87,
-      "wind_kmh": 18
+      "low_c": 6,
+      "rain_chance": 100,
+      "wind_kmh": 20
     },
     {
       "zone": "Western Fens",
       "name": "Peterborough & Whittlesey",
-      "condition": "Rain",
-      "high_c": 11,
-      "low_c": -1,
-      "rain_chance": 83,
-      "wind_kmh": 18
+      "condition": "Light drizzle",
+      "high_c": 10,
+      "low_c": 6,
+      "rain_chance": 100,
+      "wind_kmh": 20
     },
     {
       "zone": "Southern Fens",
       "name": "Ely, Chatteris & southern Fens",
-      "condition": "Drizzle",
+      "condition": "Light rain",
       "high_c": 11,
-      "low_c": -2,
-      "rain_chance": 86,
-      "wind_kmh": 22
+      "low_c": 6,
+      "rain_chance": 100,
+      "wind_kmh": 23
     }
   ]
 }
