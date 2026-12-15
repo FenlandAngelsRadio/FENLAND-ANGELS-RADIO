@@ -1,6 +1,83 @@
 {
-  "updated_at": "2026-12-14T14:57:07.116449+00:00",
+  "updated_at": "2026-12-15T14:28:22.421945+00:00",
   "stories": [
+    {
+      "id": "fenland-news-198d58b68e6c4edc987e9454",
+      "headline": "New partnership for Wisbech organisations",
+      "brief": "The Ferry Project and the Octavia Hill Birthplace Museum in Wisbech have announced a new partnership. As part of the collaboration, The Ferry Project will move part of its office operations into the museum building. \n\nThe Ferry Project has supported those experiencing homelessness and housing insecurity for over 25 years. The organisations state that the move aims to connect Octavia Hill’s historical work in social housing with current community efforts. Trustees at the museum believe the partnership will help raise the site's profile and increase visitor numbers, while both groups hope to create new opportunities for community engagement and education across the Fens.",
+      "original_url": "https://www.fenlandcitizen.co.uk/news/joining-forces-for-fenland-new-chapter-for-two-organisation-9495555/",
+      "source": "Fenland Citizen",
+      "image_url": "https://www.fenlandcitizen.co.uk/_media/img/H7NUXC22FYLSJZO1AI5N.jpg",
+      "published": "2026-12-15T06:00:00+00:00",
+      "generated_at": "2026-12-15T14:28:11.154583+00:00",
+      "rss_date": "Tue, 15 Dec 2026 14:28:11 +0000"
+    },
+    {
+      "id": "fenland-news-e5d857f46259813237c2c179",
+      "headline": "King’s Lynn business wins festive cake decorating contest",
+      "brief": "A team from the King’s Lynn branch of Sowerbys has been crowned the winner of the town’s ‘Deck the Cake’ competition. Organised by Discover King’s Lynn, the event challenged local businesses to decorate festive yule logs. Staff members Jamie Read and Victoria Gill secured the top spot with their Yulewood homestead-themed entry after a public vote. \n\nMaze Media finished in second place, while The Dice Box and Kenneth Bush shared third. The competition aimed to bring town centre businesses together for a creative break during the Christmas season. Organisers thanked all the participating teams and the members of the public who took the time to vote for their favourite designs.",
+      "original_url": "https://www.lynnnews.co.uk/news/cake-decorating-win-is-icing-on-the-cake-for-team-sowerbys-9495686/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/QHXIO7NU1RJ9BD2PRXR9.jpg",
+      "published": "2026-12-15T13:31:52+00:00",
+      "generated_at": "2026-12-15T14:28:06.938731+00:00",
+      "rss_date": "Tue, 15 Dec 2026 14:28:06 +0000"
+    },
+    {
+      "id": "fenland-news-9d4f599a86a875dc2439748a",
+      "headline": "New treatment recommended for parasitic eye infection",
+      "brief": "Health officials have issued a new recommendation regarding a parasitic eye infection. The National Institute for Health and Care Excellence, known as NICE, has officially backed the first-ever treatment for the condition. This guidance marks a significant development for patients affected by the parasite. Further details regarding the specific treatment and its availability are expected to follow as health services review the new advice.",
+      "original_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYUJRZjVyLWZOVlVBbzZlaTNUZmw0U01RaGNRUHI3Qk5tVmRORU05T1RwcGw0UVVrcjUyNUhLMU1zc2N4ZjdfakFSUk9FVUs4RDIxSWpBSEFsWXEzVk1LOHNMLTFTb1VXY3NHcVVSRjVkblRpWDVuaFotQmJGMGJQU1Z5STJ5UnVMV1V2d2ljdWMxUGlqc00wVzZyM3FPN3I0UXh3NmxSUVB0THE1NER3cHBMRy0yaUxrMGllYkhGQmZVNnJ2OGFtajBqZGRJdw?oc=5",
+      "source": "Peterborough Fenland Edge News",
+      "image_url": "",
+      "published": "2026-12-15T10:22:11+00:00",
+      "generated_at": "2026-12-15T14:28:05.156366+00:00",
+      "rss_date": "Tue, 15 Dec 2026 14:28:05 +0000"
+    },
+    {
+      "id": "fenland-news-979f043ebb7f3502e712df33",
+      "headline": "MPs call for review of A10 upgrade plans",
+      "brief": "A group of cross-party Members of Parliament is calling for a rethink regarding planned upgrades to the A10. The appeal for a change in strategy for the major route comes as representatives from different political backgrounds seek to address current concerns surrounding the road's development. Further details on the specific nature of the proposed changes have not been provided at this stage.",
+      "original_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vNDlxcVl3NU1vUU9jZGNQRG9NbnZURG52WWZuVW02OFMzY3JXdkxiY1J5bGIzT2FYcDV5eTVvVjhpQTVXQ0cxN0t3SHVET1d5SjAzc2tBUlFEb0JWZnc?oc=5",
+      "source": "Ely East Cambridgeshire News",
+      "image_url": "",
+      "published": "2026-12-15T06:13:18+00:00",
+      "generated_at": "2026-12-15T14:28:02.209133+00:00",
+      "rss_date": "Tue, 15 Dec 2026 14:28:02 +0000"
+    },
+    {
+      "id": "fenland-news-8a542e29f52acb50c1a7cf2a",
+      "headline": "Ofsted report calls for urgent improvements at University Academy Long Sutton",
+      "brief": "Inspectors have published a new report regarding University Academy Long Sutton. The findings from the education watchdog indicate that the school is currently in need of urgent improvement. No further details regarding the specific areas of concern have been released at this time.",
+      "original_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYk95ZG0zdTAyRnItQnZmb0IzYjFGM0dRVnBpNmVKVjhrbHhrZlJGY0hiek1ndm5ZT2JKTlYzaDBZa2FiWjg5VXRuR0ZfTHJmcmVSSng0ZDNadHpacHhDREZRU2h2dUxqalZ4Y1ZBSGVHdXpHQTVUenR0T1JxaVhwS254U0wzb0wtVDlta3RFSWRGZjVSb08yTnZxSGxoUm51Z3UzT2k0TWtySms?oc=5",
+      "source": "Spalding South Holland News",
+      "image_url": "",
+      "published": "2026-06-15T07:00:00+00:00",
+      "generated_at": "2026-12-15T14:27:26.040354+00:00",
+      "rss_date": "Tue, 15 Dec 2026 14:27:26 +0000"
+    },
+    {
+      "id": "fenland-news-99f74d17d7fa3dd548979536",
+      "headline": "Construction firm completes road innovation trial in Cambridgeshire",
+      "brief": "Construction company Winvic has finished a trial project focused on Soil Affected Roads within Cambridgeshire. The initiative, known as the SAR innovation trial, has now reached its conclusion. Further details regarding the specific location of the works or the long-term impact on local infrastructure have not been released at this time.",
+      "original_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQVlpTm03Q2tpZFJsV2lBOEp3N0M1eXpHQkJxbm9sbDRWVndNanFka2ZmWGZFNTBPLTlkOUFXN0taMVZmR3RGRXM4R0dVdEdOV281bFA3MkFqUzNuamdkN0puQ1FMZVc3T1YxMUtkOHZZcmxXX1BRNjBrV3Z1MGRvUHc5dThuVThmamFrMVNncENDWkpEUmh1NG5aYlNBUjhCb1MwM2tOdzFIRlRmX1hfRVJoeTRtQXRtOV9uTzlXTDM?oc=5",
+      "source": "March Chatteris Whittlesey News",
+      "image_url": "",
+      "published": "2026-12-14T23:34:13+00:00",
+      "generated_at": "2026-12-15T14:27:24.333389+00:00",
+      "rss_date": "Tue, 15 Dec 2026 14:27:24 +0000"
+    },
+    {
+      "id": "fenland-news-992dec1ba60cb332351d251b",
+      "headline": "Hunstanton business showcases local produce at Downing Street",
+      "brief": "A Hunstanton-based business has represented Norfolk at a high-profile event in London. Mark and Rosie Kacary, founders of The Norfolk Deli, were invited to present their artisan cheeses at the Downing Street Christmas light switch-on in late November. The couple were selected as one of Britain’s 100 favourite small businesses for 2026.\n\nDuring the event, they shared a selection of local products with Prime Minister Andy Burnham, who sampled varieties including Binham Blue and Norfolk White Lady. The deli owners used the opportunity to highlight several independent Norfolk food and drink producers they have supported since opening their shop in 2014. Mr Kacary described the experience as an extraordinary privilege for their independent business.",
+      "original_url": "https://www.lynnnews.co.uk/news/extraordinary-privilege-as-norfolk-business-showcases-chee-9495690/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/KE7ITEOVOVIJ4CBWE01U.jpg",
+      "published": "2026-12-15T14:04:53+00:00",
+      "generated_at": "2026-12-15T14:27:19.267636+00:00",
+      "rss_date": "Tue, 15 Dec 2026 14:27:19 +0000"
+    },
     {
       "id": "fenland-news-71d9fd8c2f5445ee0f9d29c9",
       "headline": "Sleeping Beauty pantomime underway at King’s Lynn Corn Exchange",
@@ -1023,83 +1100,6 @@
       "published": "2026-12-05T06:00:00+00:00",
       "generated_at": "2026-12-05T08:29:55.595495+00:00",
       "rss_date": "Sat, 05 Dec 2026 08:29:55 +0000"
-    },
-    {
-      "id": "fenland-news-8a3efda039621489b7714e71",
-      "headline": "Wisbech murder case adjourned until January",
-      "brief": "A 62-year-old man has appeared at Cambridge Crown Court following the death of a woman in Wisbech. Sergej Galinok is charged with the murder of 61-year-old Vera Jaunzeme, who was found at a property on Alexandra Road on the evening of November 21.\n\nThe case has been adjourned for a plea and trial preparation hearing on January 11. A provisional trial date has been set for July 5. Police have confirmed they are treating the death as an isolated incident. Anyone with information regarding the investigation, known as Op Emeth, is asked to contact the police online or by calling 101.",
-      "original_url": "https://www.fenlandcitizen.co.uk/news/62-year-old-suspected-murderer-to-enter-plea-next-year-over-9494072/",
-      "source": "Fenland Citizen",
-      "image_url": "https://www.fenlandcitizen.co.uk/_media/img/USXEQ5C567C8NHQ0GSZ1.jpg",
-      "published": "2026-12-03T11:59:14+00:00",
-      "generated_at": "2026-12-04T21:13:42.780807+00:00",
-      "rss_date": "Fri, 04 Dec 2026 21:13:42 +0000"
-    },
-    {
-      "id": "fenland-news-55b1e145196822d72e8d232b",
-      "headline": "Businesses raise £20,000 for Hillington hospice appeal",
-      "brief": "A fundraising campaign for the Tapping House hospice in Hillington has reached its £20,000 target. The Shine a Light appeal saw 22 businesses from across King’s Lynn, Fakenham and the surrounding area sponsor stars to decorate the Wheatfields building for the festive season.\n\nA special switch-on event was held on Tuesday, December 1, to celebrate the achievement. The evening featured music and speeches from staff, supporters, and patients, including those from the Tulip Centre. West Norfolk Mayor, Councillor Steve Bearshaw, attended the event to thank the local businesses for their contributions, which help provide care and support services for patients and their families during the Christmas period.",
-      "original_url": "https://www.lynnnews.co.uk/news/hospice-shines-bright-thanks-to-business-support-9494337/",
-      "source": "Lynn News",
-      "image_url": "https://www.lynnnews.co.uk/_media/img/HLS8M2F4AOW72AQSQKZG.jpg",
-      "published": "2026-12-04T16:26:30+00:00",
-      "generated_at": "2026-12-04T21:13:41.584074+00:00",
-      "rss_date": "Fri, 04 Dec 2026 21:13:41 +0000"
-    },
-    {
-      "id": "fenland-news-daa8dbad1936fb40b00f12a7",
-      "headline": "Peterborough councillors reject Local Plan submission",
-      "brief": "Councillors in Peterborough have voted to reject the submission of the city's latest Local Plan. The decision was confirmed following a review of the proposal by local representatives. The Local Plan is a key document used to guide future development and land use across the area. At this stage, it is unclear what the next steps will be for the planning process or how this rejection will impact future housing and infrastructure projects in the region. Further updates are expected as the council considers its options regarding the planning strategy.",
-      "original_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBWWtFYWRnc3VWTy1mWkNNd1Y2c3BCUjAwdm5pQnhkbmVSZnUxV1Z2RV82TkVzNUxoNHRKVnlWbmMwRzZGYnlBZlE4cFhDeFlBb3kwQV9rYUVDVzZ4dTY4RGdEUjJranM4Ymh4OXNpUU9YRDF6cEx5Ng?oc=5",
-      "source": "Peterborough Fenland Edge News",
-      "image_url": "",
-      "published": "2026-12-04T18:24:00+00:00",
-      "generated_at": "2026-12-04T21:13:40.119837+00:00",
-      "rss_date": "Fri, 04 Dec 2026 21:13:40 +0000"
-    },
-    {
-      "id": "fenland-news-c12bd203294e56fb842e492e",
-      "headline": "Future of Waterbeach railway station under review",
-      "brief": "New proposals suggest that the second railway station in Waterbeach could stay open. The plans are currently being considered, potentially securing the future of the site. Further details regarding the development are expected as the proposals progress.",
-      "original_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb3ZIdUEybThjS29TdWVBY1dCY0VxMThiTEdTWGcwdzZZUHpUNlhsQ05IbHVNUlQyMzd5MDF4aTYxM2hhOXBWQXdEemFGTDBaZllvSkxhZGxVaVZVa0N3QW41aExqQ2ZPODNyZmRibjAtamd1U2dEWVk2RC1LWS02SmtpZXpyU0lLdlFzZzBwZElWdw?oc=5",
-      "source": "Ely East Cambridgeshire News",
-      "image_url": "",
-      "published": "2026-12-04T15:35:00+00:00",
-      "generated_at": "2026-12-04T21:13:39.280984+00:00",
-      "rss_date": "Fri, 04 Dec 2026 21:13:39 +0000"
-    },
-    {
-      "id": "fenland-news-14134a280239e275aad17013",
-      "headline": "Dispersal orders issued in Sutton Bridge and Holbeach",
-      "brief": "Police have put dispersal orders in place for Sutton Bridge and Holbeach. The measures allow officers to move people on from specific areas if they are suspected of causing anti-social behaviour. The orders have been issued following reports of issues in both locations. Residents are advised that these powers are now active in the two towns.",
-      "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10MUVfbEt5Rjd5Ym5WY1pzRk1raDVPVGd5N05odTBram1uSUxLZnQ0akhDTEoxdFBwSTRiRmE2SF9iVzdlT1o1M1ZRUWNMMml6ZWstNVdYQW5oNDA?oc=5",
-      "source": "Spalding South Holland News",
-      "image_url": "",
-      "published": "2026-10-23T07:00:00+00:00",
-      "generated_at": "2026-12-04T21:13:38.453821+00:00",
-      "rss_date": "Fri, 04 Dec 2026 21:13:38 +0000"
-    },
-    {
-      "id": "fenland-news-66f1b0b194ab42c982e26344",
-      "headline": "Chatteris businesses concerned over ten-week road closure",
-      "brief": "Local businesses in Chatteris are expressing concern regarding a planned ten-week road closure. Traders fear the disruption could lead to a significant loss of revenue during the period the route is inaccessible. The project is expected to impact the town's commercial activity for the duration of the works.",
-      "original_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLXJnclVyYmtTT2dZVmZiUnNsNFY1UFMwLVlQSUpGSmNHenZxZ1dEN3Vidk1xU0ljaktIR1RULUZRa05YQnFza3ZPVTJFdUw3a0J2cERKSEczdC1mb081enRkVWhkUlBsTTBuRjRTNG4weXNwd3I0Rk55VVhKMzhCbEhRSDdIWF9qeUVBN2ExUVJ2YlhjRnVmRWFoUnpFdw?oc=5",
-      "source": "March Chatteris Whittlesey News",
-      "image_url": "",
-      "published": "2026-12-04T15:51:00+00:00",
-      "generated_at": "2026-12-04T21:13:37.478761+00:00",
-      "rss_date": "Fri, 04 Dec 2026 21:13:37 +0000"
-    },
-    {
-      "id": "fenland-news-4ced726aa3338e59f09b256f",
-      "headline": "Police conduct facial recognition operation in Wisbech",
-      "brief": "Police have carried out a live facial recognition operation in Wisbech Market Place this week. Officers used the technology to scan faces in real time against a watchlist of wanted individuals. During the operation, a 24-year-old man was arrested on suspicion of assault, including an assault on an emergency worker. A 44-year-old man was also arrested after being recalled to prison.\n\nIn addition to the arrests, officers seized an e-scooter on Little Church Street and issued 30 parking tickets for illegal or obstructive parking. Police state that any images captured by the cameras that do not result in a match are automatically and immediately deleted.",
-      "original_url": "https://www.fenlandcitizen.co.uk/news/two-men-arrested-and-parking-tickets-issued-as-police-conduc-9494235/",
-      "source": "Fenland Citizen",
-      "image_url": "https://www.fenlandcitizen.co.uk/_media/img/LE99UXVP5BHMU6A2L5OG.jpg",
-      "published": "2026-12-04T10:58:40+00:00",
-      "generated_at": "2026-12-04T21:13:35.606320+00:00",
-      "rss_date": "Fri, 04 Dec 2026 21:13:35 +0000"
     }
   ]
 }
