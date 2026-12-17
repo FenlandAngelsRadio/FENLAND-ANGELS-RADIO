@@ -42,9 +42,13 @@ def fetch_region(r):
     with urllib.request.urlopen(url, timeout=30) as resp:
         data = json.load(resp)
     d = data["daily"]
+    expected_date = datetime.now(TZ).date().isoformat()
+    if d.get("time", [None])[0] != expected_date:
+        raise ValueError(f"Forecast date mismatch for {r['name']}: expected {expected_date}")
     return {
         "zone": r["zone"],
         "name": r["name"],
+        "forecast_date": d["time"][0],
         "condition": WMO.get(int(d["weather_code"][0]), "Mixed conditions"),
         "high_c": round(float(d["temperature_2m_max"][0])),
         "low_c": round(float(d["temperature_2m_min"][0])),
