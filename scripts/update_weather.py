@@ -3,6 +3,7 @@ import json
 import urllib.parse
 import urllib.request
 from datetime import datetime
+from collections import Counter
 from email.utils import format_datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -35,6 +36,7 @@ def fetch_region(r):
         "latitude": r["lat"],
         "longitude": r["lon"],
         "daily": "weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_speed_10m_max",
+        "hourly": "weather_code,precipitation_probability,precipitation,wind_speed_10m",
         "timezone": "Europe/London",
         "forecast_days": 1
     })
@@ -45,15 +47,33 @@ def fetch_region(r):
     expected_date = datetime.now(TZ).date().isoformat()
     if d.get("time", [None])[0] != expected_date:
         raise ValueError(f"Forecast date mismatch for {r['name']}: expected {expected_date}")
+    h = data["hourly"]
+    current_hour = datetime.now(TZ).replace(minute=0, second=0, microsecond=0)
+    remaining = [i for i, value in enumerate(h["time"])
+                 if datetime.fromisoformat(value).replace(tzinfo=TZ) >= current_hour
+                 and value[:10] == expected_date]
+    if not remaining:
+        raise ValueError(f"No remaining forecast hours for {r['name']}")
+    codes = [int(h["weather_code"][i]) for i in remaining]
+    condition = WMO.get(Counter(codes).most_common(1)[0][0], "Mixed conditions")
+    probability = max(float(h["precipitation_probability"][i] or 0) for i in remaining)
+    amount = sum(float(h["precipitation"][i] or 0) for i in remaining)
+    if amount == 0 and probability <= 10 and all(code <= 3 for code in codes):
+        condition = "Dry and mostly cloudy" if 3 in codes else condition
+        if 3 in codes and any(code < 3 for code in codes):
+            condition += ", with occasional brighter spells"
     return {
         "zone": r["zone"],
         "name": r["name"],
         "forecast_date": d["time"][0],
-        "condition": WMO.get(int(d["weather_code"][0]), "Mixed conditions"),
+        "condition": condition,
+        "outlook_from": h["time"][remaining[0]],
+        "outlook_until": h["time"][remaining[-1]],
+        "precipitation_mm_remaining": round(amount, 2),
         "high_c": round(float(d["temperature_2m_max"][0])),
         "low_c": round(float(d["temperature_2m_min"][0])),
-        "rain_chance": round(float(d["precipitation_probability_max"][0] or 0)),
-        "wind_kmh": round(float(d["wind_speed_10m_max"][0] or 0)),
+        "rain_chance": round(probability),
+        "wind_kmh": round(max(float(h["wind_speed_10m"][i] or 0) for i in remaining)),
     }
 
 def build_summary(regions):
@@ -66,7 +86,7 @@ def build_summary(regions):
         )
     lines += [
         "",
-        "A regional outlook from representative points across the Fens.",
+        "Conditions, rain chance and wind cover the remaining hours today; temperatures are daily highs/lows.",
         f"Full forecast: {SITE_BASE}/weather.html",
         "",
         "#FenlandAngelsRadio #TheSoundOfTheFens #FensWeather #Fenland #WestNorfolk #SouthHolland"
