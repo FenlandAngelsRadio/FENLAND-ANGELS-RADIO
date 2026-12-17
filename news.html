@@ -193,6 +193,10 @@
         const box = document.getElementById('news');
         // Retain older published articles in the website archive.
         const stories = (Array.isArray(data.stories) ? [...data.stories] : [])
+          .filter(story => {
+            const age = Date.now() - Date.parse(story.published);
+            return Number.isFinite(age) && age >= 0 && age < 30 * 86400000;
+          })
           .sort((a, b) => Date.parse(b.published || 0) - Date.parse(a.published || 0));
 
         if (!stories.length) {

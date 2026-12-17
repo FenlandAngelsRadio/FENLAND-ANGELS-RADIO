@@ -668,6 +668,19 @@ def rss_escape(value):
     )
 
 
+def retain_news_archive(stories, now=None):
+    now = now or datetime.now(timezone.utc)
+    retained = []
+    for story in stories:
+        try:
+            published = datetime.fromisoformat(str(story.get("published", "")).replace("Z", "+00:00"))
+            if published.tzinfo is not None and 0 <= (now - published).total_seconds() < 30 * 86400:
+                retained.append(story)
+        except (ValueError, TypeError):
+            continue
+    return retained
+
+
 def select_current_news(stories, now=None):
     now = now or datetime.now(timezone.utc)
     candidates = []
@@ -789,6 +802,8 @@ def main():
         "stories",
         [],
     )
+
+    stories = retain_news_archive(stories)
 
     candidates = []
 
@@ -976,7 +991,7 @@ def main():
                 f"{error}"
             )
 
-    stories = stories[:100]
+    stories = retain_news_archive(stories)
 
     with open(
         "news-data.json",
