@@ -518,3 +518,7 @@ footer a:hover{
   .far-header.scrolled .far-brand-name{font-size:17px}
   .far-header.scrolled .far-brand-name em{font-size:11px;letter-spacing:5px}
 }
+
+/* Temporarily hide unlaunched public sections, including CMS navigation links. */
+a[href="podcasts.html"], a[href$="/podcasts.html"],
+a[href="vouchers.html"], a[href$="/vouchers.html"] { display: none !important; }
