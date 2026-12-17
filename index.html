@@ -265,10 +265,11 @@
 
 
 /* Temporarily hidden until content is ready; keep markup for reactivation. */
-.homepage-ad,
+.homepage-ad:not(.airgen-sponsor),
 .content-ads,
 .home-panel:has(.voucher-grid),
 .community-column:has(a[href="podcasts.html"]) { display: none !important; }
+.airgen-sponsor p { margin: 8px 0 0; color: #c8cbd0; line-height: 1.5; }
 .content-shell { grid-template-columns: minmax(0, 1fr); }
 .community-grid { grid-template-columns: minmax(0, 1fr); }
 </style>
@@ -323,20 +324,13 @@
            PREMIUM ADVERTISING
            ============================================ -->
 
-      <section class="homepage-ad">
-
-        <small>
-          PREMIUM HOMEPAGE ADVERTISING
-        </small>
-
-        <strong>
-          Your business could be here
-        </strong>
-
-        <a href="advertising.html">
-          Advertise with FAR →
-        </a>
-
+      <section class="homepage-ad airgen-sponsor" aria-label="Airgen Go sponsor">
+        <small>SUPPORTING FAR OUTSIDE BROADCASTS</small>
+        <div>
+          <strong>Airgen Go</strong>
+          <p>Temporary WiFi hire for homes, businesses and events.</p>
+        </div>
+        <a href="https://airgengo.co.uk/" target="_blank" rel="noopener sponsored">Discover Airgen Go →</a>
       </section>
 
 
