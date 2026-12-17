@@ -1,6 +1,83 @@
 {
-  "updated_at": "2026-12-17T06:42:09.351838+00:00",
+  "updated_at": "2026-12-17T13:50:15.029459+00:00",
   "stories": [
+    {
+      "id": "fenland-news-1daf6421cb5152c69939a13f",
+      "headline": "Tudor history visit for Cambridgeshire care home residents",
+      "brief": "Residents at a Cambridgeshire care home have enjoyed a special trip back in time. The group took part in a Tudor-themed history visit, according to reports from the Ely East Cambridgeshire News. The event provided an opportunity for those living at the home to engage with local history through the immersive experience.",
+      "original_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVEE5MTU5STlhZDRJVjI4Sl9SN19ZTXM3aUlsSTFkV0sybTRfdjVDdUJkZ1BGYXcySkQxNUpPTnA0bTZmcTFUb1lHMWxSenF0NTFFNnVXT0xGUU9mRzJmR3g3NHphalFIWHREeklSWGY4elc4dmpsYUNBZDdvV2Y1dXMtNkhneXY0Nkg4eUdIeUdlNnQwUkx5RTItWnJRWWlyeUg1ZW8wdw?oc=5",
+      "source": "Ely East Cambridgeshire News",
+      "image_url": "",
+      "published": "2026-12-17T12:00:00+00:00",
+      "generated_at": "2026-12-17T13:50:06.143556+00:00",
+      "rss_date": "Thu, 17 Dec 2026 13:50:06 +0000"
+    },
+    {
+      "id": "fenland-news-0511d00fb0c8d4e5c0286363",
+      "headline": "Multi-agency operation targets rural crime in Wisbech",
+      "brief": "A joint operation targeting rural crime and road safety took place in the Wisbech area last Thursday. Cambridgeshire’s Rural Crime Action Team worked alongside several partner agencies, including the DVSA and the Environment Agency, to monitor traffic on the A47 and A1101 near the Norfolk border.\n\nDuring the initiative, known as Operation Chambers, officers stopped and checked 40 vehicles, trailers, and agricultural equipment. The operation resulted in three vehicle seizures for insurance and tax offences, alongside several mechanical and weight-related prohibitions. Authorities also recorded 62 hits for untaxed vehicles via Automatic Number Plate Recognition cameras. Officials stated that these regular joint operations are designed to address road safety concerns and disrupt criminal activity across the county.",
+      "original_url": "https://www.fenlandcitizen.co.uk/news/multi-agency-operation-targets-rural-crime-and-unsafe-vehicl-9496021/",
+      "source": "Fenland Citizen",
+      "image_url": "https://www.fenlandcitizen.co.uk/_media/img/7FIO0K9TY1YIP3NRAU33.jpg",
+      "published": "2026-12-17T11:21:47+00:00",
+      "generated_at": "2026-12-17T13:50:05.277330+00:00",
+      "rss_date": "Thu, 17 Dec 2026 13:50:05 +0000"
+    },
+    {
+      "id": "fenland-news-48074d86f5b44ec47c6aadde",
+      "headline": "King’s Lynn Rotarians support local schools and charities",
+      "brief": "Members of the Lynn Priory Rotary Club have completed a series of charitable activities across the region this December. The group distributed over 400 illustrated dictionaries to Year 4 pupils at 11 primary schools. Additionally, Satellite members provided food donations to create 50 festive hampers for the King’s Lynn food bank.\n\nThe club also supported several local causes with financial contributions, including £600 for the town’s night shelter and £450 to assist with the delivery of a fire appliance to Ukraine. Furthermore, the Rotary’s Senior Citizens Film Club hosted a screening for 150 guests at the Corn Exchange, while a £500 donation was made to the Tapping House hospice in Hillington.",
+      "original_url": "https://www.lynnnews.co.uk/news/dictionaries-for-pupils-and-food-bank-donations-for-50-festi-9496009/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/0BE1ZP1W2LJNHOYCZTNG.jpg",
+      "published": "2026-12-17T10:52:59+00:00",
+      "generated_at": "2026-12-17T13:50:03.526668+00:00",
+      "rss_date": "Thu, 17 Dec 2026 13:50:03 +0000"
+    },
+    {
+      "id": "fenland-news-11e9ac159d6a7072e95326b7",
+      "headline": "Inquest opens into murder of Cambridgeshire teenager",
+      "brief": "An inquest has officially opened into the murder of a Cambridgeshire teenager. The proceedings concern a case where the victim's body has never been recovered. Further details regarding the investigation are expected as the inquest continues.",
+      "original_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcWNmX0pTMHFFMkh0a0VpdnY3RkhiN3JiTkhvVmt5UjF6Q2FuUmdPNFFmQnlhZGpjaFdTM3JDTGItaHRZVTAtMm5hbjJQNGxVSHJmWjlaUXFmUTRRdmtjWEV5ZW1EQTR3WGg1MlFkOE5sa3RyLUI4aUdubGFISFdxWW9fMVRhandDaFJiYUhKRUlnNjd5SUZyTQ?oc=5",
+      "source": "Ely East Cambridgeshire News",
+      "image_url": "",
+      "published": "2026-12-17T12:30:00+00:00",
+      "generated_at": "2026-12-17T13:50:01.425975+00:00",
+      "rss_date": "Thu, 17 Dec 2026 13:50:01 +0000"
+    },
+    {
+      "id": "fenland-news-77306cd9d33f98e8e0b48090",
+      "headline": "Road trial concludes near March",
+      "brief": "Construction work has finished on a peat road trial located on Upwell Road, near March. The project, which was reported by the BBC, involved testing road surfaces on peat-based ground. Local motorists should be aware that the trial phase at this site is now complete.",
+      "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5janpBUWF6M0dnSnd1ZzhidjBKdXRRN1dWQWsxRkgteHZTZHZmNXQzT2RqMTN1d2JyeGtVMGJwRlpFVUpBY2hYX0wxalRFeUVBN1E1Tk1UNzZ6djA?oc=5",
+      "source": "March Chatteris Whittlesey News",
+      "image_url": "",
+      "published": "2026-12-17T06:30:12+00:00",
+      "generated_at": "2026-12-17T13:49:59.987484+00:00",
+      "rss_date": "Thu, 17 Dec 2026 13:49:59 +0000"
+    },
+    {
+      "id": "fenland-news-552fe6270993b4b05092f007",
+      "headline": "Wisbech Greggs branch named best in Cambridgeshire",
+      "brief": "A new study has identified the Greggs store on Horse Fair in Wisbech as the highest-rated branch in Cambridgeshire. Research conducted by SEO Backlinks gave the location an average score of 4.23 out of five, based on 533 customer reviews. \n\nThe findings suggest that friendly service and food quality are key factors for customers, with recent feedback highlighting the branch’s fast and helpful staff. The Wisbech site outperformed 16 other Greggs locations across the county, which achieved an average rating of 3.92. The study analysed over 1,600 branches nationwide to determine the rankings.",
+      "original_url": "https://www.fenlandcitizen.co.uk/news/fenland-branch-of-greggs-named-best-in-county-9496045/",
+      "source": "Fenland Citizen",
+      "image_url": "https://www.fenlandcitizen.co.uk/_media/img/E8QCT6XW7HXWG8DF7TX5.jpg",
+      "published": "2026-12-17T12:09:51+00:00",
+      "generated_at": "2026-12-17T13:49:58.927469+00:00",
+      "rss_date": "Thu, 17 Dec 2026 13:49:58 +0000"
+    },
+    {
+      "id": "fenland-news-82e7991ed9a7d9e486b6a2fe",
+      "headline": "King’s Lynn teacher raises over £1,000 for hospital unit",
+      "brief": "A King’s Lynn teacher has raised more than £1,100 for the Queen Elizabeth Hospital’s Early Pregnancy Unit. Sarah Mason organised a Christmas wreath-making workshop at Boatmere Barn in Gedney Drove End to thank staff for their support following her own experiences of pregnancy loss earlier this year. \n\nNineteen people attended the festive event, which raised a total of £1,121. The hospital says the funds will help provide keepsakes and services for families during difficult times. The bereavement midwife at the Queen Elizabeth Hospital thanked Mrs Mason for her generosity and for speaking openly about her experience. Anyone interested in fundraising for the hospital charity can find more information on the Queen Elizabeth Hospital King’s Lynn website.",
+      "original_url": "https://www.lynnnews.co.uk/news/festive-fundraising-thank-you-after-couple-s-pregnancy-heart-9496063/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/8X3RGTC51JX1JTB2RYM7.jpg",
+      "published": "2026-12-17T13:29:26+00:00",
+      "generated_at": "2026-12-17T13:49:57.561747+00:00",
+      "rss_date": "Thu, 17 Dec 2026 13:49:57 +0000"
+    },
     {
       "id": "fenland-news-7b524acf77e98a5d268ba76f",
       "headline": "Wisbech Library reopens following £200,000 refurbishment",
