@@ -181,6 +181,7 @@
   </div>
 
 
+  <script src="assets/news-freshness.js?v=1"></script>
   <script>
 
     fetch('news-data.json', { cache: 'no-store' })
@@ -190,7 +191,7 @@
       .then(data => {
 
         const box = document.getElementById('news');
-        const stories = data.stories || [];
+        const stories = window.farCurrentNews(data.stories);
 
         if (!stories.length) {
 

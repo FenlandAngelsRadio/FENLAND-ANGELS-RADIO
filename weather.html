@@ -113,7 +113,7 @@
           </h2>
 
           <p id="updated">
-            Forecast updates automatically each morning.
+              Forecast refreshes hourly for the remaining hours today.
           </p>
 
         </div>
@@ -235,6 +235,14 @@
       .then(response => response.json())
 
       .then(data => {
+
+        const today = new Intl.DateTimeFormat('en-CA', {
+          timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit'
+        }).format(new Date());
+        const age = Date.now() - Date.parse(data.updated);
+        if (data.date !== today || !Number.isFinite(age) || age < -360000 || age > 21600000) {
+          throw new Error('Forecast is out of date');
+        }
 
         document.getElementById('updated').textContent =
           'Updated ' + (data.updated_display || data.updated || '');

@@ -668,6 +668,24 @@ def rss_escape(value):
     )
 
 
+def select_current_news(stories, now=None):
+    now = now or datetime.now(timezone.utc)
+    candidates = []
+    for story in stories:
+        try:
+            published = datetime.fromisoformat(str(story.get("published", "")).replace("Z", "+00:00"))
+            if published.tzinfo is None:
+                continue
+            age = (now - published).total_seconds() / 3600
+            if 0 <= age <= 48:
+                candidates.append((published, age, story))
+        except (ValueError, TypeError):
+            continue
+    candidates.sort(key=lambda item: item[0], reverse=True)
+    recent = [item[2] for item in candidates if item[1] <= 24]
+    return recent or [item[2] for item in candidates]
+
+
 def build_rss(stories):
     now = datetime.now(timezone.utc)
 
@@ -691,7 +709,7 @@ def build_rss(stories):
         ),
     ]
 
-    for story in stories[:30]:
+    for story in select_current_news(stories, now)[:30]:
         facebook_text = (
             "📰 FENLAND ANGELS RADIO | LOCAL NEWS\n\n"
             f"{story['headline']}\n\n"
