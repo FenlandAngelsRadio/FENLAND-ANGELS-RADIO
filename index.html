@@ -266,11 +266,18 @@
 
 /* Temporarily hidden until content is ready; keep markup for reactivation. */
 .homepage-ad:not(.airgen-sponsor),
-.content-ads,
+.content-ads .side-ad:not(.airgen-sponsor),
 .home-panel:has(.voucher-grid),
 .community-column:has(a[href="podcasts.html"]) { display: none !important; }
 .airgen-sponsor p { margin: 8px 0 0; color: #c8cbd0; line-height: 1.5; }
-.content-shell { grid-template-columns: minmax(0, 1fr); }
+.content-shell { grid-template-columns: minmax(0, 1fr) 300px; gap: 32px; }
+.content-ads { display: flex; }
+.airgen-product { display:block; width:100%; height:auto; border-radius:12px; margin:20px 0; }
+.airgen-sponsor { border-style:solid; padding:24px; }
+.airgen-sponsor strong { display:block; }
+.event-image-credit { display:block; font-size:11px; color:#aaa; margin-top:10px; }
+.home-panel:has(.community-grid) { display:none; }
+@media(max-width:1180px) { .content-shell { grid-template-columns:minmax(0,1fr); } .content-ads { position:static; } .airgen-sponsor { max-width:420px; margin:auto; } }
 .community-grid { grid-template-columns: minmax(0, 1fr); }
 </style>
 
@@ -324,14 +331,7 @@
            PREMIUM ADVERTISING
            ============================================ -->
 
-      <section class="homepage-ad airgen-sponsor" aria-label="Airgen Go sponsor">
-        <small>SUPPORTING FAR OUTSIDE BROADCASTS</small>
-        <div>
-          <strong>Airgen Go</strong>
-          <p>Temporary WiFi hire for homes, businesses and events.</p>
-        </div>
-        <a href="https://airgengo.co.uk/" target="_blank" rel="noopener sponsored">Discover Airgen Go →</a>
-      </section>
+
 
 
 
@@ -477,6 +477,12 @@
       </section>
 
 
+
+      <section class="home-panel" aria-label="What's on across the Fens">
+        <div class="panel-heading"><h2>What’s On Across the Fens</h2><a href="events.html">All events →</a></div>
+        <div class="news-preview-grid" id="homepageEvents"><p>Loading upcoming events…</p></div>
+        <p><a class="news-source" href="submit-event.html">Tell us about your event →</a></p>
+      </section>
 
       <!-- ============================================
            EVENTS + PODCASTS
@@ -683,6 +689,15 @@
       </div>
 
       <aside class="content-ads">
+      <section class="side-ad airgen-sponsor" aria-label="Airgen Go sponsor">
+        <small>SUPPORTING FAR OUTSIDE BROADCASTS</small>
+        <img class="airgen-product" src="assets/airgen-go-router.jpg" alt="Airgen Go 5G WiFi router" width="300" height="301">
+        <div>
+          <strong>Airgen Go</strong>
+          <p>Temporary WiFi hire for homes, businesses and events.</p>
+        </div>
+        <a href="https://airgengo.co.uk/" target="_blank" rel="noopener sponsored">Discover Airgen Go →</a>
+      </section>
 
         <div class="side-ad tall">
           <small>PREMIUM WEBSITE ADVERTISING</small>
@@ -774,6 +789,8 @@
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="events-config.js"></script>
+<script src="event-media.js?v=2"></script>
+<script src="assets/home-events.js?v=1" defer></script>
 <script src="far-cms.js?v=1"></script>
 <script src="unified-player.js?v=2" defer></script>
   <script src="assets/news-freshness.js?v=1"></script>
@@ -924,6 +941,8 @@ const stories = window.farCurrentNews(data.stories).slice(0, 3);
 });
 </script>
   <script src="events-config.js"></script>
+<script src="event-media.js?v=2"></script>
+<script src="assets/home-events.js?v=1" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   
   <script src="far-analytics.js?v=13"></script>
