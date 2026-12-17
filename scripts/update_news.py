@@ -818,6 +818,10 @@ def main():
             item["_key"] = key
             new_items.append(item)
 
+    # Apply freshness at import time, not by deleting the published archive.
+    # Reject missing/future dates and never import reports older than 48 hours.
+    new_items = select_current_news(new_items)
+
     by_source = {}
 
     for item in new_items:

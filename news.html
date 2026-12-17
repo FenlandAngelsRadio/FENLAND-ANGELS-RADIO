@@ -191,7 +191,9 @@
       .then(data => {
 
         const box = document.getElementById('news');
-        const stories = window.farCurrentNews(data.stories);
+        // Retain older published articles in the website archive.
+        const stories = (Array.isArray(data.stories) ? [...data.stories] : [])
+          .sort((a, b) => Date.parse(b.published || 0) - Date.parse(a.published || 0));
 
         if (!stories.length) {
 
@@ -225,6 +227,8 @@
               <h2>
                 ${esc(story.headline)}
               </h2>
+
+              <p class="story-date">Source published: ${Number.isFinite(Date.parse(story.published)) ? new Date(story.published).toLocaleDateString('en-GB', {timeZone: 'Europe/London', day: 'numeric', month: 'long', year: 'numeric'}) : 'Date unavailable'}</p>
 
               <p>
                 ${esc(story.brief).replace(/\n/g, '<br>')}
