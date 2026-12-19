@@ -1,6 +1,72 @@
 {
-  "updated_at": "2026-12-19T05:46:33.919823+00:00",
+  "updated_at": "2026-12-19T12:48:51.280922+00:00",
   "stories": [
+    {
+      "id": "fenland-news-c0c8c83c1b0a750b22ca2d37",
+      "headline": "Cambridgeshire neighbours win £1 million Postcode Lottery prize",
+      "brief": "Residents in Cambridgeshire are celebrating a major windfall after winning a £1 million prize in the Postcode Lottery. The significant sum was shared between neighbours in the area. The win was reported by the Ely East Cambridgeshire News.",
+      "original_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOUhqZUcwYk1yN19aSXp4aVB1STBzeG5uYXh0ZFpSNGVUTjBKRTVyLUhPeEttV0NYMjRraWtkMWRPanFkRWhSREFaR253RUt4VWFNcDNYNEVNRjJJVUVTOWFtaC1zZ2toOTB4T29sY21PRC15dDVuSWc3MkNvb0ptZ1JfdTRRbjE2YlZCY2Fsb29mdGhkcG5JOFJzcHM?oc=5",
+      "source": "Ely East Cambridgeshire News",
+      "image_url": "",
+      "published": "2026-12-19T04:00:00+00:00",
+      "generated_at": "2026-12-19T12:48:42.963491+00:00",
+      "rss_date": "Sat, 19 Dec 2026 12:48:42 +0000"
+    },
+    {
+      "id": "fenland-news-1f0f0d3e65a7a03e50907177",
+      "headline": "Progress reported at King’s Lynn’s Queen Elizabeth Hospital",
+      "brief": "The Queen Elizabeth Hospital in King’s Lynn has reported improvements in patient care and performance rankings. Group deputy chief executive Jo Segasby confirmed the hospital has risen 13 places in the latest NHS Oversight Framework, citing reduced ambulance handover times and shorter waiting lists. The trust has also completed its Care Quality Commission action plan, though officials acknowledge further work is required regarding staff wellbeing and governance.\n\nMeanwhile, construction of a new multi-storey car park is underway, with the facility expected to open by late 2027. Visitors are advised to follow signposted pedestrian routes due to ongoing site disruption. As winter pressures increase, the hospital is urging residents to use pharmacies, GPs, or NHS 111 for non-urgent health concerns.",
+      "original_url": "https://www.lynnnews.co.uk/news/signs-of-progress-at-qeh-but-there-is-still-more-to-do-9496010/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/YPMJRDORBE0WK88DJ4QJ.jpg",
+      "published": "2026-12-19T06:00:00+00:00",
+      "generated_at": "2026-12-19T12:48:42.076755+00:00",
+      "rss_date": "Sat, 19 Dec 2026 12:48:42 +0000"
+    },
+    {
+      "id": "fenland-news-4396a4905b8c7b8552f377aa",
+      "headline": "New air ambulance base planned for Cambridgeshire",
+      "brief": "The Cambridgeshire air ambulance service has purchased a plot of land to accommodate a new base. The project is expected to cost eight point two million pounds. The site acquisition was reported by the Ely East Cambridgeshire News.",
+      "original_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWdob1hmNkM1YThyUVJ5bzR4bjhOcTZYN0RNRjd4b01LY2kwQlYyM2NmOXQxaE5EUDUxZ19iaGRtd001dGYwQWNlaVNHRDNzRnYzdVdjNHpCZFkwWU4zeF95R2Ixb2IxeXFDU25falZqQndMSVBMZXR2eGRxZzFxQndhcW9kb0tDUk9tb2pmcFNFa3hPdVlwSHE0U28?oc=5",
+      "source": "Ely East Cambridgeshire News",
+      "image_url": "",
+      "published": "2026-12-19T04:00:00+00:00",
+      "generated_at": "2026-12-19T12:48:39.957129+00:00",
+      "rss_date": "Sat, 19 Dec 2026 12:48:39 +0000"
+    },
+    {
+      "id": "fenland-news-2290ad58d9519f15ada4de23",
+      "headline": "King’s Lynn man sentenced following hospital incident",
+      "brief": "A 42-year-old King’s Lynn man has appeared in court after behaving aggressively towards staff at the Queen Elizabeth Hospital. Alan Mitchell admitted to using threatening language towards a nurse and a security guard at the A&E unit on November 12. Police later discovered cannabis in his possession and Mitchell also pleaded guilty to criminal damage after spitting inside a police vehicle. \n\nAt Lynn Magistrates’ Court on Thursday, the court heard that Mitchell had been drinking at the time of the incident. He has been ordered to pay compensation to the security guard and Norfolk Police, alongside a fine and court costs.",
+      "original_url": "https://www.lynnnews.co.uk/news/man-abused-hospital-nurse-and-security-guard-before-being-fo-9496268/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/SCMMT0W1X8OV8JIM64BP.jpg",
+      "published": "2026-12-19T06:00:00+00:00",
+      "generated_at": "2026-12-19T12:48:39.054754+00:00",
+      "rss_date": "Sat, 19 Dec 2026 12:48:39 +0000"
+    },
+    {
+      "id": "fenland-news-1f9f01afdfa31be30c0535e3",
+      "headline": "Planning applications submitted for Ely and surrounding areas",
+      "brief": "New planning proposals have been submitted for developments across Ely and the surrounding region. The applications include plans for the construction of new residential homes as well as improvements to existing hotel facilities. Residents are advised to check the local planning portal for further details regarding these specific projects.",
+      "original_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaDMzMmtGSDNOQTIzLTRrcWRqY3pnWUMzcmQ4T0RCUUFjWm9GVjF2UV9ILXFDRlZGVEFtVlA5Q3g3RFhfelUzRWlfMW4tQlIzWUdLQnZLaWp0cTJ5ZzNHb3QtUlo4NGVrNEtLVzBUeEt3RmhIaHZZT0lWWklQVE9Sd1JXTzc3TTktSDJyeVZXQms1V2wtZ1dSbWZQMEhob1Y1NlE?oc=5",
+      "source": "Ely East Cambridgeshire News",
+      "image_url": "",
+      "published": "2026-12-19T04:00:00+00:00",
+      "generated_at": "2026-12-19T12:48:37.031059+00:00",
+      "rss_date": "Sat, 19 Dec 2026 12:48:37 +0000"
+    },
+    {
+      "id": "fenland-news-4f538b28968cb99caf8196e2",
+      "headline": "King’s Lynn man admits to drug-driving offences",
+      "brief": "A 30-year-old roofer from King’s Lynn has pleaded guilty to two counts of drug-driving at Lynn Magistrates' Court. Nathan Gray, of Jarvis Road, was stopped in Sedgeford on June 7 after witnesses reported his Ford Galaxy swerving and nearly colliding with a cyclist. Police found he was over the legal limit for both cocaine and cannabis. \n\nIn court, the defence claimed Gray had not knowingly consumed the substances. Magistrates have ordered a pre-sentence report and imposed an interim driving ban. Gray is scheduled to return to court for sentencing on February 23.",
+      "original_url": "https://www.lynnnews.co.uk/news/drug-driver-caught-over-cocaine-and-cannabis-claims-he-unkno-9496274/",
+      "source": "Lynn News",
+      "image_url": "https://www.lynnnews.co.uk/_media/img/RV8VAWZI45YJBMQBED3H.jpg",
+      "published": "2026-12-19T06:00:00+00:00",
+      "generated_at": "2026-12-19T12:48:36.384914+00:00",
+      "rss_date": "Sat, 19 Dec 2026 12:48:36 +0000"
+    },
     {
       "id": "fenland-news-c65ffb26c7b7e8151e1d37ad",
       "headline": "Concerns raised over heating and safety at King’s Lynn property",
