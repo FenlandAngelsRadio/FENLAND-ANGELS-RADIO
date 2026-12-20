@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-19T21:43:45.923446+00:00",
+  "updated_at": "2026-12-20T05:42:38.102065+00:00",
   "stories": [
+    {
+      "id": "fenland-news-10e1381c66675ad4cc694358",
+      "headline": "Peterborough haulage firm seeks vehicle permit",
+      "brief": "A haulage company has submitted an application to base two goods vehicles at a site in Peterborough. The request, reported by Peterborough Fenland Edge News, seeks permission to operate the lorries from the local premises. No further details regarding the identity of the firm or the specific location of the site have been released at this stage.",
+      "original_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNl9aUVZ3V1JuRFVrZEh4VTNtSVNtcFN0aXpiU2tOc3lTbmhoYXJ3NHZnWUtTR01FRi1DUFVab3p1YnNTRzNLMGdiUmpJVjBHRldlTWNIZ1ZJOEpOWUItOE9nMDdQRTJvamh3Y2s2dnJRaVlaa1lXVS1EUWg3ajc1eHBWd25CVVA0cndiTk9yYUF2ZW16SXFWd3lvdTFzQTlxUXl5UF9zT0o?oc=5",
+      "source": "Peterborough Fenland Edge News",
+      "image_url": "",
+      "published": "2026-12-20T04:00:00+00:00",
+      "generated_at": "2026-12-20T05:42:25.164828+00:00",
+      "rss_date": "Sun, 20 Dec 2026 05:42:25 +0000"
+    },
+    {
+      "id": "fenland-news-1f23585f2d9207c3039e8cb7",
+      "headline": "TalkTalk customers receive update following BT takeover",
+      "brief": "Customers of the telecommunications provider TalkTalk have been issued an update regarding their current bills and contracts. The information follows the recent takeover of the company by BT. Those using TalkTalk services are advised to check their account details for any changes to their existing agreements or billing arrangements resulting from the acquisition.",
+      "original_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaFdia3U4YnB3UmxuYnBJY2FwYkV3cDJSQ0l2cGhfNGk3MHRpeXNmaC1JM2FINlgwYV8wdHVaT043RjVDd05EWV9wTkNIaGdSR1VMWGVxQ2xsWGlRVmRaTF8tVE9LTUlVVTRHenBXMkdTX2xQUTZfY3k4dDl2cmJzYi1YbndpcU5oZ0EtMkNUVG5Ud2I3OUFoYVBIbkNHSlU2?oc=5",
+      "source": "Ely East Cambridgeshire News",
+      "image_url": "",
+      "published": "2026-12-19T22:40:56+00:00",
+      "generated_at": "2026-12-20T05:42:23.519561+00:00",
+      "rss_date": "Sun, 20 Dec 2026 05:42:23 +0000"
+    },
     {
       "id": "fenland-news-293185b45ab04d7058d6e0cd",
       "headline": "Man suffers eye injury from champagne cork",
