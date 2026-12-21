@@ -42,6 +42,310 @@
           "text": "Reporting based on information supplied by Fenland District Council."
         }
       ]
+    },
+    {
+      "id": "far-bin-collections-test-txt",
+      "slug": "west-norfolk-christmas-bin-collections-2026",
+      "headline": "Check West Norfolk's revised Christmas bin dates",
+      "summary": "Christmas collection changes continue into January. Households should check their address-specific dates and have bins ready by 7am.",
+      "body": [
+        "Households in West Norfolk need to check the festive collection calendar before putting their bins out. The borough council says the usual weekly timetable will be disrupted over Christmas and New Year.",
+        "There will be no rounds on 25, 26 or 28 December, or on 1 January. Collections restart on 29 December, with Saturday rounds included in the revised arrangements. Normal collection days resume in the week starting 18 January 2027.",
+        "The changes cover black, green and brown bins. Residents should use the council's online bin-date checker for their own address and put bins out by 7am on the revised day."
+      ],
+      "radio_brief": "West Norfolk households should check their Christmas bin calendar. There are no collections on Christmas Day, Boxing Day, the twenty-eighth of December or New Year's Day. Rounds restart on the twenty-ninth, with some Saturday collections. Usual days return in the week starting the eighteenth of January. Check your address on the borough council's website and have bins ready by seven.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-12-17",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "sources": [
+        {
+          "name": "www.west-norfolk.gov.uk",
+          "url": "https://www.west-norfolk.gov.uk/news/article/2138/check_your_bin_collection_dates_this_christmas_and_new_year",
+          "basis": "public_document",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T22:48:15.172189+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR article and separate radio script checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance and duplication reviewed."
+      }
+    },
+    {
+      "id": "far-west-norfolk-winter-returns-to-help-residents-stay-informed-and-prepared",
+      "slug": "west-norfolk-winter-returns-to-help-residents-stay-informed-and-prepared",
+      "headline": "West Norfolk winter information campaign returns",
+      "summary": "Residents can find seasonal service updates and routes to support through the borough council's West Norfolk Winter campaign.",
+      "body": [
+        "A borough council campaign is bringing seasonal information together for people living in West Norfolk. West Norfolk Winter runs through December, January and February, covering changes to services as well as sources of help.",
+        "The council says residents can find Christmas opening arrangements, emergency contact information and revised bin dates alongside guidance on recycling and winter preparedness.",
+        "The information also signposts housing, benefits and wellbeing support. Updates draw on partner organisations including the NHS and emergency services. Residents can find the campaign on the Borough Council of King's Lynn & West Norfolk website."
+      ],
+      "radio_brief": "West Norfolk Winter is bringing seasonal service information and support contacts together on the borough council's website. Running through February, the campaign covers Christmas opening hours, revised bin collections and routes to housing, financial and wellbeing support. Residents can also find information from partner organisations about preparing for winter weather. Look for West Norfolk Winter on the council's website.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-12-14",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "sources": [
+        {
+          "name": "Borough Council of King's Lynn & West Norfolk",
+          "url": "https://www.west-norfolk.gov.uk/news/article/2137/west_norfolk_winter_returns_to_help_residents_stay_informed_and_prepared",
+          "basis": "public_document",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T22:48:14.172189+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR article and separate radio script checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance and duplication reviewed."
+      }
+    },
+    {
+      "id": "far-cabinet-approves-24-6m-plan-to-rebuild-the-manor-leisure-centre",
+      "slug": "cabinet-approves-24-6m-plan-to-rebuild-the-manor-leisure-centre",
+      "headline": "Council backs £24.6m rebuild of Whittlesey leisure centre",
+      "summary": "Fenland's Cabinet has approved a redevelopment of the Manor Leisure Centre, with enabling works expected to begin in February 2027.",
+      "body": [
+        "Whittlesey's Manor Leisure Centre is set for a major rebuild after Fenland District Council's Cabinet approved a £24.6 million redevelopment on 14 December.",
+        "The selected scheme combines an expanded swimming and fitness building with improved access, a café and a community kitchen. Plans also include padel courts, a skate park and improvements to the rifle range. A £2.5 million Sport England grant would reduce the council's share to £22.1 million.",
+        "Under the council's proposed programme, enabling works start in February 2027 and the new facility is completed in October 2028. Demolition of the existing sports hall and provision of 64 extra parking spaces would follow, with parking works due to finish by March 2029."
+      ],
+      "radio_brief": "Fenland councillors have backed a £24.6 million redevelopment of Whittlesey's Manor Leisure Centre. Plans include swimming and fitness facilities, improved access and new community spaces. Enabling work is expected in February, with the new facility scheduled for completion in October 2028. Demolition of the old sports hall and additional parking would follow. A Sport England grant is included in the funding plan.",
+      "author": "Fenland Angels Radio",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "sources": [
+        {
+          "name": "fenland.gov.uk",
+          "url": "https://fenland.gov.uk/article/19043/Cabinet-approves-24-6m-plan-to-rebuild-the-Manor-Leisure-Centre",
+          "basis": "public_document",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T22:48:13.172189+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR article and separate radio script checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance and duplication reviewed."
+      }
+    },
+    {
+      "id": "far-plans-progress-for-2-million-interim-coastal-defence-works-in-hunstanton",
+      "slug": "plans-progress-for-2-million-interim-coastal-defence-works-in-hunstanton",
+      "headline": "Hunstanton seawall protection plans await permissions",
+      "summary": "A proposed £2 million interim scheme would reinforce part of the North Promenade seawall, with summer 2027 works dependent on approvals.",
+      "body": [
+        "Plans for temporary protection along Hunstanton's North Promenade are moving towards the permissions stage. The borough council proposes using around 10,000 tonnes of granite to support a 200-metre section of seawall.",
+        "The £2 million scheme follows structural concerns identified by an engineering assessment. Work is provisionally planned for June to August 2027, lasting about 10 to 12 weeks, but planning permission and a marine licence are still required.",
+        "Proposed construction arrangements would make the car park's 28 public spaces and the sailing club slipway temporarily unavailable. Access to the sailing club would be maintained. Longer-term coastal defence works are anticipated from 2029 onwards."
+      ],
+      "radio_brief": "A proposed £2 million scheme would reinforce part of Hunstanton's North Promenade seawall with granite rock armour. The borough council is working towards planning and marine permissions. Subject to approval, construction could take place between June and August 2027. The proposals include temporary restrictions affecting parking and the sailing club slipway, while maintaining access to the club itself.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-12-11",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "sources": [
+        {
+          "name": "www.west-norfolk.gov.uk",
+          "url": "https://www.west-norfolk.gov.uk/news/article/2136/plans_progress_for_2_million_interim_coastal_defence_works_in_hunstanton",
+          "basis": "public_document",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T22:48:12.172189+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR article and separate radio script checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance and duplication reviewed."
+      }
+    },
+    {
+      "id": "far-under-6-s-play-area-consultation-now-live",
+      "slug": "under-6-s-play-area-consultation-now-live",
+      "headline": "Families invited to shape Swaffham play-area plans",
+      "summary": "A consultation on an inclusive play area for under-sixes at Haspalls Road Recreation Ground remains open until 31 January.",
+      "body": [
+        "Families and other residents can help shape proposals for a play area aimed at children under six in Swaffham. The town council is seeking views on facilities at Haspalls Road Recreation Ground.",
+        "Suggestions could include equipment for toddlers, sensory play and features that improve access for children of different abilities. The consultation also asks about facilities for parents and carers.",
+        "Responses will inform the design and support an application for £100,000 in FCC funding; the funding has not been presented as secured. The online questionnaire takes about five minutes and closes on Sunday 31 January 2027. Details are available through Swaffham Town Council."
+      ],
+      "radio_brief": "Swaffham residents are being invited to help design a play area for children under six at Haspalls Road Recreation Ground. The town council wants views on equipment, accessibility and facilities for carers. Feedback will support the design and a funding application. The online consultation closes on Sunday the thirty-first of January. Details are on Swaffham Town Council's website.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-12-18",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "sources": [
+        {
+          "name": "www.swaffhamtowncouncil.gov.uk",
+          "url": "https://www.swaffhamtowncouncil.gov.uk/2026/12/under-6s-play-area-consultation-now-live/",
+          "basis": "public_document",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T22:48:11.172189+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR article and separate radio script checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance and duplication reviewed."
+      }
+    },
+    {
+      "id": "far-christmas-carol-service-brings-festive-cheer-to-mintlyn-crematorium",
+      "slug": "christmas-carol-service-brings-festive-cheer-to-mintlyn-crematorium",
+      "headline": "Mintlyn remembrance tree remains open after carol service",
+      "summary": "People can leave messages in memory of loved ones at Mintlyn Crematorium's Tree of Memories until the New Year.",
+      "body": [
+        "People who missed Mintlyn Crematorium's Christmas carol service can still leave a tribute at its Tree of Memories. The tree will remain in place until the New Year, according to the borough council.",
+        "The service on 16 December brought visitors together for carols and remembrance. Donations connected with messages on the tree raised more than £200 during the evening for local charitable causes, including hospice support and the Mayor's Charities.",
+        "Visitors can add a personal message and make a voluntary donation. The council thanked those who attended and helped organise the annual service."
+      ],
+      "radio_brief": "Mintlyn Crematorium's Tree of Memories will remain available until the New Year. People can leave a message in memory of a loved one and make a voluntary donation. The borough council says more than £200 was raised during the carol service on the sixteenth of December, supporting local charitable causes. The tree offers another opportunity for those who could not attend.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-12-18",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "sources": [
+        {
+          "name": "www.west-norfolk.gov.uk",
+          "url": "https://www.west-norfolk.gov.uk/news/article/2139/christmas_carol_service_brings_festive_cheer_to_mintlyn_crematorium",
+          "basis": "public_document",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T22:48:10.172189+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR article and separate radio script checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance and duplication reviewed."
+      }
+    },
+    {
+      "id": "far-christmas-magic-brings-joy-to-young-cancer-patients-at-the-qeh",
+      "slug": "christmas-magic-brings-joy-to-young-cancer-patients-at-the-qeh",
+      "headline": "Charity supports Christmas experiences for QEH families",
+      "summary": "Young patients and their families have enjoyed a hospital Christmas party, a pantomime visit and a Sandringham light trail.",
+      "body": [
+        "Young patients receiving cancer treatment at King's Lynn's Queen Elizabeth Hospital have taken part in Christmas activities supported by the hospital charity and local partners.",
+        "The hospital says its Play Team organised a party with entertainment and a visit from Father Christmas. Some families also attended Sleeping Beauty at the Corn Exchange.",
+        "Luminate offered 20 young long-term patients and their families a free visit to its Sandringham light trail. The hospital's charity team said the activities gave families an opportunity to spend time together away from appointments and treatment. People interested in supporting similar work can contact QEHKL Charity."
+      ],
+      "radio_brief": "Young patients and their families at King's Lynn's Queen Elizabeth Hospital have enjoyed Christmas experiences supported by its charity and local partners. Activities included a party, a pantomime visit and a Sandringham light trail. The hospital says the outings offered families time together away from treatment and appointments. QEHKL Charity supports this work and welcomes interest from people who would like to help.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-12-21",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "sources": [
+        {
+          "name": "qehklmediahub.com",
+          "url": "https://qehklmediahub.com/2026/12/21/christmas-magic-brings-joy-to-young-cancer-patients-at-the-qeh/",
+          "basis": "public_document",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T22:48:09.172189+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR article and separate radio script checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance and duplication reviewed."
+      }
+    },
+    {
+      "id": "far-festival-of-christmas-tree-thanks-to-participants",
+      "slug": "festival-of-christmas-tree-thanks-to-participants",
+      "headline": "Downham thanks community for first Christmas tree festival",
+      "summary": "The town council has thanked groups and businesses that contributed to its inaugural Festival of Christmas Trees.",
+      "body": [
+        "Community groups and businesses have been thanked for contributing to Downham Market's first Festival of Christmas Trees at the Town Hall.",
+        "In a message published on 21 December, the town council recognised contributions from organisations including local Scouts, Air Cadets, care homes and charitable groups. Downham Dementia Café and the Royal British Legion's local Poppy Appeal were among those named.",
+        "The council said the displays reflected the creativity of participating organisations and brought people together during the festive season. It hopes groups will return for a further festival in 2027. No dates for that event were given in the announcement."
+      ],
+      "radio_brief": "Downham Market Town Council has thanked community groups and businesses that contributed to its first Festival of Christmas Trees at the Town Hall. Scouts, Air Cadets, care homes and charitable organisations were among those involved. The council hopes participants will return in 2027, although dates for a future festival have not been announced.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-12-21",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "sources": [
+        {
+          "name": "www.downhammarkettowncouncil.org.uk",
+          "url": "https://www.downhammarkettowncouncil.org.uk/news/festival-of-christmas-tree-thanks-to-participants",
+          "basis": "public_document",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T22:48:08.172189+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR article and separate radio script checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance and duplication reviewed."
+      }
+    },
+    {
+      "id": "far-wisbech-christmas-fayre-2026",
+      "slug": "fenland-2027-event-catering-applications",
+      "headline": "Caterers invited to apply for Fenland's 2027 events",
+      "summary": "Food businesses have until 31 January to register interest in catering at Fenland Four Seasons events and March Christmas Market.",
+      "body": [
+        "Food businesses interested in next year's Fenland events are being invited to register for catering pitches. Fenland District Council says expressions of interest must arrive by 11.59pm on Sunday 31 January 2027.",
+        "The opportunity covers the Fenland Four Seasons programme as well as March Christmas Market. Catering pitches will then be allocated for the year. Applications for other types of stall are expected to open from late January.",
+        "The invitation was included in the council's report on Wisbech Christmas Fayre, which took place on 13 December. Businesses can find application information through the council's Fenland Four Seasons events pages."
+      ],
+      "radio_brief": "Caterers interested in Fenland's 2027 events have until the end of January to register their interest. The opportunity covers Fenland Four Seasons events and March Christmas Market. The deadline is just before midnight on Sunday the thirty-first of January. Applications for other stall types are expected from late January. Businesses can find details on Fenland District Council's events pages.",
+      "author": "Fenland Angels Radio",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "sources": [
+        {
+          "name": "fenland.gov.uk",
+          "url": "https://fenland.gov.uk/article/19039/Wisbech-Christmas-Fayre-2026",
+          "basis": "public_document",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T22:48:07.172189+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR article and separate radio script checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance and duplication reviewed."
+      }
     }
   ]
 }
