@@ -735,6 +735,46 @@
         "approved": true,
         "record": "Original FAR wording checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance, attribution and duplication reviewed. Older features excluded from current radio and RSS."
       }
+    },
+    {
+      "id": "far-king-charles-annual-christmas-speech-will-include-a-royal-first",
+      "slug": "kings-christmas-message-highgrove-2026",
+      "headline": "King's Christmas message recorded at Highgrove",
+      "summary": "Highgrove in Gloucestershire is the setting for the King's recorded 2026 Christmas Day message.",
+      "body": [
+        "The King's Christmas Day message has been recorded at Highgrove, his home in Gloucestershire. ITV News reports that it is the first time Charles has used the house for his annual Christmas broadcast.",
+        "The main filming took place inside the entrance hall, with parts of the programme also showing the gardens. Sky News has corroborated the choice of venue.",
+        "ITN produced this year's message. The recording is due to be broadcast on Christmas Day, 25 December."
+      ],
+      "radio_brief": "The King's Christmas Day message has been recorded at Highgrove in Gloucestershire. ITV News reports that it is the first time Charles has used the house for his annual Christmas broadcast. The programme was produced by ITN and includes filming inside the entrance hall and in the gardens. It is due to be shown on Christmas Day.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-12-19",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "sources": [
+        {
+          "name": "FAR desk research — ITV News broadcast report",
+          "url": "https://www.itv.com/news/2026-12-19/kings-christmas-message-recorded-at-highgrove-home-for-first-time",
+          "basis": "far_reporting",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        },
+        {
+          "name": "FAR desk research — Sky News corroboration",
+          "url": "https://news.sky.com/story/king-to-deliver-christmas-speech-from-private-highgrove-home-for-first-time-13625973",
+          "basis": "far_reporting",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T23:09:12.148653+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR wording checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance, attribution and duplication reviewed. Older features excluded from current radio and RSS."
+      }
     }
   ]
 }

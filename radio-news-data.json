@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-21T22:57:19.098Z",
+  "updated_at": "2026-12-21T23:09:18.311Z",
   "editorial_mode": "reviewed_far_reporting",
   "stories": [
+    {
+      "id": "far-king-charles-annual-christmas-speech-will-include-a-royal-first",
+      "headline": "King's Christmas message recorded at Highgrove",
+      "brief": "The King's Christmas Day message has been recorded at Highgrove in Gloucestershire. ITV News reports that it is the first time Charles has used the house for his annual Christmas broadcast. The programme was produced by ITN and includes filming inside the entrance hall and in the gardens. It is due to be shown on Christmas Day.",
+      "source": "Fenland Angels Radio",
+      "published": "2026-12-21T23:09:12.148653+00:00",
+      "original_url": "https://fenlandangelsradio.co.uk/news/kings-christmas-message-highgrove-2026.html"
+    },
     {
       "id": "far-wisbech-foodbank-celebrates-national-lottery-funding",
       "headline": "Lottery funding secures five years for Wisbech advice project",
