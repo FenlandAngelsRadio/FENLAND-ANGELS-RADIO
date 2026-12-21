@@ -346,6 +346,395 @@
         "approved": true,
         "record": "Original FAR article and separate radio script checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance and duplication reviewed."
       }
+    },
+    {
+      "id": "far-wisbech-foodbank-celebrates-national-lottery-funding",
+      "slug": "wisbech-foodbank-plus-national-lottery-funding",
+      "headline": "Lottery funding secures five years for Wisbech advice project",
+      "summary": "Wisbech Foodbank Plus has received £241,368 to continue its partnership with Citizens Advice Rural Cambridgeshire from 2027.",
+      "body": [
+        "A £241,368 National Lottery Community Fund award will support Wisbech Foodbank Plus for five years from 2027, according to a release supplied by the foodbank.",
+        "The project brings Citizens Advice Rural Cambridgeshire advisers together with the foodbank to help people address problems involving money, benefits, housing and employment. Its aim is to reduce the need for emergency food by tackling difficulties behind a household's crisis.",
+        "The partners aim to help 1,250 people through specialist advice over the funding period. Foodbank volunteers and trained Volunteer Buddies will also support the work. The award continues a partnership that began in October 2022."
+      ],
+      "radio_brief": "Wisbech Foodbank Plus has secured £241,368 from the National Lottery Community Fund. The award will support five years of work from 2027 with Citizens Advice Rural Cambridgeshire. The project combines emergency food support with advice on problems such as debt, benefits and housing. The partners aim to help 1,250 people through specialist advice over the funding period.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-12-11",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "sources": [
+        {
+          "name": "Wisbech Foodbank — supplied press release",
+          "url": "https://wisbech.foodbank.org.uk/",
+          "basis": "supplied_press_release",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T22:57:12.174085+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR wording checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance, attribution and duplication reviewed. Older features excluded from current radio and RSS."
+      }
+    },
+    {
+      "id": "far-our-response-to-cqc-well-led-inspection-report",
+      "slug": "our-response-to-cqc-well-led-inspection-report",
+      "headline": "QEH accepts findings of leadership inspection",
+      "summary": "The King's Lynn hospital trust says improvements are underway after the CQC rated its leadership as requiring improvement.",
+      "body": [
+        "The Queen Elizabeth Hospital King's Lynn NHS Foundation Trust has accepted the findings of a Care Quality Commission leadership inspection. The regulator's report, published on 18 December, rated the Trust's leadership as requiring improvement.",
+        "The CQC identified concerns about governance, organisational culture and the handling of safety risks. A warning notice followed the leadership inspection. This assessment concerns leadership at trust level.",
+        "In its response, the Trust said it had recognised many of the problems and started improvement work before the September inspection. It said changes to governance and support for staff to raise concerns were underway. Inspectors also recognised compassionate staff and examples of positive practice."
+      ],
+      "radio_brief": "The Queen Elizabeth Hospital trust in King's Lynn says it accepts findings from a Care Quality Commission leadership inspection. The CQC rated leadership as requiring improvement and raised concerns about culture, governance and risk management. The Trust says work to address the issues began before the September inspection. It has pledged further improvements, while the report also recognised compassionate staff and positive practice.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-12-18",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "sources": [
+        {
+          "name": "Care Quality Commission",
+          "url": "https://www.cqc.org.uk/press-release/cqc-finds-significant-improvement-needed-norfolk-nhs-trust-following-leadership",
+          "basis": "public_document",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        },
+        {
+          "name": "QEH Communications Team",
+          "url": "https://qehklmediahub.com/2026/12/18/our-response-to-cqc-well-led-inspection-report/",
+          "basis": "public_document",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T22:57:11.174085+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR wording checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance, attribution and duplication reviewed. Older features excluded from current radio and RSS."
+      }
+    },
+    {
+      "id": "far-environment-agency",
+      "slug": "east-anglia-drought-update-december-2026",
+      "headline": "December report shows continuing pressure on East Anglia's water supplies",
+      "summary": "East Anglia remained in drought in the Environment Agency's latest weekly report, despite improving reservoir storage nationally.",
+      "body": [
+        "East Anglia was still classified as being in drought in the Environment Agency's report covering 11 to 17 December. The update, issued on 18 December, describes continuing pressure on water resources in eastern England.",
+        "Across England, reported reservoir storage rose to 68.9 per cent of capacity, but remained below the seasonal average. The Agency also highlighted concerns about refilling farm reservoirs ahead of the 2027 irrigation season.",
+        "Its report listed temporary use bans for Cambridge Water customers and across Anglian Water's area except Hartlepool. Households should check their own supplier for the current restrictions and any exceptions rather than assuming recent rain has ended them."
+      ],
+      "radio_brief": "East Anglia remained in drought in the Environment Agency's report for the week ending the seventeenth of December. National reservoir levels had risen but were still below the seasonal average. The report also listed temporary water-use restrictions affecting Anglian Water and Cambridge Water customers. Check your own supplier's latest guidance for the rules that apply to your address.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-12-18",
+      "attributions": [
+        {
+          "text": "Contains Environment Agency information licensed under the Open Government Licence v3.0.",
+          "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "sources": [
+        {
+          "name": "www.gov.uk",
+          "url": "https://www.gov.uk/government/publications/dry-weather-and-drought-in-england-2026-summary-reports/dry-weather-and-drought-in-england-11-to-17-december-2026",
+          "basis": "public_document",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T22:57:10.174085+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR wording checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance, attribution and duplication reviewed. Older features excluded from current radio and RSS."
+      }
+    },
+    {
+      "id": "far-burglar-fell-through-ceiling-during-break-in",
+      "slug": "burglar-fell-through-ceiling-during-break-in",
+      "headline": "Man jailed after March shop burglary",
+      "summary": "Cambridgeshire Police say a 47-year-old man received a 17-month prison sentence after admitting burglary and property damage.",
+      "body": [
+        "A man has been jailed following a break-in at shops in Station Road, March. Cambridgeshire Police report that Robert Fitzjohn, 47, was sentenced at Cambridge Crown Court on 17 December.",
+        "The force says he entered a business during the early hours of 15 October and reached a ceiling space shared with the neighbouring shop. Ceiling tiles gave way before cash and tobacco products were taken.",
+        "Officers later found Fitzjohn nearby and recovered cash and tobacco. According to the police release, he admitted burglary and damaging property and received a prison term of 17 months."
+      ],
+      "radio_brief": "A man has received a 17-month prison sentence after a shop burglary in March. Cambridgeshire Police say Robert Fitzjohn, aged 47, admitted burglary and damaging property. The break-in happened in Station Road in October, and officers found him nearby. The force reports that he was sentenced at Cambridge Crown Court on the seventeenth of December.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-12-21",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "sources": [
+        {
+          "name": "www.cambs.police.uk",
+          "url": "https://www.cambs.police.uk/news/cambridgeshire/news/2026/december/burglar-fell-through-ceiling-during-break-in/",
+          "basis": "public_document",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T22:57:09.174085+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR wording checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance, attribution and duplication reviewed. Older features excluded from current radio and RSS."
+      }
+    },
+    {
+      "id": "far-convicted-stalker-jailed-after-continuing-to-torment-former-partner",
+      "slug": "convicted-stalker-jailed-after-continuing-to-torment-former-partner",
+      "headline": "Cambourne man jailed for stalking and breaching court order",
+      "summary": "Police report a sentence of two years and three months after Nathan Makwana admitted stalking and breaching a restraining order.",
+      "body": [
+        "A Lower Cambourne man has been jailed after continuing to stalk a former partner despite a restraining order. Cambridgeshire Police say Nathan Makwana, 36, received a sentence of two years and three months at Cambridge Crown Court on 17 December.",
+        "The force reports that he pleaded guilty to stalking involving serious alarm or distress and to breaching a restraining order. The offending followed an earlier conviction and suspended sentence in May.",
+        "His existing ten-year restraining order was also amended to prohibit him from entering Cambridge, according to the police account. The victim is not identified in this report."
+      ],
+      "radio_brief": "A Lower Cambourne man has been jailed for stalking a former partner and breaching a restraining order. Cambridgeshire Police say Nathan Makwana admitted the offences and was sentenced to two years and three months at Cambridge Crown Court. His ten-year restraining order was also amended. The sentence followed a hearing on the seventeenth of December.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-12-21",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "sources": [
+        {
+          "name": "www.cambs.police.uk",
+          "url": "https://www.cambs.police.uk/news/cambridgeshire/news/2026/december/convicted-stalker-jailed-after-continuing-to-torment-former-partner/",
+          "basis": "public_document",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T22:57:08.174085+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR wording checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance, attribution and duplication reviewed. Older features excluded from current radio and RSS."
+      }
+    },
+    {
+      "id": "far-five-arrests-for-drug-driving-during-action-day",
+      "slug": "five-arrests-for-drug-driving-during-action-day",
+      "headline": "Five arrested on suspicion of drug driving during Norfolk checks",
+      "summary": "A multi-agency operation in Norwich checked 76 vehicles and led to five arrests, Norfolk Police say.",
+      "body": [
+        "Five people were arrested on suspicion of drug driving during a roads-policing operation in Norwich on 18 December, according to Norfolk Police.",
+        "Officers escorted 76 vehicles to Carrow Works for checks. The force says eight vehicles were seized over insurance or tax issues, and five prohibitions prevented defective vehicles from continuing their journeys.",
+        "Police also issued 80 traffic offence reports covering matters including seatbelts, mobile phones and driving documents. The operation formed part of wider enforcement during the Christmas period. The force's account records arrests on suspicion; it does not report convictions for the five people arrested."
+      ],
+      "radio_brief": "Norfolk Police say five people were arrested on suspicion of drug driving during vehicle checks in Norwich on the eighteenth of December. The operation examined 76 vehicles, with eight seized over insurance or tax issues. Officers also issued traffic offence reports and prevented five defective vehicles from continuing. The checks formed part of Christmas-period enforcement across the county.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-12-21",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "sources": [
+        {
+          "name": "www.norfolk.police.uk",
+          "url": "https://www.norfolk.police.uk/news/norfolk/news/news/2026/december/five-arrests-for-drug-driving-during-action-day/",
+          "basis": "public_document",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T22:57:07.174085+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR wording checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance, attribution and duplication reviewed. Older features excluded from current radio and RSS."
+      }
+    },
+    {
+      "id": "far-historic-building-in-wisbech-closed-due-to-asb",
+      "slug": "historic-building-in-wisbech-closed-due-to-asb",
+      "headline": "Partial closure order restricts access to South Brink Hall",
+      "summary": "Police say a three-month order at the Wisbech property is intended to address persistent anti-social behaviour.",
+      "body": [
+        "Access to South Brink Hall in Wisbech has been restricted under a partial closure order, Cambridgeshire Police have announced.",
+        "The force says Luton Magistrates' Court granted the order on 14 December following an application by neighbourhood officers. It runs until 14 March 2027 and follows concerns about drug-related anti-social behaviour linked to the address.",
+        "The order allows access for specified occupants and authorised professionals, including emergency and health services. Police said the action was intended to give the lawful tenant and neighbours respite. Anyone who suspects a breach can report it to Cambridgeshire Police online or call 101."
+      ],
+      "radio_brief": "A partial closure order is restricting access to South Brink Hall in Wisbech. Cambridgeshire Police say the three-month order follows concerns about drug-related anti-social behaviour and remains in place until the fourteenth of March. Specified occupants and authorised professionals retain access. Suspected breaches can be reported to the force online or by calling 101.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-12-18",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "sources": [
+        {
+          "name": "www.cambs.police.uk",
+          "url": "https://www.cambs.police.uk/news/cambridgeshire/news/2026/december/historic-building-in-wisbech-closed-due-to-asb/",
+          "basis": "public_document",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T22:57:06.174085+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR wording checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance, attribution and duplication reviewed. Older features excluded from current radio and RSS."
+      }
+    },
+    {
+      "id": "far-100-000-fine-after-water-illegally-pumped-from-cambridgeshire-groundwater-published-21-dec-2026-sout",
+      "slug": "cambridge-water-groundwater-abstraction-fine",
+      "headline": "Cambridge Water operator fined £100,000 over groundwater limits",
+      "summary": "The Environment Agency says South Staffordshire Water exceeded abstraction limits at two Cambridgeshire boreholes.",
+      "body": [
+        "South Staffordshire Water, operating as Cambridge Water, has been fined £100,000 for taking more groundwater than its licences permitted, the Environment Agency has announced.",
+        "The Agency's release of 18 December says the company admitted three charges concerning boreholes at Abington Park and Great Wilbraham during 2022 and 2023. The excess amounted to more than 665 million litres, about 48 per cent above the permitted volume.",
+        "The case was heard at Chelmsford Magistrates' Court. The Agency said the abstraction risked harm to chalk streams and protected sites during dry conditions. It also reported an order for prosecution costs and a surcharge."
+      ],
+      "radio_brief": "The company operating Cambridge Water has been fined £100,000 for exceeding groundwater abstraction limits. The Environment Agency says South Staffordshire Water admitted three charges involving two Cambridgeshire boreholes during 2022 and 2023. More than 665 million litres were taken above permitted levels. The Agency says the activity put chalk streams and protected sites at risk.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-12-18",
+      "attributions": [
+        {
+          "text": "Contains Environment Agency information licensed under the Open Government Licence v3.0.",
+          "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "sources": [
+        {
+          "name": "Environment Agency",
+          "url": "https://www.gov.uk/government/news/100000-fine-for-south-staffordshire-water",
+          "basis": "public_document",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T22:57:05.174085+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR wording checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance, attribution and duplication reviewed. Older features excluded from current radio and RSS."
+      }
+    },
+    {
+      "id": "far-festive-joy-at-march-christmas-market-2026",
+      "slug": "festive-joy-at-march-christmas-market-2026",
+      "headline": "Looking back at March Christmas Market 2026",
+      "summary": "Community round-up: March's town-centre market took place on 6 December, with more than 150 stalls and live entertainment.",
+      "body": [
+        "March's Christmas Market brought seasonal stalls and entertainment to the town centre on 6 December 2026. This community round-up looks back at the event earlier this month.",
+        "Fenland District Council reported that thousands of visitors attended and more than 150 stalls took part. Food and live entertainment were among the attractions.",
+        "The event was organised by March Events Committee and March Town Council, supported by Fenland District Council and other partners. It formed part of the area's Christmas community calendar. The market has already taken place; this is a retrospective report."
+      ],
+      "radio_brief": "Community archive only. March Christmas Market took place on the sixth of December 2026, with seasonal stalls and entertainment in the town centre. This retrospective report is excluded from the current radio news bulletin.",
+      "author": "Fenland Angels Radio",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": false,
+        "radio": false
+      },
+      "sources": [
+        {
+          "name": "www.fenland.gov.uk",
+          "url": "https://www.fenland.gov.uk/article/19034/Festive-joy-at-March-Christmas-Market-2026",
+          "basis": "public_document",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T22:57:04.174085+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR wording checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance, attribution and duplication reviewed. Older features excluded from current radio and RSS."
+      }
+    },
+    {
+      "id": "far-a-community-hub-that-is-ever-evolving-to-meet-the-needs-of-families-and-individuals-in-march",
+      "slug": "community-archive-march-make-and-mend-donation-october-2026",
+      "headline": "Community archive: October donation for March's Make and Mend Shed",
+      "summary": "An October announcement described £2,700 of support for woodworking equipment at FACT Community Transport's March hub.",
+      "body": [
+        "In an announcement issued on 26 October 2026, Persimmon Homes East Midlands said it had donated £2,700 to FACT Community Transport in March. This archive feature records that October announcement.",
+        "The funding was intended to buy a lathe for the Make and Mend Shed at the charity's Martin Avenue hub. The release described a workshop where people could learn practical skills, meet others and make items to support the hub's work.",
+        "FACT's activities also included transport, lunch clubs and food support. The donation came through the housebuilder's Community Champions scheme. The October release described the equipment as being on order."
+      ],
+      "radio_brief": "Community archive only. An October 2026 announcement described a £2,700 donation towards equipment at FACT's Make and Mend Shed in March. This older feature is excluded from current radio news bulletins.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-10-26",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": false,
+        "radio": false
+      },
+      "sources": [
+        {
+          "name": "Persimmon Homes East Midlands — supplied media release",
+          "url": "https://www.persimmonhomes.com/",
+          "basis": "supplied_press_release",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T22:57:03.174085+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR wording checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance, attribution and duplication reviewed. Older features excluded from current radio and RSS."
+      }
+    },
+    {
+      "id": "far-new-findings-highlight-what-matters-most-to-doddington-residents",
+      "slug": "community-archive-doddington-survey-findings-2025",
+      "headline": "Community archive: what Doddington's 2025 survey found",
+      "summary": "An earlier community consultation highlighted appreciation for village life alongside concerns about access, transport and youth provision.",
+      "body": [
+        "A community listening project in Doddington gathered residents' views during summer and autumn 2025. Support Cambridgeshire shared the findings with FAR in April 2026; this article revisits that earlier work.",
+        "The Love It, Hate It, Shape It project found appreciation for the village's rural setting, community spirit and neighbourliness. Responses also raised concerns about pavements, road safety, parking, public transport and opportunities for young people.",
+        "Suggestions included more accessible paths, safer crossings, better lighting and additional places to meet. The findings describe the consultation's first phase and the experiences reported by its participants, rather than a new survey conducted this month."
+      ],
+      "radio_brief": "Community archive only. Doddington residents shared views about village life in a consultation held during 2025. This feature revisits findings circulated in 2026 and is excluded from current radio bulletins.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-04-29",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": false,
+        "radio": false
+      },
+      "sources": [
+        {
+          "name": "Support Cambridgeshire — supplied press release and project findings",
+          "url": "https://supportcambridgeshire.org.uk/networks-news/love-it-hate-it-shape-it-doddington-what-weve-learned/",
+          "basis": "supplied_press_release",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-21T22:57:02.174085+00:00",
+      "review": {
+        "approved": true,
+        "record": "Original FAR wording checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance, attribution and duplication reviewed. Older features excluded from current radio and RSS."
+      }
     }
   ]
 }

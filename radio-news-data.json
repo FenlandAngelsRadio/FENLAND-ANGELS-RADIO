@@ -1,7 +1,71 @@
 {
-  "updated_at": "2026-12-21T22:48:17.649Z",
+  "updated_at": "2026-12-21T22:57:19.098Z",
   "editorial_mode": "reviewed_far_reporting",
   "stories": [
+    {
+      "id": "far-wisbech-foodbank-celebrates-national-lottery-funding",
+      "headline": "Lottery funding secures five years for Wisbech advice project",
+      "brief": "Wisbech Foodbank Plus has secured £241,368 from the National Lottery Community Fund. The award will support five years of work from 2027 with Citizens Advice Rural Cambridgeshire. The project combines emergency food support with advice on problems such as debt, benefits and housing. The partners aim to help 1,250 people through specialist advice over the funding period.",
+      "source": "Fenland Angels Radio",
+      "published": "2026-12-21T22:57:12.174085+00:00",
+      "original_url": "https://fenlandangelsradio.co.uk/news/wisbech-foodbank-plus-national-lottery-funding.html"
+    },
+    {
+      "id": "far-our-response-to-cqc-well-led-inspection-report",
+      "headline": "QEH accepts findings of leadership inspection",
+      "brief": "The Queen Elizabeth Hospital trust in King's Lynn says it accepts findings from a Care Quality Commission leadership inspection. The CQC rated leadership as requiring improvement and raised concerns about culture, governance and risk management. The Trust says work to address the issues began before the September inspection. It has pledged further improvements, while the report also recognised compassionate staff and positive practice.",
+      "source": "Fenland Angels Radio",
+      "published": "2026-12-21T22:57:11.174085+00:00",
+      "original_url": "https://fenlandangelsradio.co.uk/news/our-response-to-cqc-well-led-inspection-report.html"
+    },
+    {
+      "id": "far-environment-agency",
+      "headline": "December report shows continuing pressure on East Anglia's water supplies",
+      "brief": "East Anglia remained in drought in the Environment Agency's report for the week ending the seventeenth of December. National reservoir levels had risen but were still below the seasonal average. The report also listed temporary water-use restrictions affecting Anglian Water and Cambridge Water customers. Check your own supplier's latest guidance for the rules that apply to your address.",
+      "source": "Fenland Angels Radio",
+      "published": "2026-12-21T22:57:10.174085+00:00",
+      "original_url": "https://fenlandangelsradio.co.uk/news/east-anglia-drought-update-december-2026.html"
+    },
+    {
+      "id": "far-burglar-fell-through-ceiling-during-break-in",
+      "headline": "Man jailed after March shop burglary",
+      "brief": "A man has received a 17-month prison sentence after a shop burglary in March. Cambridgeshire Police say Robert Fitzjohn, aged 47, admitted burglary and damaging property. The break-in happened in Station Road in October, and officers found him nearby. The force reports that he was sentenced at Cambridge Crown Court on the seventeenth of December.",
+      "source": "Fenland Angels Radio",
+      "published": "2026-12-21T22:57:09.174085+00:00",
+      "original_url": "https://fenlandangelsradio.co.uk/news/burglar-fell-through-ceiling-during-break-in.html"
+    },
+    {
+      "id": "far-convicted-stalker-jailed-after-continuing-to-torment-former-partner",
+      "headline": "Cambourne man jailed for stalking and breaching court order",
+      "brief": "A Lower Cambourne man has been jailed for stalking a former partner and breaching a restraining order. Cambridgeshire Police say Nathan Makwana admitted the offences and was sentenced to two years and three months at Cambridge Crown Court. His ten-year restraining order was also amended. The sentence followed a hearing on the seventeenth of December.",
+      "source": "Fenland Angels Radio",
+      "published": "2026-12-21T22:57:08.174085+00:00",
+      "original_url": "https://fenlandangelsradio.co.uk/news/convicted-stalker-jailed-after-continuing-to-torment-former-partner.html"
+    },
+    {
+      "id": "far-five-arrests-for-drug-driving-during-action-day",
+      "headline": "Five arrested on suspicion of drug driving during Norfolk checks",
+      "brief": "Norfolk Police say five people were arrested on suspicion of drug driving during vehicle checks in Norwich on the eighteenth of December. The operation examined 76 vehicles, with eight seized over insurance or tax issues. Officers also issued traffic offence reports and prevented five defective vehicles from continuing. The checks formed part of Christmas-period enforcement across the county.",
+      "source": "Fenland Angels Radio",
+      "published": "2026-12-21T22:57:07.174085+00:00",
+      "original_url": "https://fenlandangelsradio.co.uk/news/five-arrests-for-drug-driving-during-action-day.html"
+    },
+    {
+      "id": "far-historic-building-in-wisbech-closed-due-to-asb",
+      "headline": "Partial closure order restricts access to South Brink Hall",
+      "brief": "A partial closure order is restricting access to South Brink Hall in Wisbech. Cambridgeshire Police say the three-month order follows concerns about drug-related anti-social behaviour and remains in place until the fourteenth of March. Specified occupants and authorised professionals retain access. Suspected breaches can be reported to the force online or by calling 101.",
+      "source": "Fenland Angels Radio",
+      "published": "2026-12-21T22:57:06.174085+00:00",
+      "original_url": "https://fenlandangelsradio.co.uk/news/historic-building-in-wisbech-closed-due-to-asb.html"
+    },
+    {
+      "id": "far-100-000-fine-after-water-illegally-pumped-from-cambridgeshire-groundwater-published-21-dec-2026-sout",
+      "headline": "Cambridge Water operator fined £100,000 over groundwater limits",
+      "brief": "The company operating Cambridge Water has been fined £100,000 for exceeding groundwater abstraction limits. The Environment Agency says South Staffordshire Water admitted three charges involving two Cambridgeshire boreholes during 2022 and 2023. More than 665 million litres were taken above permitted levels. The Agency says the activity put chalk streams and protected sites at risk.",
+      "source": "Fenland Angels Radio",
+      "published": "2026-12-21T22:57:05.174085+00:00",
+      "original_url": "https://fenlandangelsradio.co.uk/news/cambridge-water-groundwater-abstraction-fine.html"
+    },
     {
       "id": "far-bin-collections-test-txt",
       "headline": "Check West Norfolk's revised Christmas bin dates",
