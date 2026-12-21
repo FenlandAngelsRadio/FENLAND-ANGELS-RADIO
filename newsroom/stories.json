@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "stories": [
+    {
+      "id": "far-golden-age-christmas-wisbech-2026",
+      "slug": "golden-age-christmas-wisbech-2026",
+      "status": "published",
+      "headline": "Christmas fair brings festive cheer to Fenland’s older residents",
+      "summary": "Nearly 300 visitors attended Wisbech’s Christmas Golden Age Fair, with more than 50 organisations offering support and a community appeal distributing 330 gifts.",
+      "body": [
+        "Nearly 300 visitors attended a Christmas Golden Age Fair in Wisbech, bringing together community organisations, festive music and a gift appeal supporting older residents.",
+        "Held at Hudson Leisure Centre, the Fenland District Council event featured more than 50 organisations offering advice, support and opportunities for people aged 60 and over.",
+        "Pupils from Wisbech Grammar School performed Christmas carols as the Golden Age programme rounded off its 23rd year.",
+        "The council’s Golden Age Christmas Appeal collected 330 gifts. Some were distributed to visitors at the fair, while the remainder were passed to Fenland healthcare professionals to give to vulnerable older people.",
+        "Now in its third year, the appeal was delivered in partnership with How Are You Fenland? Community groups contributed handmade presents alongside donations from members of the public.",
+        "Wisbech Rotary Club donated £1,000, while REMO Charitable Trust provided Christmas gift bags. Tesco stores in March and Wisbech, together with libraries across Fenland, hosted donation boxes. Tesco in Wisbech also supplied refreshments for visitors.",
+        "Golden Age team leader Cllr Sam Clark thanked everyone who attended and those who contributed to the appeal."
+      ],
+      "radio_brief": "Nearly three hundred people attended the Christmas Golden Age Fair at Hudson Leisure Centre in Wisbech. Fenland District Council says more than fifty organisations offered advice and support for people aged sixty and over. The Christmas appeal distributed three hundred and thirty gifts, with some passed to healthcare professionals for vulnerable older residents. Wisbech Grammar School pupils performed carols, while Wisbech Rotary Club donated one thousand pounds towards the appeal.",
+      "author": "Fenland Angels Radio",
+      "published": "2026-12-21T12:20:57Z",
+      "source_published": "2026-12-21T12:09:39Z",
+      "review": {
+        "approved": true,
+        "record": "Council press-release story prepared and published at Nathaniel’s request on 21 December 2026; migrated with source attribution."
+      },
+      "sources": [
+        {
+          "name": "Fenland District Council",
+          "url": "https://www.fenland.gov.uk/article/19045/Christmas-event-brings-festive-cheer-to-Fenland-s-older-residents",
+          "basis": "supplied_press_release",
+          "evidence": "Council communications email 21 December 2026, Gmail message 1a298824524baee3; GOLDENAGEFAIR - NA211226.docx."
+        }
+      ],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "attributions": [
+        {
+          "text": "Reporting based on information supplied by Fenland District Council."
+        }
+      ]
+    }
+  ]
+}

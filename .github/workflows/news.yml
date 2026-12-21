@@ -1,14 +1,31 @@
-name: Update Fenland Angels Newsroom
-
-# Newspaper importer paused for newsroom rebuild, 21 December 2026.
+name: Publish reviewed FAR newsroom
 on:
   workflow_dispatch:
-
 permissions:
-  contents: read
-
+  contents: write
+concurrency:
+  group: reviewed-far-news
+  cancel-in-progress: false
 jobs:
-  paused:
+  publish:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Automatic news imports are paused. No content is fetched or published."
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate reviewed story records
+        run: node --test tests/newsroom.test.mjs
+      - name: Build approved news outputs
+        run: node scripts/build_news.mjs
+      - name: Commit reviewed newsroom outputs
+        run: |
+          git config user.name "FAR Reviewed Newsroom"
+          git config user.email "actions@users.noreply.github.com"
+          git add news-data.json radio-news-data.json news.xml news/ newsroom/generated-pages.json sitemap.xml
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish reviewed FAR newsroom"
+          git push origin main
+

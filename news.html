@@ -85,8 +85,8 @@
           <h2>The stories that matter across the Fens</h2>
 
           <p>
-            Automatically updated throughout the day by
-            Fenland Angels Radio.
+            FAR reporting from interviews, public information
+            and supplied community news.
           </p>
 
         </div>
@@ -102,7 +102,7 @@
         </div>
 
         <span class="updated-badge">
-          ● AUTOMATICALLY UPDATED
+          ● FAR LOCAL REPORTING
         </span>
 
       </section>
@@ -123,9 +123,7 @@
         <span>ℹ️</span>
 
         <p>
-          Fenland Angels Radio creates concise local-news briefs
-          from public news sources. Use the original-story link
-          for the source report and full context.
+          FAR reports are prepared from identified source material and reviewed before publication. Read each report for its sources and contact us if a correction is needed.
         </p>
 
       </section>
@@ -234,7 +232,7 @@
                 ${esc(story.headline)}
               </h2>
 
-              <p class="story-date">Source published: ${Number.isFinite(Date.parse(story.published)) ? new Date(story.published).toLocaleDateString('en-GB', {timeZone: 'Europe/London', day: 'numeric', month: 'long', year: 'numeric'}) : 'Date unavailable'}</p>
+              <p class="story-date">Published: ${Number.isFinite(Date.parse(story.published)) ? new Date(story.published).toLocaleDateString('en-GB', {timeZone: 'Europe/London', day: 'numeric', month: 'long', year: 'numeric'}) : 'Date unavailable'}</p>
 
               <p>
                 ${esc(story.brief).replace(/\n/g, '<br>')}
@@ -242,11 +240,11 @@
 
               <a
                 class="story-link"
-                href="${esc(story.original_url)}"
+                href="${esc(story.article_url || story.original_url)}"
                 target="_blank"
                 rel="noopener"
               >
-                Read full source report
+                Read FAR report
                 <span>→</span>
               </a>
 
@@ -293,3 +291,4 @@
 </body>
 
 </html>
+

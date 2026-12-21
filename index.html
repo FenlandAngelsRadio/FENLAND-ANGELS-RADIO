@@ -893,7 +893,7 @@ const stories = window.farCurrentNews(data.stories).slice(0, 3);
     return `
       <a
         class="news-preview"
-        href="news.html"
+        href="${farEscape(story.article_url || 'news.html')}"
       >
 <div class="news-image">
   ${
@@ -957,5 +957,6 @@ const stories = window.farCurrentNews(data.stories).slice(0, 3);
 <script src="far-content.js?v=1"></script><script>(async()=>{try{const m=await FARContent.all();FARContent.apply(m);const e=document.getElementById('cmsContactEmail'),p=document.getElementById('cmsContactPhone');if(e)e.href='mailto:'+m.contact_email;if(p)p.href='tel:'+String(m.contact_phone||'').replace(/[^+\d]/g,'')}catch(e){console.error('FAR CMS',e)}})();</script></body>
 
 </html>
+
 
 
