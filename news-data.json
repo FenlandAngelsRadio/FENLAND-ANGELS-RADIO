@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-21T23:09:18.311Z",
+  "updated_at": "2026-12-22T11:53:05.779Z",
   "editorial_mode": "reviewed_far_reporting",
   "stories": [
+    {
+      "id": "far-nominations-open-for-your-local-hero-awards-2027",
+      "headline": "Nominations invited for 2027 Your Local Hero Awards",
+      "brief": "Residents in West Norfolk are invited to nominate community members for the 2027 Your Local Hero Awards, with a deadline of 18 January.",
+      "article_url": "https://fenlandangelsradio.co.uk/news/nominations-open-for-your-local-hero-awards-2027.html",
+      "original_url": "https://fenlandangelsradio.co.uk/news/nominations-open-for-your-local-hero-awards-2027.html",
+      "source": "Fenland Angels Radio",
+      "published": "2026-12-22T11:53:00.295549+00:00",
+      "source_published": null,
+      "image_url": "https://fenlandangelsradio.co.uk/assets/news/nominations-open-for-your-local-hero-awards-2027/picture-d675e24fb973ba7c.png",
+      "image_alt": "Your Local Hero Awards 2027 official logo with organiser and headline sponsor branding.",
+      "image_credit": "Your Local Hero Awards / Iliffe Media",
+      "rss_date": "Tue, 22 Dec 2026 11:53:00 GMT"
+    },
     {
       "id": "far-king-charles-annual-christmas-speech-will-include-a-royal-first",
       "headline": "King's Christmas message recorded at Highgrove",

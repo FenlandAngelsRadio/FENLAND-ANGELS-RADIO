@@ -775,6 +775,46 @@
         "approved": true,
         "record": "Original FAR wording checked against retained primary evidence; user delegated publication on 21 December 2026. Dates, local relevance, attribution and duplication reviewed. Older features excluded from current radio and RSS."
       }
+    },
+    {
+      "id": "far-nominations-open-for-your-local-hero-awards-2027",
+      "slug": "nominations-open-for-your-local-hero-awards-2027",
+      "headline": "Nominations invited for 2027 Your Local Hero Awards",
+      "summary": "Residents in West Norfolk are invited to nominate community members for the 2027 Your Local Hero Awards, with a deadline of 18 January.",
+      "body": [
+        "Nominations are now being accepted for the Your Local Hero Awards 2027, an initiative highlighting the efforts of individuals and groups within West Norfolk. Organised by Your Local Paper and Lynn News, the awards programme features 11 distinct categories.",
+        "The Borough Council of King’s Lynn & West Norfolk is serving as the headline sponsor for the event. Categories are designed to honour a wide range of contributions, including volunteering, fundraising, caring, community work, and sporting success. The awards also seek to recognise individuals who have demonstrated resilience in the face of adversity or shown lifetime dedication to their community.",
+        "Fenland Angels Radio is acting as a media partner for the awards, assisting in the promotion of the nomination process. Those wishing to submit a nomination are asked to provide details regarding the nominee's specific contributions and the impact of their work on others. Submissions must be received by 5pm on Monday 18 January 2027. The awards ceremony is scheduled to be held at the King’s Lynn Corn Exchange on Tuesday 13 April 2027."
+      ],
+      "radio_brief": "Nominations are open for the Your Local Hero Awards 2027, organised by Your Local Paper and Lynn News, with headline sponsor the Borough Council of King’s Lynn and West Norfolk. Fenland Angels Radio is supporting the awards as a media partner. Know a volunteer, carer, fundraiser or community group who deserves recognition? Nominations close at five pm on Monday the eighteenth of January 2027. Find the official nomination link on the Fenland Angels Radio events page.",
+      "author": "Fenland Angels Radio",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "image": {
+        "alt": "Your Local Hero Awards 2027 official logo with organiser and headline sponsor branding.",
+        "credit": "Your Local Hero Awards / Iliffe Media",
+        "evidence": "Official promotional logo supplied by Sharron Marriott on 21 December 2026 for FAR’s awards media-partnership promotion.",
+        "basis": "written_permission",
+        "url": "https://fenlandangelsradio.co.uk/assets/news/nominations-open-for-your-local-hero-awards-2027/picture-d675e24fb973ba7c.png"
+      },
+      "sources": [
+        {
+          "name": "Your Local Hero Awards / Iliffe Media",
+          "url": "https://www.iliffemediapromotions.co.uk/local-hero-awards/",
+          "basis": "supplied_press_release",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-22T11:53:00.295549+00:00",
+      "review": {
+        "approved": true,
+        "record": "Approved through FAR News Desk after editorial review."
+      }
     }
   ]
 }
