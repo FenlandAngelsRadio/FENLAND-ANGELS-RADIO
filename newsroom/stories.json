@@ -815,6 +815,57 @@
         "approved": true,
         "record": "Approved through FAR News Desk after editorial review."
       }
+    },
+    {
+      "id": "far-lynnsport-serves-up-its-first-christmas-mixed-doubles-pickleball-tournament",
+      "slug": "lynnsport-serves-up-its-first-christmas-mixed-doubles-pickleball-tournament",
+      "headline": "Lynnsport celebrates success of first Christmas pickleball tournament",
+      "summary": "Thirty-two players came together at Lynnsport in King's Lynn for its first Christmas Mixed Doubles Pickleball Tournament, as the venue prepares to introduce dedicated sessions for young people in 2027.",
+      "body": [
+        "Lynnsport in King's Lynn has celebrated a sporting milestone after hosting its first Christmas Mixed Doubles Pickleball Tournament on Monday, 21 December.",
+        "The event brought together 32 players, with 16 men and 16 women taking part in an afternoon of friendly competition.",
+        "Sara Nolan and Nick Bullock were crowned tournament winners, with David Crossman and Deborah Gibbs finishing as runners-up.",
+        "Alan Lott and Jane Braybrooke secured third place, while Jane Chilvers and Eddie West-Burnham finished fourth.",
+        "The tournament was supported by coach Gerry Bird, who has played an important role in introducing and developing the sport at Lynnsport.",
+        "Pickleball combines elements of tennis, badminton and table tennis and provides an accessible and sociable way for people of different ages and abilities to stay active.",
+        "Councillor Simon Ring, Deputy Leader and Cabinet Member for Business at the Borough Council of King's Lynn & West Norfolk, said the tournament demonstrated the council's wider ambition to make West Norfolk a destination for racket sports.",
+        "He also highlighted the importance of providing inclusive sporting opportunities and improving physical and mental wellbeing.",
+        "Lynnsport Manager Lewis Hemeter welcomed the success of the tournament, highlighting the growing enthusiasm for pickleball locally and thanking those involved in organising the event.",
+        "Following its success, Lynnsport is encouraging more people to give the sport a try, with sessions led by qualified coaches and equipment provided.",
+        "Looking ahead to 2027, the venue will also introduce Next Gen Pickleball, a dedicated session for young people aged 10 to 17.",
+        "The new sessions will help younger players develop their skills, make friends and stay active in a supportive environment.",
+        "For further information, visit www.alivewestnorfolk.co.uk or contact Lynnsport on 01553 818001."
+      ],
+      "radio_brief": "Lynnsport in King's Lynn has celebrated the success of its first Christmas mixed doubles pickleball tournament.\n\nThirty-two players took part on Monday, with Sara Nolan and Nick Bullock taking the top spot.\n\nThe event forms part of wider ambitions to make West Norfolk a destination for racket sports and encourage more people of all ages and abilities to get active.\n\nLynnsport is also preparing to launch dedicated pickleball sessions for young people aged ten to seventeen in the new year.\n\nAnyone interested in giving the sport a try can find more information on the Alive West Norfolk website.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-12-22",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "image": {
+        "alt": "GROUP PHOTO",
+        "credit": "Photo supplied by Borough Council of King's Lynn & West Norfolk",
+        "evidence": "Council press release dated 22 December 2026. Notes to Editor explicitly authorise use of the supplied photographs with this story. No specific photographer credit supplied.",
+        "basis": "written_permission",
+        "url": "https://fenlandangelsradio.co.uk/assets/news/lynnsport-serves-up-its-first-christmas-mixed-doubles-pickleball-tournament/picture-f3cc394e14d2d61e.jpg"
+      },
+      "sources": [
+        {
+          "name": "Borough Council of King's Lynn & West Norfolk",
+          "url": "https://www.west-norfolk.gov.uk/",
+          "basis": "supplied_press_release",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-22T21:43:53.681663+00:00",
+      "review": {
+        "approved": true,
+        "record": "Approved through FAR News Desk after editorial review."
+      }
     }
   ]
 }
