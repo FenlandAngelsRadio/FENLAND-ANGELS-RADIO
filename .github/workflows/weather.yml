@@ -8,28 +8,49 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: far-weather-publishing
+  cancel-in-progress: false
+
 jobs:
   update-weather:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 15
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
+        with:
+          ref: main
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
-      - name: Update Fenland weather
-        run: python scripts/update_weather.py
-
-      - name: Commit updated weather
+      - name: Generate and publish fresh weather with retries
+        shell: bash
         run: |
+          set -euo pipefail
           git config user.name "Fenland Angels Weather Bot"
           git config user.email "actions@users.noreply.github.com"
-          git add weather-data.json weather.xml
-          git diff --cached --quiet || git commit -m "Update Weather Across The Fens"
-          git pull --rebase origin main
-          git push
-
+          for attempt in 1 2 3 4 5; do
+            echo "Weather publishing attempt $attempt"
+            git fetch origin main
+            # Reset only this disposable runner checkout, never the remote branch.
+            git reset --hard origin/main
+            python scripts/update_weather.py
+            git add -- weather-data.json weather.xml
+            if git diff --cached --quiet; then
+              echo "Weather already current"
+              exit 0
+            fi
+            git commit -m "Update Weather Across The Fens"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 5 ]; then
+              sleep "$((attempt * 5))"
+            fi
+          done
+          echo "::error::Weather publishing failed after five attempts"
+          exit 1
