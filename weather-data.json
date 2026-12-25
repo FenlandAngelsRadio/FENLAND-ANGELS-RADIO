@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T06:11:18.781145+00:00",
-  "updated_display": "Friday 25 December 2026 at 06:11",
+  "updated": "2026-12-25T13:58:05.070994+00:00",
+  "updated_display": "Friday 25 December 2026 at 13:58",
   "date": "2026-12-25",
   "regions": [
     {
@@ -8,65 +8,65 @@
       "name": "Spalding & South Holland",
       "forecast_date": "2026-12-25",
       "condition": "Dry and mostly cloudy, with occasional brighter spells",
-      "outlook_from": "2026-12-25T06:00",
+      "outlook_from": "2026-12-25T13:00",
       "outlook_until": "2026-12-25T23:00",
       "precipitation_mm_remaining": 0.0,
-      "high_c": 13,
+      "high_c": 14,
       "low_c": 11,
       "rain_chance": 0,
-      "wind_kmh": 19
+      "wind_kmh": 18
     },
     {
       "zone": "Eastern Fens",
       "name": "King's Lynn & West Norfolk",
       "forecast_date": "2026-12-25",
       "condition": "Dry and mostly cloudy, with occasional brighter spells",
-      "outlook_from": "2026-12-25T06:00",
+      "outlook_from": "2026-12-25T13:00",
       "outlook_until": "2026-12-25T23:00",
       "precipitation_mm_remaining": 0.0,
       "high_c": 13,
-      "low_c": 10,
+      "low_c": 11,
       "rain_chance": 0,
-      "wind_kmh": 19
+      "wind_kmh": 20
     },
     {
       "zone": "Central Fens",
       "name": "Wisbech, March & central Fenland",
       "forecast_date": "2026-12-25",
       "condition": "Dry and mostly cloudy, with occasional brighter spells",
-      "outlook_from": "2026-12-25T06:00",
+      "outlook_from": "2026-12-25T13:00",
       "outlook_until": "2026-12-25T23:00",
       "precipitation_mm_remaining": 0.0,
-      "high_c": 13,
+      "high_c": 14,
       "low_c": 11,
       "rain_chance": 0,
-      "wind_kmh": 19
+      "wind_kmh": 20
     },
     {
       "zone": "Western Fens",
       "name": "Peterborough & Whittlesey",
       "forecast_date": "2026-12-25",
       "condition": "Dry and mostly cloudy, with occasional brighter spells",
-      "outlook_from": "2026-12-25T06:00",
+      "outlook_from": "2026-12-25T13:00",
       "outlook_until": "2026-12-25T23:00",
       "precipitation_mm_remaining": 0.0,
-      "high_c": 13,
+      "high_c": 14,
       "low_c": 11,
       "rain_chance": 0,
-      "wind_kmh": 18
+      "wind_kmh": 20
     },
     {
       "zone": "Southern Fens",
       "name": "Ely, Chatteris & southern Fens",
       "forecast_date": "2026-12-25",
       "condition": "Dry and mostly cloudy, with occasional brighter spells",
-      "outlook_from": "2026-12-25T06:00",
+      "outlook_from": "2026-12-25T13:00",
       "outlook_until": "2026-12-25T23:00",
       "precipitation_mm_remaining": 0.0,
-      "high_c": 13,
+      "high_c": 14,
       "low_c": 11,
       "rain_chance": 0,
-      "wind_kmh": 21
+      "wind_kmh": 19
     }
   ]
 }
