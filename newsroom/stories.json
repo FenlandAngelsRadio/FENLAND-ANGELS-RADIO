@@ -979,7 +979,7 @@
       "headline": "Norfolk County Council warns of budget pressures following funding announcement",
       "summary": "Norfolk County Council has expressed concern over a proposed government funding settlement for 2027-2028, which the authority says falls significantly below inflation.",
       "body": [
-        "Norfolk County Council has warned that its budget planning for the coming year faces significant challenges after the government proposed a funding increase of 1.27 per cent. The council’s deputy leader and cabinet member for finance, Councillor Justine Thomas, stated that this figure is 2.3 per cent below the current inflation rate of 3.6 per cent.",
+        "Norfolk County Council has warned that its budget planning for the coming year faces significant challenges after the government proposed a funding increase of 1.27 per cent. The council’s deputy leader and cabinet member for finance, Councillor Justine Thomas, stated that this figure is 2.3 percentage points below the current inflation rate of 3.6 per cent.",
         "Councillor Thomas argued that the proposed settlement fails to account for the rising demand for essential services or the specific costs associated with serving a large rural county. Furthermore, the council noted that the government’s projections assume the authority can generate £8 million more in Council Tax revenue than local forecasts suggest.",
         "The council has previously raised concerns regarding the government’s funding reforms, specifically regarding how rurality is treated, in correspondence sent to HM Treasury and the Ministry of Housing, Communities and Local Government in October. Officials are now preparing a formal response to the government’s consultation, which closes on 14 January. A report detailing proposals to balance the 2027-28 budget is scheduled for consideration by the cabinet on 25 January."
       ],
@@ -1023,7 +1023,8 @@
       "review": {
         "approved": true,
         "record": "Approved through FAR News Desk after editorial review."
-      }
+      },
+      "updated": "2026-12-26T14:42:17.048721+00:00"
     }
   ]
 }
