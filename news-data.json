@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-26T14:23:20.536Z",
+  "updated_at": "2026-12-26T14:38:07.776Z",
   "editorial_mode": "reviewed_far_reporting",
   "stories": [
+    {
+      "id": "far-new-text-document",
+      "headline": "Norfolk County Council warns of budget pressures following funding announcement",
+      "brief": "Norfolk County Council has expressed concern over a proposed government funding settlement for 2027-2028, which the authority says falls significantly below inflation.",
+      "article_url": "https://fenlandangelsradio.co.uk/news/new-text-document.html",
+      "original_url": "https://fenlandangelsradio.co.uk/news/new-text-document.html",
+      "source": "Fenland Angels Radio",
+      "published": "2026-12-26T14:38:06.259039+00:00",
+      "source_published": null,
+      "image_url": "https://fenlandangelsradio.co.uk/assets/news/new-text-document/picture-65a877888f98807f.jpg",
+      "image_alt": "Exterior of Norfolk County Hall in Norwich, headquarters of Norfolk County Council.",
+      "image_credit": "Norfolk County Council",
+      "rss_date": "Sat, 26 Dec 2026 14:38:06 GMT"
+    },
     {
       "id": "far-whittlesey-shop-closed-following-investigation-into-illicit-goods",
       "headline": "Whittlesey shop closed following illicit goods investigation",

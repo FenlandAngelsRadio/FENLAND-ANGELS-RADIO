@@ -972,6 +972,58 @@
         "record": "Approved through FAR News Desk after editorial review."
       },
       "updated": "2026-12-26T14:23:19.441896+00:00"
+    },
+    {
+      "id": "far-new-text-document",
+      "slug": "new-text-document",
+      "headline": "Norfolk County Council warns of budget pressures following funding announcement",
+      "summary": "Norfolk County Council has expressed concern over a proposed government funding settlement for 2027-2028, which the authority says falls significantly below inflation.",
+      "body": [
+        "Norfolk County Council has warned that its budget planning for the coming year faces significant challenges after the government proposed a funding increase of 1.27 per cent. The council’s deputy leader and cabinet member for finance, Councillor Justine Thomas, stated that this figure is 2.3 per cent below the current inflation rate of 3.6 per cent.",
+        "Councillor Thomas argued that the proposed settlement fails to account for the rising demand for essential services or the specific costs associated with serving a large rural county. Furthermore, the council noted that the government’s projections assume the authority can generate £8 million more in Council Tax revenue than local forecasts suggest.",
+        "The council has previously raised concerns regarding the government’s funding reforms, specifically regarding how rurality is treated, in correspondence sent to HM Treasury and the Ministry of Housing, Communities and Local Government in October. Officials are now preparing a formal response to the government’s consultation, which closes on 14 January. A report detailing proposals to balance the 2027-28 budget is scheduled for consideration by the cabinet on 25 January."
+      ],
+      "radio_brief": "Norfolk County Council is warning of a difficult budget year ahead. Finance lead Councillor Justine Thomas says the government’s proposed funding increase for 2027-28 is well below the current rate of inflation. The council argues the plan ignores the high costs of delivering services in a rural county and relies too heavily on local taxpayers. Officials are now preparing a formal response to the government’s consultation ahead of the January deadline, with budget plans set to be discussed by the cabinet on the twenty-fifth of January.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-12-23",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "image": {
+        "alt": "Exterior of Norfolk County Hall in Norwich, headquarters of Norfolk County Council.",
+        "credit": "Norfolk County Council",
+        "evidence": "Photograph supplied by Norfolk County Council with permission for publication on the Fenland Angels Radio website.",
+        "basis": "written_permission",
+        "caption": "Exterior of Norfolk County Hall in Norwich, headquarters of Norfolk County Council.",
+        "url": "https://fenlandangelsradio.co.uk/assets/news/new-text-document/picture-65a877888f98807f.jpg"
+      },
+      "images": [
+        {
+          "alt": "Exterior of Norfolk County Hall in Norwich, headquarters of Norfolk County Council.",
+          "credit": "Norfolk County Council",
+          "evidence": "Photograph supplied by Norfolk County Council with permission for publication on the Fenland Angels Radio website.",
+          "basis": "written_permission",
+          "caption": "Exterior of Norfolk County Hall in Norwich, headquarters of Norfolk County Council.",
+          "url": "https://fenlandangelsradio.co.uk/assets/news/new-text-document/picture-65a877888f98807f.jpg"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Norfolk County Council",
+          "url": "https://www.norfolk.gov.uk/",
+          "basis": "supplied_press_release",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-26T14:38:06.259039+00:00",
+      "review": {
+        "approved": true,
+        "record": "Approved through FAR News Desk after editorial review."
+      }
     }
   ]
 }

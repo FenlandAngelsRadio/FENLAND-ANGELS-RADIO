@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-26T14:23:20.536Z",
+  "updated_at": "2026-12-26T14:38:07.776Z",
   "editorial_mode": "reviewed_far_reporting",
   "stories": [
+    {
+      "id": "far-new-text-document",
+      "headline": "Norfolk County Council warns of budget pressures following funding announcement",
+      "brief": "Norfolk County Council is warning of a difficult budget year ahead. Finance lead Councillor Justine Thomas says the government’s proposed funding increase for 2027-28 is well below the current rate of inflation. The council argues the plan ignores the high costs of delivering services in a rural county and relies too heavily on local taxpayers. Officials are now preparing a formal response to the government’s consultation ahead of the January deadline, with budget plans set to be discussed by the cabinet on the twenty-fifth of January.",
+      "source": "Fenland Angels Radio",
+      "published": "2026-12-26T14:38:06.259039+00:00",
+      "original_url": "https://fenlandangelsradio.co.uk/news/new-text-document.html"
+    },
     {
       "id": "far-whittlesey-shop-closed-following-investigation-into-illicit-goods",
       "headline": "Whittlesey shop closed following illicit goods investigation",
