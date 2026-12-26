@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-26T14:06:48.914Z",
+  "updated_at": "2026-12-26T14:12:33.400Z",
   "editorial_mode": "reviewed_far_reporting",
   "stories": [
+    {
+      "id": "far-whittlesey-shop-closed-following-investigation-into-illicit-goods",
+      "headline": "Whittlesey premises closed after illicit goods probe",
+      "brief": "A Whittlesey shop, Whittlesey Shop Plus on Broad Street, is under a court-ordered closure until the 20th of January 2027. The action follows an investigation into the sale of illicit goods, including hand-rolling tobacco, as part of Operation Machinize. Sergeant Holman noted the move responds to numerous resident complaints about the shop's activities. Anyone who witnesses a breach of the order is asked to contact Cambridgeshire Police.",
+      "source": "Fenland Angels Radio",
+      "published": "2026-12-26T14:12:31.941565+00:00",
+      "original_url": "https://fenlandangelsradio.co.uk/news/whittlesey-shop-closed-following-investigation-into-illicit-goods.html"
+    },
     {
       "id": "far-lynnsport-serves-up-its-first-christmas-mixed-doubles-pickleball-tournament",
       "headline": "Lynnsport celebrates success of first Christmas pickleball tournament",

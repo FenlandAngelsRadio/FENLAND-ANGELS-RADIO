@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-26T14:06:48.914Z",
+  "updated_at": "2026-12-26T14:12:33.400Z",
   "editorial_mode": "reviewed_far_reporting",
   "stories": [
+    {
+      "id": "far-whittlesey-shop-closed-following-investigation-into-illicit-goods",
+      "headline": "Whittlesey premises closed after illicit goods probe",
+      "brief": "A Broad Street shop is subject to a court-ordered closure until January following a police operation into illegal sales.",
+      "article_url": "https://fenlandangelsradio.co.uk/news/whittlesey-shop-closed-following-investigation-into-illicit-goods.html",
+      "original_url": "https://fenlandangelsradio.co.uk/news/whittlesey-shop-closed-following-investigation-into-illicit-goods.html",
+      "source": "Fenland Angels Radio",
+      "published": "2026-12-26T14:12:31.941565+00:00",
+      "source_published": null,
+      "image_url": "https://fenlandangelsradio.co.uk/assets/news/whittlesey-shop-closed-following-investigation-into-illicit-goods/picture-e353477f39e9ab80.jpg",
+      "image_alt": "Closure order at Whittlesey Shop Plus on Broad Street, Whittlesey.",
+      "image_credit": "Supplied by Cambridgeshire Constabulary",
+      "rss_date": "Sat, 26 Dec 2026 14:12:31 GMT"
+    },
     {
       "id": "far-lynnsport-serves-up-its-first-christmas-mixed-doubles-pickleball-tournament",
       "headline": "Lynnsport celebrates success of first Christmas pickleball tournament",

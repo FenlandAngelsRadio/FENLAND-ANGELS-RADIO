@@ -917,6 +917,60 @@
         "record": "Approved through FAR News Desk after editorial review."
       },
       "updated": "2026-12-22T23:42:02.722341+00:00"
+    },
+    {
+      "id": "far-whittlesey-shop-closed-following-investigation-into-illicit-goods",
+      "slug": "whittlesey-shop-closed-following-investigation-into-illicit-goods",
+      "headline": "Whittlesey premises closed after illicit goods probe",
+      "summary": "A Broad Street shop is subject to a court-ordered closure until January following a police operation into illegal sales.",
+      "body": [
+        "Whittlesey Shop Plus on Broad Street has been shut down following a police-led operation targeting the sale of illegal items. Cambridge Magistrates’ Court granted a full closure order for the premises on Monday, 21 December.",
+        "The order is active until 20 January 2027 and forbids entry to the entire site, including outdoor areas. Access is restricted solely to the landlord, their designated contractors, Fenland District Council staff, and emergency services.",
+        "The legal action stems from an October inspection conducted by the Neighbourhood Support Team and Fenland District Council under Operation Machinize, where officers seized hand-rolling tobacco.",
+        "Sergeant Holman of the Neighbourhood Support Team explained that the October visit was part of a wider initiative to combat money laundering and the grey economy associated with organised immigration crime. He added that the force had received many complaints from residents regarding the sale of illicit goods at the location. Sergeant Holman expressed hope that the outcome demonstrates that police are responsive to community concerns.",
+        "Breaching the closure order constitutes a criminal offence, potentially resulting in a fine, a prison sentence of up to three months, or both. Members of the public are asked to report any suspected breaches to the police via 101 or the force's online reporting portal."
+      ],
+      "radio_brief": "A Whittlesey shop, Whittlesey Shop Plus on Broad Street, is under a court-ordered closure until the 20th of January 2027. The action follows an investigation into the sale of illicit goods, including hand-rolling tobacco, as part of Operation Machinize. Sergeant Holman noted the move responds to numerous resident complaints about the shop's activities. Anyone who witnesses a breach of the order is asked to contact Cambridgeshire Police.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-12-23",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "image": {
+        "alt": "Closure order at Whittlesey Shop Plus on Broad Street, Whittlesey.",
+        "credit": "Supplied by Cambridgeshire Constabulary",
+        "evidence": "Photograph supplied alongside the police media release dated 23 December 2026.",
+        "basis": "written_permission",
+        "caption": "Closure order at Whittlesey Shop Plus on Broad Street, Whittlesey.",
+        "url": "https://fenlandangelsradio.co.uk/assets/news/whittlesey-shop-closed-following-investigation-into-illicit-goods/picture-e353477f39e9ab80.jpg"
+      },
+      "images": [
+        {
+          "alt": "Closure order at Whittlesey Shop Plus on Broad Street, Whittlesey.",
+          "credit": "Supplied by Cambridgeshire Constabulary",
+          "evidence": "Photograph supplied alongside the police media release dated 23 December 2026.",
+          "basis": "written_permission",
+          "caption": "Closure order at Whittlesey Shop Plus on Broad Street, Whittlesey.",
+          "url": "https://fenlandangelsradio.co.uk/assets/news/whittlesey-shop-closed-following-investigation-into-illicit-goods/picture-e353477f39e9ab80.jpg"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cambridgeshire Constabulary",
+          "url": "https://www.cambs.police.uk/",
+          "basis": "supplied_press_release",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-26T14:12:31.941565+00:00",
+      "review": {
+        "approved": true,
+        "record": "Approved through FAR News Desk after editorial review."
+      }
     }
   ]
 }
