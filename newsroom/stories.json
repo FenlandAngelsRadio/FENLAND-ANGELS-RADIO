@@ -917,6 +917,59 @@
         "record": "Approved through FAR News Desk after editorial review."
       },
       "updated": "2026-12-22T23:42:02.722341+00:00"
+    },
+    {
+      "id": "far-whittlesey-shop-closed-due-to-sale-of-illicit-goods",
+      "slug": "whittlesey-shop-closed-due-to-sale-of-illicit-goods",
+      "headline": "Whittlesey shop closed following investigation",
+      "summary": "A Whittlesey shop has been issued a closure order after authorities seized illegal tobacco during an operation targeting the grey economy.",
+      "body": [
+        "Whittlesey Shop Plus, located on Broad Street, has been subject to a full closure order granted at Cambridge Magistrates’ Court on 21 December. The order, which remains effective until 20 January, prohibits access to the premises and any associated outdoor space for all individuals, with the exception of the landlord, authorised contractors, emergency services, and Fenland District Council staff.",
+        "The legal action follows an October visit by the Neighbourhood Support Team and Fenland District Council as part of Operation Machinize, during which hand-rolling tobacco was seized. Sergeant Holman of the Neighbourhood Support Team stated that the operation was part of broader efforts to address money laundering and organised immigration crime linked to the grey economy.",
+        "Authorities noted that the action was prompted by numerous complaints from local residents regarding the sale of illicit goods at the premises. Sergeant Holman emphasised that the closure demonstrates a commitment to addressing community concerns."
+      ],
+      "radio_brief": "A shop in Whittlesey has been forced to close its doors following a police operation. Whittlesey Shop Plus on Broad Street is subject to a closure order until the 20th of January after authorities seized illegal tobacco during an October visit. The action, part of Operation Machinize, follows reports from residents about the sale of illicit goods. Police say the move is part of a wider effort to tackle organised crime. Anyone who suspects the order is being breached should contact the police.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2026-12-23",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "image": {
+        "alt": "Photo of the closure order can be found attached below",
+        "credit": "Photo supplied by Creating a Safer Cambridgeshire",
+        "evidence": "Lucy Ward Cambs Police",
+        "basis": "licensed",
+        "caption": "Photo of the closure order can be found attached below",
+        "url": "https://fenlandangelsradio.co.uk/assets/news/whittlesey-shop-closed-due-to-sale-of-illicit-goods/picture-e353477f39e9ab80.jpg"
+      },
+      "images": [
+        {
+          "alt": "Photo of the closure order can be found attached below",
+          "credit": "Photo supplied by Creating a Safer Cambridgeshire",
+          "evidence": "Lucy Ward Cambs Police",
+          "basis": "licensed",
+          "caption": "Photo of the closure order can be found attached below",
+          "url": "https://fenlandangelsradio.co.uk/assets/news/whittlesey-shop-closed-due-to-sale-of-illicit-goods/picture-e353477f39e9ab80.jpg"
+        }
+      ],
+      "image_layout": "combined",
+      "sources": [
+        {
+          "name": "www.cambs.police.uk",
+          "url": "https://www.cambs.police.uk/report",
+          "basis": "public_document",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2026-12-26T13:56:57.529569+00:00",
+      "review": {
+        "approved": true,
+        "record": "Approved through FAR News Desk after editorial review."
+      }
     }
   ]
 }

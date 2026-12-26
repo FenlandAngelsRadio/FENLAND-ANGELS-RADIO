@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-22T23:42:03.371Z",
+  "updated_at": "2026-12-26T13:57:02.922Z",
   "editorial_mode": "reviewed_far_reporting",
   "stories": [
+    {
+      "id": "far-whittlesey-shop-closed-due-to-sale-of-illicit-goods",
+      "headline": "Whittlesey shop closed following investigation",
+      "brief": "A Whittlesey shop has been issued a closure order after authorities seized illegal tobacco during an operation targeting the grey economy.",
+      "article_url": "https://fenlandangelsradio.co.uk/news/whittlesey-shop-closed-due-to-sale-of-illicit-goods.html",
+      "original_url": "https://fenlandangelsradio.co.uk/news/whittlesey-shop-closed-due-to-sale-of-illicit-goods.html",
+      "source": "Fenland Angels Radio",
+      "published": "2026-12-26T13:56:57.529569+00:00",
+      "source_published": null,
+      "image_url": "https://fenlandangelsradio.co.uk/assets/news/whittlesey-shop-closed-due-to-sale-of-illicit-goods/picture-e353477f39e9ab80.jpg",
+      "image_alt": "Photo of the closure order can be found attached below",
+      "image_credit": "Photo supplied by Creating a Safer Cambridgeshire",
+      "rss_date": "Sat, 26 Dec 2026 13:56:57 GMT"
+    },
     {
       "id": "far-lynnsport-serves-up-its-first-christmas-mixed-doubles-pickleball-tournament",
       "headline": "Lynnsport celebrates success of first Christmas pickleball tournament",
