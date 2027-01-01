@@ -1025,6 +1025,41 @@
         "record": "Approved through FAR News Desk after editorial review."
       },
       "updated": "2026-12-26T14:42:17.048721+00:00"
+    },
+    {
+      "id": "far-fenland-angels-radio-and-kl-creative-studios-join-forces-for-community-new-year-s-eve-gathering",
+      "slug": "fenland-angels-radio-and-kl-creative-studios-join-forces-for-community-new-year-s-eve-gathering",
+      "headline": "Fenland Angels Radio and KL Creative Studios host joint New Year's Eve event",
+      "summary": "Fenland Angels Radio and KL Creative Studios held a collaborative community gathering in King's Lynn on New Year's Eve to showcase local creative and broadcasting opportunities.",
+      "body": [
+        "Fenland Angels Radio and KL Creative Studios hosted a joint community gathering on Thursday 31 December at the studios in Saunders Yard, King's Lynn. The event aimed to bring together individuals interested in broadcasting and the creative arts, providing a platform for both experienced creators and those new to the field.",
+        "The evening was designed to introduce attendees to the resources available through the two organisations, including radio broadcasting, podcasting, and music production. Organisers encouraged participants to share their business ideas, community projects, and personal stories, with the goal of fostering local collaboration throughout 2027.",
+        "Founder of Fenland Angels Radio, Nathaniel Daw, estimated that approximately 20 to 30 people attended the event, which operated on a pay-what-you-choose donation basis to support both groups.",
+        "The event concluded early at approximately 11:45pm following a safety concern involving an attendee, which resulted in the cancellation of the planned midnight countdown. Fenland Angels Radio has expressed its gratitude to those who attended and supported the initiative."
+      ],
+      "radio_brief": "Fenland Angels Radio and KL Creative Studios held a joint community gathering in King's Lynn on New Year's Eve. The event, held at Saunders Yard, welcomed around 20 to 30 people to explore opportunities in broadcasting and creative projects. The evening aimed to connect local talent and discuss future contributions for 2027. The gathering ended shortly before midnight due to a safety concern involving an attendee. Fenland Angels Radio thanks everyone who supported the event and the partnership with KL Creative Studios.",
+      "author": "Fenland Angels Radio",
+      "source_date": "2027-01-01",
+      "attributions": [],
+      "channels": {
+        "website": true,
+        "rss": true,
+        "radio": true
+      },
+      "sources": [
+        {
+          "name": "Fenland Angels Radio — Nathaniel Daw",
+          "url": "https://fenlandangelsradio.co.uk/",
+          "basis": "far_reporting",
+          "evidence": "Source-use record and supporting evidence retained in FAR's private newsroom."
+        }
+      ],
+      "status": "published",
+      "published": "2027-01-01T19:27:52.519913+00:00",
+      "review": {
+        "approved": true,
+        "record": "Approved through FAR News Desk after editorial review."
+      }
     }
   ]
 }
