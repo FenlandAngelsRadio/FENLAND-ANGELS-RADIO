@@ -1,72 +1,72 @@
 {
-  "updated": "2027-01-01T11:13:22.309582+00:00",
-  "updated_display": "Friday 01 January 2027 at 11:13",
+  "updated": "2027-01-01T18:55:00.567155+00:00",
+  "updated_display": "Friday 01 January 2027 at 18:55",
   "date": "2027-01-01",
   "regions": [
     {
       "zone": "Northern Fens",
       "name": "Spalding & South Holland",
       "forecast_date": "2027-01-01",
-      "condition": "Overcast",
-      "outlook_from": "2027-01-01T11:00",
+      "condition": "Clear",
+      "outlook_from": "2027-01-01T18:00",
       "outlook_until": "2027-01-01T23:00",
-      "precipitation_mm_remaining": 0.6,
-      "high_c": 4,
-      "low_c": 1,
-      "rain_chance": 26,
-      "wind_kmh": 20
+      "precipitation_mm_remaining": 0.0,
+      "high_c": 3,
+      "low_c": 0,
+      "rain_chance": 2,
+      "wind_kmh": 14
     },
     {
       "zone": "Eastern Fens",
       "name": "King's Lynn & West Norfolk",
       "forecast_date": "2027-01-01",
       "condition": "Clear",
-      "outlook_from": "2027-01-01T11:00",
+      "outlook_from": "2027-01-01T18:00",
       "outlook_until": "2027-01-01T23:00",
-      "precipitation_mm_remaining": 0.4,
+      "precipitation_mm_remaining": 0.0,
       "high_c": 5,
-      "low_c": 1,
-      "rain_chance": 37,
-      "wind_kmh": 26
+      "low_c": 0,
+      "rain_chance": 0,
+      "wind_kmh": 20
     },
     {
       "zone": "Central Fens",
       "name": "Wisbech, March & central Fenland",
       "forecast_date": "2027-01-01",
-      "condition": "Overcast",
-      "outlook_from": "2027-01-01T11:00",
+      "condition": "Clear",
+      "outlook_from": "2027-01-01T18:00",
       "outlook_until": "2027-01-01T23:00",
-      "precipitation_mm_remaining": 0.9,
+      "precipitation_mm_remaining": 0.0,
       "high_c": 4,
-      "low_c": 1,
-      "rain_chance": 27,
-      "wind_kmh": 21
+      "low_c": 0,
+      "rain_chance": 2,
+      "wind_kmh": 16
     },
     {
       "zone": "Western Fens",
       "name": "Peterborough & Whittlesey",
       "forecast_date": "2027-01-01",
-      "condition": "Overcast",
-      "outlook_from": "2027-01-01T11:00",
+      "condition": "Clear",
+      "outlook_from": "2027-01-01T18:00",
       "outlook_until": "2027-01-01T23:00",
-      "precipitation_mm_remaining": 1.9,
-      "high_c": 4,
+      "precipitation_mm_remaining": 0.0,
+      "high_c": 3,
       "low_c": 1,
-      "rain_chance": 96,
-      "wind_kmh": 20
+      "rain_chance": 5,
+      "wind_kmh": 17
     },
     {
       "zone": "Southern Fens",
       "name": "Ely, Chatteris & southern Fens",
       "forecast_date": "2027-01-01",
-      "condition": "Overcast",
-      "outlook_from": "2027-01-01T11:00",
+      "condition": "Dry and mostly cloudy, with occasional brighter spells",
+      "outlook_from": "2027-01-01T18:00",
       "outlook_until": "2027-01-01T23:00",
-      "precipitation_mm_remaining": 2.1,
+      "precipitation_mm_remaining": 0.0,
       "high_c": 4,
-      "low_c": 1,
-      "rain_chance": 96,
-      "wind_kmh": 27
+      "low_c": 0,
+      "rain_chance": 1,
+      "wind_kmh": 17
     }
   ]
 }
