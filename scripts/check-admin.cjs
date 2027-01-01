@@ -43,7 +43,13 @@ for(const role of ['owner','deputy_manager']){apply({role,permissions:[]});asser
 let parsed=0;
 for(const file of fs.readdirSync(root).filter(f=>f.endsWith('.html'))){
  const html=source(file);
- for(const script of html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g))if(script[1].trim()){new vm.Script(script[1],{filename:file});parsed++;}
+ for(const script of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)){
+  const type=(script[1].match(/\btype\s*=\s*["']([^"']+)["']/i)?.[1]||'').trim().toLowerCase();
+  const code=script[2].trim();if(!code)continue;
+  if(type==='application/ld+json'||type==='application/json'){assert.doesNotThrow(()=>JSON.parse(code),file+' contains invalid '+type);continue;}
+  if(type&&!/^(?:text|application)\/(?:javascript|ecmascript)$/.test(type)&&type!=='module')continue;
+  new vm.Script(code,{filename:file});parsed++;
+ }
  assert.ok((html.match(/src="site-nav\.js/g)||[]).length<=1, file+' loads navigation more than once');
  const markup=html.replace(/<script(?![^>]*src=)[^>]*>[\s\S]*?<\/script>/g,'');
  for(const link of markup.matchAll(/(?:src|href)="([^"<>]+)"/g)){
